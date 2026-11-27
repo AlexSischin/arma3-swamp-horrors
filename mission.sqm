@@ -5,14 +5,14 @@ class EditorData
 	angleGridStep=0.017453292;
 	scaleGridStep=1;
 	autoGroupingDist=10;
-	toggles=513;
+	toggles=1;
 	mods[]=
 	{
 		"WBK_Zombies_AdvancedEditorSettings"
 	};
 	class ItemIDProvider
 	{
-		nextID=2461;
+		nextID=2593;
 	};
 	class MarkerIDProvider
 	{
@@ -20,10 +20,10 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={1864.1249,10.804709,78.775139};
-		dir[]={0.37751877,-0.36568436,0.85073763};
-		up[]={0.14832592,0.93073887,0.33425209};
-		aside[]={0.91404533,0,-0.40561187};
+		pos[]={1753.8215,17.222879,899.60516};
+		dir[]={0.90966636,-0.41380763,-0.036080047};
+		up[]={0.41349864,0.91035646,-0.016400743};
+		aside[]={-0.039631091,6.2737672e-07,-0.99923527};
 	};
 };
 binarizationWanted=0;
@@ -47,9 +47,9 @@ addons[]=
 	"CBRN_gear",
 	"A3_Drones_F_Weapons_F_Gamma_Items",
 	"rhsusf_vehicles",
-	"rhssaf_c_vehicles",
 	"A3_Structures_F_EPC_Items_Electronics",
-	"A3_Weapons_F_Ammoboxes"
+	"A3_Weapons_F_Ammoboxes",
+	"rhs_c_kraz255"
 };
 class AddonsMetaData
 {
@@ -149,24 +149,24 @@ class AddonsMetaData
 		};
 		class Item14
 		{
-			className="rhssaf_c_vehicles";
-			name="RHS: SAF vehicles";
-			author="Red Hammer Studios";
-			url="http://www.rhsmods.org";
-		};
-		class Item15
-		{
 			className="A3_Structures_F_EPC";
 			name="Arma 3 Win Episode - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
+		};
+		class Item15
+		{
+			className="rhs_c_kraz255";
+			name="KamAZ 5350";
+			author="Red Hammer Studios";
+			url="http://www.rhsmods.org/";
 		};
 	};
 };
 dlcs[]=
 {
 	"RHS_USAF",
-	"RHS_SAF"
+	"RHS_AFRF"
 };
 randomSeed=7486610;
 class ScenarioData
@@ -424,7 +424,6 @@ class Mission
 		year=2035;
 		month=4;
 		day=11;
-		hour=21;
 		minute=0;
 		startFogBase=5;
 		forecastFogBase=5;
@@ -433,7 +432,7 @@ class Mission
 	};
 	class Entities
 	{
-		items=42;
+		items=43;
 		class Item0
 		{
 			dataType="Marker";
@@ -2165,6 +2164,82 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
+				position[]={1140.9659,1.2912999,1082};
+				angles[]={0.010000736,0,0.010000736};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+				name="lure";
+			};
+			id=2250;
+			type="Land_Device_assembled_F";
+		};
+		class Item40
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1984.3591,9.3770666,95.951843};
+				angles[]={0.049951322,0,0.010000736};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+				name="supplyBox";
+				disableSimulation=1;
+			};
+			id=2253;
+			type="B_supplyCrate_F";
+			atlOffset=-0.034999847;
+			class CustomAttributes
+			{
+				class Attribute0
+				{
+					property="ammoBox";
+					expression="[_this,_value] call bis_fnc_initAmmoBox;";
+					class Value
+					{
+						class data
+						{
+							singleType="STRING";
+							value="[[[[],[]],[[""SatchelCharge_Remote_Mag"",""rhs_mag_30Rnd_556x45_M855A1_Stanag_Ranger_Tracer_Red"",""rhsusf_20Rnd_762x51_SR25_m118_special_Mag""],[20,24,8]],[[""FirstAidKit"",""CBRN_gasmaskFilter""],[4,4]],[[""rhsusf_assault_eagleaiii_ocp""],[2]]],false]";
+						};
+					};
+				};
+				class Attribute1
+				{
+					property="hideObject";
+					expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
+					class Value
+					{
+						class data
+						{
+							singleType="BOOL";
+							value=1;
+						};
+					};
+				};
+				nAttributes=2;
+			};
+		};
+		class Item41
+		{
+			dataType="Group";
+			side="East";
+			class Attributes
+			{
+			};
+			id=2507;
+			atlOffset=-19.200001;
+		};
+		class Item42
+		{
+			dataType="Object";
+			class PositionInfo
+			{
 				position[]={1657.6599,13.745409,1065.1971};
 				angles[]={6.2332339,6.0357676,6.2332339};
 			};
@@ -2174,8 +2249,8 @@ class Mission
 			{
 				name="bigTruck";
 			};
-			id=2248;
-			type="rhssaf_army_kraz255b1_pmp";
+			id=2591;
+			type="rhs_kraz255b1_pmp_msv";
 			class CustomAttributes
 			{
 				class Attribute0
@@ -2244,72 +2319,6 @@ class Mission
 					};
 				};
 				nAttributes=5;
-			};
-		};
-		class Item40
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1140.9659,1.2912999,1082};
-				angles[]={0.010000736,0,0.010000736};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-				name="lure";
-			};
-			id=2250;
-			type="Land_Device_assembled_F";
-		};
-		class Item41
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1984.3591,9.3770666,95.951843};
-				angles[]={0.049951322,0,0.010000736};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-				name="supplyBox";
-				disableSimulation=1;
-			};
-			id=2253;
-			type="B_supplyCrate_F";
-			atlOffset=-0.034999847;
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="ammoBox";
-					expression="[_this,_value] call bis_fnc_initAmmoBox;";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="[[[[],[]],[[""SatchelCharge_Remote_Mag"",""rhs_mag_30Rnd_556x45_M855A1_Stanag_Ranger_Tracer_Red"",""rhsusf_20Rnd_762x51_SR25_m118_special_Mag""],[20,24,8]],[[""FirstAidKit"",""CBRN_gasmaskFilter""],[4,4]],[[""rhsusf_assault_eagleaiii_ocp""],[2]]],false]";
-						};
-					};
-				};
-				class Attribute1
-				{
-					property="hideObject";
-					expression="if !(is3DEN) then {_this hideobjectglobal _value;};";
-					class Value
-					{
-						class data
-						{
-							singleType="BOOL";
-							value=1;
-						};
-					};
-				};
-				nAttributes=2;
 			};
 		};
 	};
