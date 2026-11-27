@@ -4,10 +4,10 @@ private _markersEnabled = true;
 private _chunkMap = [
     _chunkSize,
     [
-        {0.01},
+        {1},
         {
             params ["_pos", "_chunkSize"];
-            1 * ([_pos, 0.3] call LCX_fnc_scoreHouse)
+            -0.9 * ([_pos, _chunkSize] call LCX_fnc_scoreWater)
         },
         {
             params ["_pos", "_chunkSize"];
