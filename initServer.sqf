@@ -14,10 +14,10 @@ execVM "scripts\airdropSupply.sqf";
 // execVM "scripts\runMonsterBoomers.sqf";
 // execVM "scripts\runMonsterLeapers.sqf";
 // execVM "scripts\runMonsterCorrupted.sqf";
-execVM "scripts\runMonsterBosses.sqf";
+// execVM "scripts\runMonsterBosses.sqf";
 
 // Spawn Russians.
-// execVM "scripts\runRussians.sqf";
+execVM "scripts\runRussians.sqf";
 
 // Set mission params.
 setTimeMultiplier 24;

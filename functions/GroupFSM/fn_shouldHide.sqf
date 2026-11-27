@@ -6,7 +6,7 @@ private _hideDistanceMin = _params get "_hideDistanceMin";
 private _groupIndexPos = _posState get "_groupIndexPos";
 
 private _groupWorldPos = [_groupIndexPos, _chunkSize] call LCX_fnc_getPosForIndex;
-private _subjectArray = [] call LCX_fnc_getRenderSubjects;
+private _subjectArray = call LCX_fnc_getRenderSubjects;
 private _shouldHide = true;
 for [{private _s = 0}, {(_s < count _subjectArray) && _shouldHide}, {_s = _s + 1}] do {
     private _subject = _subjectArray select _s;

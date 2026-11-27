@@ -15,7 +15,7 @@ private _spawnedMines = [];
 
 while {true} do {
 
-    private _allSubjects = [] call LCX_fnc_getRenderSubjects;
+    private _allSubjects = call LCX_fnc_getRenderSubjects;
 
     // Get subjects inside any of the specified markers
     private _activeSubjects = _allSubjects select {

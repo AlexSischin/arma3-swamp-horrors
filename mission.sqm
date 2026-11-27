@@ -5,25 +5,25 @@ class EditorData
 	angleGridStep=0.017453292;
 	scaleGridStep=1;
 	autoGroupingDist=10;
-	toggles=1;
+	toggles=513;
 	mods[]=
 	{
 		"WBK_Zombies_AdvancedEditorSettings"
 	};
 	class ItemIDProvider
 	{
-		nextID=2593;
+		nextID=3865;
 	};
 	class MarkerIDProvider
 	{
-		nextID=17;
+		nextID=18;
 	};
 	class Camera
 	{
-		pos[]={1753.8215,17.222879,899.60516};
-		dir[]={0.90966636,-0.41380763,-0.036080047};
-		up[]={0.41349864,0.91035646,-0.016400743};
-		aside[]={-0.039631091,6.2737672e-07,-0.99923527};
+		pos[]={1861.1722,11.238382,87.513245};
+		dir[]={0.95257431,-0.29603007,-0.070490859};
+		up[]={0.29522315,0.95517874,-0.021846658};
+		aside[]={-0.073798567,2.4818291e-08,-0.99727452};
 	};
 };
 binarizationWanted=0;
@@ -234,7 +234,7 @@ class CustomAttributes
 								singleType="ARRAY";
 								class value
 								{
-									items=4;
+									items=5;
 									class Item0
 									{
 										class data
@@ -267,6 +267,14 @@ class CustomAttributes
 											value="cbrn_conversionside_setting";
 										};
 									};
+									class Item4
+									{
+										class data
+										{
+											singleType="STRING";
+											value="wbk_zommbiessmasherthrowparam";
+										};
+									};
 								};
 							};
 						};
@@ -277,7 +285,7 @@ class CustomAttributes
 								singleType="ARRAY";
 								class value
 								{
-									items=4;
+									items=5;
 									class Item0
 									{
 										class data
@@ -386,6 +394,33 @@ class CustomAttributes
 											};
 										};
 									};
+									class Item4
+									{
+										class data
+										{
+											singleType="ARRAY";
+											class value
+											{
+												items=2;
+												class Item0
+												{
+													class data
+													{
+														singleType="BOOL";
+														value=0;
+													};
+												};
+												class Item1
+												{
+													class data
+													{
+														singleType="SCALAR";
+														value=1;
+													};
+												};
+											};
+										};
+									};
 								};
 							};
 						};
@@ -432,7 +467,7 @@ class Mission
 	};
 	class Entities
 	{
-		items=43;
+		items=42;
 		class Item0
 		{
 			dataType="Marker";
@@ -2226,16 +2261,6 @@ class Mission
 			};
 		};
 		class Item41
-		{
-			dataType="Group";
-			side="East";
-			class Attributes
-			{
-			};
-			id=2507;
-			atlOffset=-19.200001;
-		};
-		class Item42
 		{
 			dataType="Object";
 			class PositionInfo
