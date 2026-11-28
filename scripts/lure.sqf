@@ -4,7 +4,7 @@ private _searchAreaBrush = "Border";
 private _searchAreaColor = "Color1_FD_F";
 private _searchAreaIcon = "loc_search";
 private _searchAreaText = "Heat signature";
-private _markersEnabled = false;
+private _markersEnabled = true;
 private _chunkMap = [
     _chunkSize,
     [
@@ -48,7 +48,7 @@ _spawnWorldPos set [2, getTerrainHeightASL _spawnWorldPos];
 lure setPosASL _spawnWorldPos;
 lure setDir random 360;
 
-[lure] call LCX_fnc_makeLoadableExplicitly;
+[lure] call LCX_fnc_makeLoadable;
 
 if (_markersEnabled) then {
     [lure, _searchAreaColor, "KIA"] call LCX_fnc_visualizeObject;

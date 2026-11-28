@@ -91,7 +91,7 @@ class CfgFunctions
             class getGroupVehicleArray {};
             class minefield {};
             class airdrop {};
-            class makeLoadableExplicitly {};
+            class makeLoadable {};
             class addRepackMagazinesAction {};
             class enableMagazineRepack {};
 
