@@ -21,3 +21,4 @@ execVM "scripts\runRussians.sqf";
 
 // Set mission params.
 setTimeMultiplier 24;
+call LCX_fnc_enableMagazineRepack;

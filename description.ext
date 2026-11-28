@@ -92,6 +92,8 @@ class CfgFunctions
             class minefield {};
             class airdrop {};
             class makeLoadableExplicitly {};
+            class addRepackMagazinesAction {};
+            class enableMagazineRepack {};
 
             // Markers.
             class visualizePoint {};
