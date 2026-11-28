@@ -121,7 +121,7 @@ for [{private _n = 0}, {_n < count _daylyConfigArray}, {_n = _n + 1}] do {
     _params set ["_migrationMaxDistance", 40];
     _params set ["_speedKmH", 40];
     _params set ["_pathfindingMode", "NORMAL"];
-    _params set ["_checkpointCompletionDistance", 25];
+    _params set ["_checkpointCompletionDistance", 50];
     _params set ["_checkpointMaxDistance", 200];
     _params set ["_fnDestination", {}];
     _params set ["_checkpointMode", "WAYPOINT"];
