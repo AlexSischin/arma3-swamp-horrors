@@ -72,12 +72,14 @@ if (isNull _unit) exitWith {};
                 "\a3\ui_f\data\igui\cfg\actions\reload_ca.paa",
                 "_target == _this",
                 "true",
-                {},
+                {(_this # 1) forceWalk true},
                 {},
                 {
                     params ["_target", "_caller", "_actionId", "_params"];
                     _params params ["_magClass", "_magParams", "_actions"];
                     _magParams params ["_capacity", "_displayName"];
+
+                    _caller forceWalk false;
 
                     _actions deleteAt _magClass;
 
@@ -122,7 +124,7 @@ if (isNull _unit) exitWith {};
                         };
                     };
                 },
-                {},
+                {(_this # 1) forceWalk false},
                 [_x, _y, _actions],
                 _duration,
                 0,

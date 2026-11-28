@@ -38,15 +38,17 @@ if (isNull _cargo) exitWith {};
                     "\a3\ui_f\data\IGUI\Cfg\holdactions\holdAction_loaddevice_ca.paa",
                     "true",
                     "true",
-                    {},
+                    {(_this # 1) forceWalk true},
                     {},
                     {
                         params ["_target", "_caller", "_actionId", "_params"];
                         _params params ["_vehicle"];
 
+                        _caller forceWalk false;
+
                         _vehicle setVehicleCargo _target;
                     },
-                    {},
+                    {(_this # 1) forceWalk false},
                     [_vehicle],
                     _duration,
                     1000,

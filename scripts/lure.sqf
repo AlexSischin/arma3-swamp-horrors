@@ -4,7 +4,7 @@ private _searchAreaBrush = "Border";
 private _searchAreaColor = "Color1_FD_F";
 private _searchAreaIcon = "loc_search";
 private _searchAreaText = "Heat signature";
-private _markersEnabled = true;
+private _markersEnabled = false;
 private _chunkMap = [
     _chunkSize,
     [

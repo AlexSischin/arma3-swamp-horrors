@@ -12,18 +12,18 @@ class EditorData
 	};
 	class ItemIDProvider
 	{
-		nextID=3865;
+		nextID=3888;
 	};
 	class MarkerIDProvider
 	{
-		nextID=18;
+		nextID=24;
 	};
 	class Camera
 	{
-		pos[]={1865.3336,12.932848,77.828331};
-		dir[]={0.3958053,-0.46904722,0.7895143};
-		up[]={0.21020949,0.88317305,0.41930565};
-		aside[]={0.89395189,0,-0.44816276};
+		pos[]={1827.7695,28.419069,606.0481};
+		dir[]={-0.26726654,-0.25712264,0.92868549};
+		up[]={-0.07111112,0.96637875,0.24709363};
+		aside[]={0.96099526,7.4505806e-09,0.27656499};
 	};
 };
 binarizationWanted=0;
@@ -49,13 +49,15 @@ addons[]=
 	"rhsusf_vehicles",
 	"A3_Structures_F_EPC_Items_Electronics",
 	"A3_Weapons_F_Ammoboxes",
-	"rhs_c_kraz255"
+	"rhs_c_kraz255",
+	"A3_Structures_F_Mil_Shelters",
+	"A3_Structures_F_Research"
 };
 class AddonsMetaData
 {
 	class List
 	{
-		items=16;
+		items=18;
 		class Item0
 		{
 			className="A3_Ui_F";
@@ -160,6 +162,20 @@ class AddonsMetaData
 			name="KamAZ 5350";
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
+		};
+		class Item16
+		{
+			className="A3_Structures_F_Mil";
+			name="Arma 3 - Military Buildings and Structures";
+			author="Bohemia Interactive";
+			url="https://www.arma3.com";
+		};
+		class Item17
+		{
+			className="A3_Structures_F";
+			name="Arma 3 - Buildings and Structures";
+			author="Bohemia Interactive";
+			url="https://www.arma3.com";
 		};
 	};
 };
@@ -459,6 +475,7 @@ class Mission
 		year=2035;
 		month=4;
 		day=11;
+		hour=23;
 		minute=0;
 		startFogBase=5;
 		forecastFogBase=5;
@@ -590,6 +607,7 @@ class Mission
 			position[]={1870,7.6329999,150};
 			name="marker_8";
 			type="mil_start";
+			colorName="ColorWEST";
 			id=637;
 			atlOffset=0.44299984;
 		};
@@ -804,172 +822,8 @@ class Mission
 			dataType="Logic";
 			class PositionInfo
 			{
-				position[]={1868.652,7.445724,84.959};
-				angles[]={0.15865043,0,6.1147957};
-			};
-			id=687;
-			type="ModuleChemlight_F";
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="ModuleChemlight_F_Type";
-					expression="_this setVariable ['Type',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="Chemlight_Blue";
-						};
-					};
-				};
-				class Attribute1
-				{
-					property="ModuleChemlight_F_Repeat";
-					expression="_this setVariable ['Repeat',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="SCALAR";
-							value=0;
-						};
-					};
-				};
-				nAttributes=2;
-			};
-		};
-		class Item23
-		{
-			dataType="Logic";
-			class PositionInfo
-			{
-				position[]={1868.345,9.6457033,101.685};
-				angles[]={6.2532005,0,6.1539087};
-			};
-			id=689;
-			type="ModuleChemlight_F";
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="ModuleChemlight_F_Type";
-					expression="_this setVariable ['Type',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="Chemlight_Blue";
-						};
-					};
-				};
-				class Attribute1
-				{
-					property="ModuleChemlight_F_Repeat";
-					expression="_this setVariable ['Repeat',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="SCALAR";
-							value=0;
-						};
-					};
-				};
-				nAttributes=2;
-			};
-		};
-		class Item24
-		{
-			dataType="Logic";
-			class PositionInfo
-			{
-				position[]={1867.7321,8.2697058,119.847};
-				angles[]={0.059934605,0,0.10955431};
-			};
-			id=690;
-			type="ModuleChemlight_F";
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="ModuleChemlight_F_Type";
-					expression="_this setVariable ['Type',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="Chemlight_Blue";
-						};
-					};
-				};
-				class Attribute1
-				{
-					property="ModuleChemlight_F_Repeat";
-					expression="_this setVariable ['Repeat',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="SCALAR";
-							value=0;
-						};
-					};
-				};
-				nAttributes=2;
-			};
-		};
-		class Item25
-		{
-			dataType="Logic";
-			class PositionInfo
-			{
-				position[]={1866.2111,7.3824692,142.33099};
-				angles[]={0.010000736,0,6.2631841};
-			};
-			id=692;
-			type="ModuleChemlight_F";
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="ModuleChemlight_F_Type";
-					expression="_this setVariable ['Type',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="Chemlight_Blue";
-						};
-					};
-				};
-				class Attribute1
-				{
-					property="ModuleChemlight_F_Repeat";
-					expression="_this setVariable ['Repeat',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="SCALAR";
-							value=0;
-						};
-					};
-				};
-				nAttributes=2;
-			};
-		};
-		class Item26
-		{
-			dataType="Logic";
-			class PositionInfo
-			{
-				position[]={1869.136,8.5705109,74.558998};
-				angles[]={0.029984757,0,6.2631841};
+				position[]={1859.515,7.671761,70.298004};
+				angles[]={6.2132993,0,0.059927464};
 			};
 			id=694;
 			type="ModuleChemlight_F";
@@ -1004,7 +858,7 @@ class Mission
 				nAttributes=2;
 			};
 		};
-		class Item27
+		class Item23
 		{
 			dataType="Object";
 			class PositionInfo
@@ -1020,7 +874,7 @@ class Mission
 			id=695;
 			type="Crater";
 		};
-		class Item28
+		class Item24
 		{
 			dataType="Object";
 			class PositionInfo
@@ -1053,7 +907,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item29
+		class Item25
 		{
 			dataType="Object";
 			class PositionInfo
@@ -1086,7 +940,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item30
+		class Item26
 		{
 			dataType="Object";
 			class PositionInfo
@@ -1119,7 +973,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item31
+		class Item27
 		{
 			dataType="Object";
 			class PositionInfo
@@ -1152,7 +1006,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item32
+		class Item28
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -1195,7 +1049,7 @@ class Mission
 				nAttributes=2;
 			};
 		};
-		class Item33
+		class Item29
 		{
 			dataType="Object";
 			class PositionInfo
@@ -1211,7 +1065,7 @@ class Mission
 			type="Tanoa_Bridge_Concrete";
 			atlOffset=0.36666614;
 		};
-		class Item34
+		class Item30
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -1254,7 +1108,7 @@ class Mission
 				nAttributes=2;
 			};
 		};
-		class Item35
+		class Item31
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -1321,7 +1175,7 @@ class Mission
 				nAttributes=4;
 			};
 		};
-		class Item36
+		class Item32
 		{
 			dataType="Group";
 			side="West";
@@ -1333,7 +1187,8 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={1865.887,7.7184486,82.782005};
+						position[]={1858.1353,7.9823904,72.797493};
+						angles[]={0,3.7001591,-0};
 					};
 					side="West";
 					flags=7;
@@ -1450,7 +1305,6 @@ class Mission
 					};
 					id=1953;
 					type="rhsusf_socom_marsoc_elementleader";
-					atlOffset=-9.5367432e-07;
 					class CustomAttributes
 					{
 						class Attribute0
@@ -1487,8 +1341,8 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={1869.165,7.7185068,82.417};
-						angles[]={0.089762285,0,6.2232509};
+						position[]={1856.5886,7.8024101,68.745979};
+						angles[]={0.09966857,0.72388649,6.2332263};
 					};
 					side="West";
 					flags=4;
@@ -1631,8 +1485,8 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={1872.644,7.675643,82.080002};
-						angles[]={0.32773793,0,0.099675745};
+						position[]={1855.5277,7.8204951,70.294373};
+						angles[]={6.2631865,0.8929379,6.2531939};
 					};
 					side="West";
 					flags=4;
@@ -1793,8 +1647,8 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={1875.8795,7.853384,82.681496};
-						angles[]={0.18776138,0,0.14888987};
+						position[]={1854.7811,7.8891411,71.787811};
+						angles[]={6.223258,0.80815005,0.02999169};
 					};
 					side="West";
 					flags=4;
@@ -1897,7 +1751,6 @@ class Mission
 					};
 					id=2011;
 					type="rhsusf_army_ucp_maaws";
-					atlOffset=9.5367432e-07;
 					class CustomAttributes
 					{
 						class Attribute0
@@ -1937,15 +1790,14 @@ class Mission
 				formation="LINE";
 			};
 			id=1952;
-			atlOffset=-9.5367432e-07;
 		};
-		class Item37
+		class Item33
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1870.3844,9.065136,86.336525};
-				angles[]={0.02999169,0,6.2631865};
+				position[]={1860.9572,9.6962194,70.207558};
+				angles[]={6.2132993,0,0.06988623};
 			};
 			side="Empty";
 			flags=4;
@@ -1956,7 +1808,7 @@ class Mission
 			};
 			id=1981;
 			type="rhsusf_m998_w_s_4dr";
-			atlOffset=-0.0033416748;
+			atlOffset=-0.021560669;
 			class CustomAttributes
 			{
 				class Attribute0
@@ -2179,7 +2031,7 @@ class Mission
 				nAttributes=4;
 			};
 		};
-		class Item38
+		class Item34
 		{
 			dataType="Marker";
 			position[]={1024,0,1024};
@@ -2194,7 +2046,7 @@ class Mission
 			id=2114;
 			atlOffset=1.11;
 		};
-		class Item39
+		class Item35
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2211,7 +2063,7 @@ class Mission
 			id=2250;
 			type="Land_Device_assembled_F";
 		};
-		class Item40
+		class Item36
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2260,7 +2112,7 @@ class Mission
 				nAttributes=2;
 			};
 		};
-		class Item41
+		class Item37
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2345,6 +2197,65 @@ class Mission
 				};
 				nAttributes=5;
 			};
+		};
+		class Item38
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1858.4869,10.183193,73.87677};
+				angles[]={6.1934276,3.5620816,0.049958061};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=3865;
+			type="CamoNet_BLUFOR_big_F";
+		};
+		class Item39
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1816.0092,4.6670089,679.11438};
+				angles[]={0,1.2677947,-0};
+			};
+			side="Empty";
+			flags=1;
+			class Attributes
+			{
+			};
+			id=3882;
+			type="Land_Research_HQ_F";
+			atlOffset=0.30101666;
+		};
+		class Item40
+		{
+			dataType="Marker";
+			position[]={1800,0.64399999,700};
+			name="marker_22";
+			text="Research lab";
+			type="mil_unknown";
+			colorName="ColorEAST";
+			id=3886;
+			atlOffset=0.05400002;
+		};
+		class Item41
+		{
+			dataType="Marker";
+			position[]={1800,0.89200002,700};
+			name="marker_23";
+			markerType="ELLIPSE";
+			type="";
+			colorName="ColorEAST";
+			fillName="Border";
+			a=100;
+			b=100;
+			drawBorder=1;
+			id=3887;
+			atlOffset=0.30200005;
 		};
 	};
 	class Connections
