@@ -6,14 +6,14 @@ private _markersEnabled = true;
 private _chunkMap = [
     _chunkSize,
     [
-        {0.1},
+        {0.2},
         {
             params ["_pos", "_chunkSize"];
-            2 * ([_pos, 0.1] call LCX_fnc_scoreHouse)
+            1 * ([_pos, 50, 1] call LCX_fnc_scoreHouse)
         },
         {
             params ["_pos", "_chunkSize"];
-            0.5 * ([_pos, 20] call LCX_fnc_scoreRoad)
+            0.4 * ([_pos, 20] call LCX_fnc_scoreRoad)
         },
         {
             params ["_pos", "_chunkSize"];
