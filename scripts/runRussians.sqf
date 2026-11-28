@@ -29,7 +29,7 @@ private _chunkMap = [
         },
         {
             params ["_pos", "_chunkSize"];
-            -16 * ([_pos, blackZoneArray] call LCX_fnc_scoreMarker)
+            -16 * ([_pos, blackZoneArray + islandArray] call LCX_fnc_scoreMarker)
         }
     ]
 ] call LCX_fnc_buildChunkMap;
