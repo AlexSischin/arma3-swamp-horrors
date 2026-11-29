@@ -12,7 +12,7 @@ class EditorData
 	};
 	class ItemIDProvider
 	{
-		nextID=3888;
+		nextID=3930;
 	};
 	class MarkerIDProvider
 	{
@@ -20,10 +20,10 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={1827.7695,28.419069,606.0481};
-		dir[]={-0.26726654,-0.25712264,0.92868549};
-		up[]={-0.07111112,0.96637875,0.24709363};
-		aside[]={0.96099526,7.4505806e-09,0.27656499};
+		pos[]={1861.1373,21.436026,94.096542};
+		dir[]={-0.0061963326,-0.6152885,-0.78829569};
+		up[]={-0.0048370915,0.78828746,-0.61528629};
+		aside[]={-0.99998295,-2.9114199e-07,0.0078621097};
 	};
 };
 binarizationWanted=0;
@@ -51,13 +51,15 @@ addons[]=
 	"A3_Weapons_F_Ammoboxes",
 	"rhs_c_kraz255",
 	"A3_Structures_F_Mil_Shelters",
-	"A3_Structures_F_Research"
+	"A3_Props_F_Enoch_Military_Decontamination",
+	"A3_Structures_F_Research",
+	"A3_Signs_F"
 };
 class AddonsMetaData
 {
 	class List
 	{
-		items=18;
+		items=20;
 		class Item0
 		{
 			className="A3_Ui_F";
@@ -172,8 +174,22 @@ class AddonsMetaData
 		};
 		class Item17
 		{
+			className="A3_Props_F_Enoch";
+			name="Arma 3 Contact Platform - Decorative and Mission Objects";
+			author="Bohemia Interactive";
+			url="https://www.arma3.com";
+		};
+		class Item18
+		{
 			className="A3_Structures_F";
 			name="Arma 3 - Buildings and Structures";
+			author="Bohemia Interactive";
+			url="https://www.arma3.com";
+		};
+		class Item19
+		{
+			className="A3_Signs_F";
+			name="Arma 3 - Signs";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
@@ -182,7 +198,8 @@ class AddonsMetaData
 dlcs[]=
 {
 	"RHS_USAF",
-	"RHS_AFRF"
+	"RHS_AFRF",
+	"Enoch"
 };
 randomSeed=7486610;
 class ScenarioData
@@ -475,7 +492,6 @@ class Mission
 		year=2035;
 		month=4;
 		day=11;
-		hour=23;
 		minute=0;
 		startFogBase=5;
 		forecastFogBase=5;
@@ -484,7 +500,7 @@ class Mission
 	};
 	class Entities
 	{
-		items=42;
+		items=50;
 		class Item0
 		{
 			dataType="Marker";
@@ -1188,7 +1204,7 @@ class Mission
 					class PositionInfo
 					{
 						position[]={1858.1353,7.9823904,72.797493};
-						angles[]={0,3.7001591,-0};
+						angles[]={0,3.7001591,0};
 					};
 					side="West";
 					flags=7;
@@ -2216,23 +2232,6 @@ class Mission
 		};
 		class Item39
 		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1816.0092,4.6670089,679.11438};
-				angles[]={0,1.2677947,-0};
-			};
-			side="Empty";
-			flags=1;
-			class Attributes
-			{
-			};
-			id=3882;
-			type="Land_Research_HQ_F";
-			atlOffset=0.30101666;
-		};
-		class Item40
-		{
 			dataType="Marker";
 			position[]={1800,0.64399999,700};
 			name="marker_22";
@@ -2242,7 +2241,7 @@ class Mission
 			id=3886;
 			atlOffset=0.05400002;
 		};
-		class Item41
+		class Item40
 		{
 			dataType="Marker";
 			position[]={1800,0.89200002,700};
@@ -2257,21 +2256,274 @@ class Mission
 			id=3887;
 			atlOffset=0.30200005;
 		};
+		class Item41
+		{
+			dataType="Marker";
+			position[]={1863.6606,8.2418652,73.204597};
+			name="mine_free_zone_1";
+			markerType="RECTANGLE";
+			type="";
+			colorName="ColorWEST";
+			fillName="DiagGrid";
+			a=40;
+			b=75;
+			id=3911;
+		};
+		class Item42
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1813.0616,5.1500835,675.48492};
+				angles[]={0.029919492,1.2609521,6.2732344};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+				init="[this] call LCX_fnc_deconShower;";
+				createAsSimpleObject=1;
+			};
+			id=3918;
+			type="DeconShower_01_F";
+			atlOffset=2.3841858e-07;
+			class CustomAttributes
+			{
+				class Attribute0
+				{
+					property="Decon_Shower_DisableUserActions";
+					expression="if(_value isEqualTo true)then{_this setVariable ['bin_deconshower_disableAction',true]}else{_this setVariable ['bin_deconshower_disableAction',false]};";
+					class Value
+					{
+						class data
+						{
+							singleType="BOOL";
+							value=0;
+						};
+					};
+				};
+				class Attribute1
+				{
+					property="allowDamage";
+					expression="_this allowdamage _value;";
+					class Value
+					{
+						class data
+						{
+							singleType="BOOL";
+							value=0;
+						};
+					};
+				};
+				class Attribute2
+				{
+					property="Decon_Shower";
+					expression="if(_value isEqualTo true)then{[_this,1.5,9] spawn bin_fnc_deconShowerAnim}else{[_this] spawn bin_fnc_deconShowerAnimStop};";
+					class Value
+					{
+						class data
+						{
+							singleType="BOOL";
+							value=0;
+						};
+					};
+				};
+				nAttributes=3;
+			};
+		};
+		class Item43
+		{
+			dataType="Trigger";
+			position[]={1813.1715,4.9794579,675.60089};
+			angle=1.2612426;
+			class Attributes
+			{
+				onActivation="{" \n "    if (_x isKindOf 'DeconShower_01_F') then { " \n "        [_x] call BIN_fnc_deconShowerAnim; " \n "    }; " \n "} forEach (synchronizedObjects thisTrigger);";
+				onDeactivation="{" \n "    if (_x isKindOf 'DeconShower_01_F') then { " \n "        [_x] call BIN_fnc_deconShowerAnimStop; " \n "    }; " \n "} forEach (synchronizedObjects thisTrigger);";
+				sizeA=1.2;
+				sizeB=1.2;
+				sizeC=2;
+				repeatable=1;
+				activationBy="ANYPLAYER";
+				isRectangle=1;
+				triggerInterval=0.25;
+			};
+			id=3919;
+			type="EmptyDetectorAreaR50";
+			atlOffset=0.98011351;
+		};
+		class Item44
+		{
+			dataType="Logic";
+			class PositionInfo
+			{
+				position[]={1813.2023,4.8065186,675.50543};
+				angles[]={0,1.2612426,-0};
+			};
+			id=3920;
+			type="PHEN_CWPLUS_ModuleRemoveExposure";
+			atlOffset=0.80717421;
+		};
+		class Item45
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1816.009,4.6670017,679.11401};
+				angles[]={0,1.2677897,0};
+			};
+			side="Empty";
+			flags=1;
+			class Attributes
+			{
+			};
+			id=3882;
+			type="Land_Research_HQ_F";
+			atlOffset=0.30099973;
+			class CustomAttributes
+			{
+				class Attribute0
+				{
+					property="DoorStates";
+					expression="['init',_this,_value] call bis_fnc_3DENAttributeDoorStates;";
+					class Value
+					{
+						class data
+						{
+							singleType="ARRAY";
+							class value
+							{
+								items=3;
+								class Item0
+								{
+									class data
+									{
+										singleType="SCALAR";
+										value=1;
+									};
+								};
+								class Item1
+								{
+									class data
+									{
+										singleType="SCALAR";
+										value=0;
+									};
+								};
+								class Item2
+								{
+									class data
+									{
+										singleType="SCALAR";
+										value=0;
+									};
+								};
+							};
+						};
+					};
+				};
+				nAttributes=1;
+			};
+		};
+		class Item46
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1812.7892,6.9050636,675.53119};
+				angles[]={-0,1.2332499,0};
+			};
+			side="Empty";
+			class Attributes
+			{
+			};
+			id=3926;
+			type="RoadCone_L_F";
+			atlOffset=2.5536132;
+		};
+		class Item47
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1812.8083,1.6502595,683.1983};
+				angles[]={0,6.0151896,1.7853414e-07};
+			};
+			side="Empty";
+			class Attributes
+			{
+			};
+			id=3927;
+			type="RoadCone_F";
+			atlOffset=1.0382086;
+		};
+		class Item48
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1812.3496,1.6673437,683.03241};
+				angles[]={-0,5.9350595,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=3928;
+			type="RoadCone_F";
+		};
+		class Item49
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1811.9026,1.6673437,682.90479};
+				angles[]={-0,6.0444064,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=3929;
+			type="RoadCone_F";
+		};
 	};
 	class Connections
 	{
 		class LinkIDProvider
 		{
-			nextID=1;
+			nextID=3;
 		};
 		class Links
 		{
-			items=1;
+			items=3;
 			class Item0
 			{
 				linkID=0;
 				item0=1938;
 				item1=2250;
+				class CustomData
+				{
+					type="Sync";
+				};
+			};
+			class Item1
+			{
+				linkID=1;
+				item0=3919;
+				item1=3918;
+				class CustomData
+				{
+					type="Sync";
+				};
+			};
+			class Item2
+			{
+				linkID=2;
+				item0=3920;
+				item1=3919;
 				class CustomData
 				{
 					type="Sync";
