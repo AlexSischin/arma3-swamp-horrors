@@ -12,7 +12,7 @@ class EditorData
 	};
 	class ItemIDProvider
 	{
-		nextID=4016;
+		nextID=4097;
 	};
 	class MarkerIDProvider
 	{
@@ -20,10 +20,10 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={1866.937,16.278494,94.869194};
-		dir[]={-0.32181802,-0.38325721,-0.86577469};
-		up[]={-0.13353692,0.92363876,-0.35924825};
-		aside[]={-0.93734837,1.5381374e-08,0.34842181};
+		pos[]={1866.7668,15.079996,96.431854};
+		dir[]={-0.16961725,-0.45540977,-0.87398124};
+		up[]={-0.08676593,0.89027929,-0.44707236};
+		aside[]={-0.98169017,5.2896212e-09,0.19052069};
 	};
 };
 binarizationWanted=0;
@@ -52,19 +52,22 @@ addons[]=
 	"rhs_c_kraz255",
 	"A3_Structures_F_Mil_Shelters",
 	"A3_Props_F_Enoch_Military_Decontamination",
-	"A3_Structures_F_Research",
 	"A3_Props_F_Enoch_Military_Camps",
 	"A3_Props_F_Argo_Items_Electronics",
 	"cba_xeh",
+	"A3_Structures_F_Civ_Camping",
+	"rhs_c_a2port_car",
+	"A3_Structures_F_Research",
 	"WBK_ZombieCreatures_Units",
 	"rhs_c_troops",
-	"A3_Structures_F_Civ_Camping"
+	"rhs_c_weapons",
+	"CBRN_Weapons"
 };
 class AddonsMetaData
 {
 	class List
 	{
-		items=23;
+		items=26;
 		class Item0
 		{
 			className="A3_Ui_F";
@@ -186,37 +189,56 @@ class AddonsMetaData
 		};
 		class Item18
 		{
-			className="A3_Structures_F";
-			name="Arma 3 - Buildings and Structures";
-			author="Bohemia Interactive";
-			url="https://www.arma3.com";
-		};
-		class Item19
-		{
 			className="A3_Props_F_Argo";
 			name="Arma 3 Malden - Decorative and Mission Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item20
+		class Item19
 		{
 			className="A3_Characters_F";
 			name="Arma 3 Alpha - Characters and Clothing";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
+		class Item20
+		{
+			className="A3_Structures_F";
+			name="Arma 3 - Buildings and Structures";
+			author="Bohemia Interactive";
+			url="https://www.arma3.com";
+		};
 		class Item21
+		{
+			className="rhs_c_a2port_car";
+			name="A2 ported cars";
+			author="Red Hammer Studios";
+			url="http://www.rhsmods.org/";
+		};
+		class Item22
 		{
 			className="WBK_ZombieCreatures_Units";
 			name="WBK_ZombieCreatures";
 			author="WebKnight";
 		};
-		class Item22
+		class Item23
 		{
 			className="rhs_c_troops";
 			name="AFRF Infantry & Equipment";
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
+		};
+		class Item24
+		{
+			className="rhs_c_weapons";
+			name="AFRF Weapons Pack";
+			author="Red Hammer Studios";
+			url="http://www.rhsmods.org/";
+		};
+		class Item25
+		{
+			className="CBRN_Weapons";
+			name="CBRN_Weapons";
 		};
 	};
 };
@@ -2397,6 +2419,541 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
+				position[]={1822.8501,1.9634231,677.72339};
+				angles[]={0,4.4150276,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=3945;
+			type="Land_PortableDesk_01_olive_F";
+		};
+		class Item46
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1823.5791,1.963645,675.36249};
+				angles[]={0,4.4150276,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=3946;
+			type="Land_PortableDesk_01_olive_F";
+			atlOffset=0.00022184849;
+		};
+		class Item47
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1821.73,1.9372702,672.6955};
+				angles[]={0,2.2354002,0};
+			};
+			side="Empty";
+			class Attributes
+			{
+			};
+			id=3947;
+			type="Land_PortableCabinet_01_medical_F";
+			atlOffset=0.76999998;
+			class CustomAttributes
+			{
+				class Attribute0
+				{
+					property="ammoBox";
+					expression="[_this,_value] call bis_fnc_initAmmoBox;";
+					class Value
+					{
+						class data
+						{
+							singleType="STRING";
+							value="[[[[],[]],[[],[]],[[""FirstAidKit""],[7]],[[],[]]],false]";
+						};
+					};
+				};
+				nAttributes=1;
+			};
+		};
+		class Item48
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1822.6564,1.9375165,673.82477};
+				angles[]={0,2.8329701,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=3949;
+			type="Land_PortableCabinet_01_7drawers_olive_F";
+			atlOffset=2.0861626e-05;
+		};
+		class Item49
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1823.2078,1.9374956,673.92383};
+				angles[]={0,2.8193066,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=3953;
+			type="Land_PortableCabinet_01_bookcase_olive_F";
+		};
+		class Item50
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1823.0052,1.7404418,676.97736};
+				angles[]={0,1.4623281,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=3955;
+			type="Land_DeskChair_01_olive_F";
+		};
+		class Item51
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1821.9226,1.7405522,678.1972};
+				angles[]={0,1.28697,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=3956;
+			type="Land_DeskChair_01_olive_F";
+			atlOffset=0.0001103878;
+		};
+		class Item52
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1822.624,1.7405522,675.83844};
+				angles[]={0,0.76127958,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=3957;
+			type="Land_DeskChair_01_olive_F";
+			atlOffset=0.0001103878;
+		};
+		class Item53
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1823.6713,1.7405522,674.57141};
+				angles[]={0,1.2148767,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=3958;
+			type="Land_DeskChair_01_olive_F";
+			atlOffset=0.0001103878;
+		};
+		class Item54
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1823.755,2.536253,674.47272};
+				angles[]={0,1.8115035,0};
+			};
+			side="Empty";
+			class Attributes
+			{
+			};
+			id=3959;
+			type="Land_Laptop_02_unfolded_F";
+			atlOffset=0.44459653;
+		};
+		class Item55
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1820.27,1.5625292,677.79199};
+				angles[]={0,2.918016,0};
+			};
+			side="Empty";
+			class Attributes
+			{
+			};
+			id=3960;
+			type="Land_PortableCabinet_01_closed_olive_F";
+			atlOffset=0.81991959;
+		};
+		class Item56
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1819.5808,1.5629314,676.36096};
+				angles[]={0,2.5151682,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=3961;
+			type="Land_PortableCabinet_01_closed_olive_F";
+			atlOffset=8.1777573e-05;
+		};
+		class Item57
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1819.4656,1.6690427,673.6402};
+				angles[]={0,0.050187379,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=3962;
+			type="Land_PortableCabinet_01_closed_olive_F";
+			atlOffset=0.10619307;
+			class CustomAttributes
+			{
+				class Attribute0
+				{
+					property="ammoBox";
+					expression="[_this,_value] call bis_fnc_initAmmoBox;";
+					class Value
+					{
+						class data
+						{
+							singleType="STRING";
+							value="[[[[],[]],[[],[]],[[],[]],[[],[]]],false]";
+						};
+					};
+				};
+				nAttributes=1;
+			};
+		};
+		class Item58
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1814.9819,4.6417036,680.35712};
+				angles[]={0,4.4115953,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=3964;
+			type="Land_Device_disassembled_F";
+			atlOffset=0.17277193;
+		};
+		class Item59
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1820.2782,1.8870635,677.76923};
+				angles[]={0,3.2189689,0};
+			};
+			side="Empty";
+			class Attributes
+			{
+			};
+			id=3972;
+			type="Land_PortableCabinet_01_closed_olive_F";
+			atlOffset=0.32421386;
+		};
+		class Item60
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1818.6553,1.5629314,677.05164};
+				angles[]={0,5.196322,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=3973;
+			type="Land_PortableCabinet_01_closed_olive_F";
+			atlOffset=0.00013887882;
+		};
+		class Item61
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1820.9768,1.9380922,672.23639};
+				angles[]={0,3.0596492,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=3974;
+			type="Land_PortableCabinet_01_medical_F";
+			atlOffset=0.00048756599;
+			class CustomAttributes
+			{
+				class Attribute0
+				{
+					property="ammoBox";
+					expression="[_this,_value] call bis_fnc_initAmmoBox;";
+					class Value
+					{
+						class data
+						{
+							singleType="STRING";
+							value="[[[[],[]],[[],[]],[[""FirstAidKit""],[3]],[[],[]]],false]";
+						};
+					};
+				};
+				nAttributes=1;
+			};
+		};
+		class Item62
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1823.533,2.5348895,675.505};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=4015;
+			type="Land_Camping_Light_off_F";
+			atlOffset=0.00025057793;
+		};
+		class Item63
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1806.3188,1.6580818,684.41907};
+				angles[]={6.2631841,3.1746142,6.2631841};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+				fuel=0.38465005;
+				textures="standard";
+			};
+			id=4016;
+			type="rhs_uaz_open_MSV_01";
+			class CustomAttributes
+			{
+				class Attribute0
+				{
+					property="rhs_decalNumber_type";
+					expression="_this setVariable ['rhs_decalNumber_type', _value];[_this,[['Number', cDecals4CarsNumberPlaces, _value]]] call rhs_fnc_decalsInit";
+					class Value
+					{
+						class data
+						{
+							singleType="STRING";
+							value="Default";
+						};
+					};
+				};
+				class Attribute1
+				{
+					property="VehicleCustomization";
+					expression="if (local _this) then {([_this] + _value + [true]) call (uinamespace getvariable 'BIS_fnc_initVehicle')};";
+					class Value
+					{
+						class data
+						{
+							singleType="ARRAY";
+							class value
+							{
+								items=2;
+								class Item0
+								{
+									class data
+									{
+										singleType="ARRAY";
+										class value
+										{
+											items=2;
+											class Item0
+											{
+												class data
+												{
+													singleType="STRING";
+													value="standard";
+												};
+											};
+											class Item1
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+										};
+									};
+								};
+								class Item1
+								{
+									class data
+									{
+										singleType="ARRAY";
+										class value
+										{
+											items=4;
+											class Item0
+											{
+												class data
+												{
+													singleType="STRING";
+													value="spare_hide";
+												};
+											};
+											class Item1
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+											class Item2
+											{
+												class data
+												{
+													singleType="STRING";
+													value="light_hide";
+												};
+											};
+											class Item3
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+										};
+									};
+								};
+							};
+						};
+					};
+				};
+				class Attribute2
+				{
+					property="rhs_decalPlatoon_type";
+					expression="_this setVariable ['rhs_decalPlatoon_type', _value];";
+					class Value
+					{
+						class data
+						{
+							singleType="STRING";
+							value="Army";
+						};
+					};
+				};
+				class Attribute3
+				{
+					property="ammoBox";
+					expression="[_this,_value] call bis_fnc_initAmmoBox;";
+					class Value
+					{
+						class data
+						{
+							singleType="STRING";
+							value="[[[[],[]],[[""rhs_30Rnd_545x39_7N22_AK"",""rhs_mag_rgd5""],[4,4]],[[""FirstAidKit""],[4]],[[],[]]],false]";
+						};
+					};
+				};
+				class Attribute4
+				{
+					property="rhs_decalArmy_type";
+					expression="_this setVariable ['rhs_decalArmy_type', _value];";
+					class Value
+					{
+						class data
+						{
+							singleType="STRING";
+							value="Army";
+						};
+					};
+				};
+				class Attribute5
+				{
+					property="rhs_decalArmy";
+					expression="if(parseNumber _value >= 0)then{ [_this, [ [ 'Label', cDecalsCarsRightArmyPlaces,  _this getVariable ['rhs_decalArmy_type','Army'],call compile _value] ] ] call rhs_fnc_decalsInit};";
+					class Value
+					{
+						class data
+						{
+							singleType="STRING";
+							value="-1";
+						};
+					};
+				};
+				class Attribute6
+				{
+					property="rhs_decalPlatoon";
+					expression="if(parseNumber _value >= 0)then{ [_this, [ [ 'Label', cDecalsCarsRightPlatoonPlaces,  _this getVariable ['rhs_decalPlatoon_type','Army'],call compile _value] ] ] call rhs_fnc_decalsInit};";
+					class Value
+					{
+						class data
+						{
+							singleType="STRING";
+							value="-1";
+						};
+					};
+				};
+				nAttributes=7;
+			};
+		};
+		class Item64
+		{
+			dataType="Object";
+			class PositionInfo
+			{
 				position[]={1816.009,4.6670017,679.11401};
 				angles[]={0,1.2677897,0};
 			};
@@ -2427,7 +2984,7 @@ class Mission
 									class data
 									{
 										singleType="SCALAR";
-										value=0;
+										value=9;
 									};
 								};
 								class Item1
@@ -2466,392 +3023,39 @@ class Mission
 				nAttributes=2;
 			};
 		};
-		class Item46
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1812.74,2.5760126,681.70428};
-				angles[]={6.2736797,5.9974623,0.020232219};
-			};
-			side="Empty";
-			class Attributes
-			{
-				init="[this] call LCX_fnc_deconShower;";
-				createAsSimpleObject=1;
-			};
-			id=3931;
-			type="DeconShower_01_F";
-			atlOffset=0.96618861;
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="Decon_Shower_DisableUserActions";
-					expression="if(_value isEqualTo true)then{_this setVariable ['bin_deconshower_disableAction',true]}else{_this setVariable ['bin_deconshower_disableAction',false]};";
-					class Value
-					{
-						class data
-						{
-							singleType="BOOL";
-							value=0;
-						};
-					};
-				};
-				class Attribute1
-				{
-					property="allowDamage";
-					expression="_this allowdamage _value;";
-					class Value
-					{
-						class data
-						{
-							singleType="BOOL";
-							value=0;
-						};
-					};
-				};
-				class Attribute2
-				{
-					property="Decon_Shower";
-					expression="if(_value isEqualTo true)then{[_this,1.5,9] spawn bin_fnc_deconShowerAnim}else{[_this] spawn bin_fnc_deconShowerAnimStop};";
-					class Value
-					{
-						class data
-						{
-							singleType="BOOL";
-							value=0;
-						};
-					};
-				};
-				nAttributes=3;
-			};
-		};
-		class Item47
-		{
-			dataType="Trigger";
-			position[]={1812.6017,2.3283939,681.81738};
-			angle=5.9979486;
-			class Attributes
-			{
-				onActivation="{" \n "    if (_x isKindOf 'DeconShower_01_F') then { " \n "        [_x] call BIN_fnc_deconShowerAnim; " \n "    }; " \n "} forEach (synchronizedObjects thisTrigger);";
-				onDeactivation="{" \n "    if (_x isKindOf 'DeconShower_01_F') then { " \n "        [_x] call BIN_fnc_deconShowerAnimStop; " \n "    }; " \n "} forEach (synchronizedObjects thisTrigger);";
-				sizeA=1.2;
-				sizeB=1.2;
-				sizeC=2;
-				repeatable=1;
-				activationBy="ANYPLAYER";
-				isRectangle=1;
-				triggerInterval=0.25;
-			};
-			id=3932;
-			type="EmptyDetectorAreaR50";
-			atlOffset=0.92905116;
-		};
-		class Item48
-		{
-			dataType="Logic";
-			class PositionInfo
-			{
-				position[]={1812.6993,2.1576712,681.84607};
-				angles[]={0,5.9979486,-0};
-			};
-			id=3933;
-			type="PHEN_CWPLUS_ModuleRemoveExposure";
-			atlOffset=0.75832844;
-		};
-		class Item49
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1822.8501,1.9634231,677.72339};
-				angles[]={-0,4.4150276,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=3945;
-			type="Land_PortableDesk_01_olive_F";
-			atlOffset=0.91273564;
-		};
-		class Item50
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1823.5791,1.963645,675.36249};
-				angles[]={-0,4.4150276,0};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-			};
-			id=3946;
-			type="Land_PortableDesk_01_olive_F";
-		};
-		class Item51
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1821.7302,1.9375004,672.6955};
-				angles[]={-0,2.2354062,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=3947;
-			type="Land_PortableCabinet_01_medical_F";
-			atlOffset=0.77041757;
-		};
-		class Item52
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1822.6564,1.9375165,673.82477};
-				angles[]={-0,2.8329701,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=3949;
-			type="Land_PortableCabinet_01_7drawers_olive_F";
-			atlOffset=0.79774809;
-		};
-		class Item53
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1823.2078,1.9374956,673.92383};
-				angles[]={-0,2.8193066,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=3953;
-			type="Land_PortableCabinet_01_bookcase_olive_F";
-			atlOffset=0.79518509;
-		};
-		class Item54
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1823.0052,1.7404418,676.97736};
-				angles[]={-0,1.4623281,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=3955;
-			type="Land_DeskChair_01_olive_F";
-			atlOffset=0.88891459;
-		};
-		class Item55
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1821.9226,1.7405522,678.1972};
-				angles[]={-0,1.28697,0};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-			};
-			id=3956;
-			type="Land_DeskChair_01_olive_F";
-		};
-		class Item56
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1822.624,1.7405522,675.83844};
-				angles[]={-0,0.76127958,0};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-			};
-			id=3957;
-			type="Land_DeskChair_01_olive_F";
-		};
-		class Item57
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1823.6713,1.7405522,674.57141};
-				angles[]={-0,1.2148767,0};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-			};
-			id=3958;
-			type="Land_DeskChair_01_olive_F";
-		};
-		class Item58
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1823.755,2.536253,674.47272};
-				angles[]={-0,1.8115035,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=3959;
-			type="Land_Laptop_02_unfolded_F";
-			atlOffset=0.44459653;
-		};
-		class Item59
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1820.27,1.5625292,677.79199};
-				angles[]={0,2.918016,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=3960;
-			type="Land_PortableCabinet_01_closed_olive_F";
-			atlOffset=0.82000011;
-		};
-		class Item60
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1819.5808,1.5629314,676.36096};
-				angles[]={-0,2.5151682,0};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-			};
-			id=3961;
-			type="Land_PortableCabinet_01_closed_olive_F";
-		};
-		class Item61
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1819.4656,1.6690427,673.6402};
-				angles[]={-0,0.050187379,0};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-			};
-			id=3962;
-			type="Land_PortableCabinet_01_closed_olive_F";
-			atlOffset=0.10611129;
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="ammoBox";
-					expression="[_this,_value] call bis_fnc_initAmmoBox;";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="[[[[],[]],[[],[]],[[],[]],[[],[]]],false]";
-						};
-					};
-				};
-				nAttributes=1;
-			};
-		};
-		class Item62
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1814.9819,4.6417036,680.35712};
-				angles[]={-0,4.4115953,0};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-			};
-			id=3964;
-			type="Land_Device_disassembled_F";
-			atlOffset=0.17277193;
-		};
-		class Item63
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1820.2782,1.8870635,677.76923};
-				angles[]={0,3.2189689,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=3972;
-			type="Land_PortableCabinet_01_closed_olive_F";
-			atlOffset=0.32413208;
-		};
-		class Item64
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1818.6553,1.5629314,677.05164};
-				angles[]={-0,5.196322,0};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-			};
-			id=3973;
-			type="Land_PortableCabinet_01_closed_olive_F";
-		};
 		class Item65
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1820.9773,1.9377092,672.23645};
-				angles[]={-0,3.0596452,0};
+				position[]={1812.724,1.84312,682.18451};
+				angles[]={-0,2.8262322,0};
+			};
+			side="Empty";
+			class Attributes
+			{
+			};
+			id=4075;
+			type="Land_PortableDesk_01_olive_F";
+			atlOffset=1.025682;
+		};
+		class Item66
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1812.8275,2.3369939,682.25629};
+				angles[]={-0,4.3986254,0};
 			};
 			side="Empty";
 			flags=4;
 			class Attributes
 			{
 			};
-			id=3974;
-			type="Land_PortableCabinet_01_medical_F";
+			id=4076;
+			type="Land_PortableCabinet_01_lid_olive_F";
 		};
-		class Item66
+		class Item67
 		{
 			dataType="Group";
 			side="Independent";
@@ -2863,17 +3067,18 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={1822.4308,1.5211957,674.75067};
-						angles[]={-0,1.6931999,0};
+						position[]={1822.28,1.5097389,675};
+						angles[]={0,1.8291749,0};
 					};
 					side="Independent";
-					flags=6;
+					flags=3;
 					class Attributes
 					{
-						init="[this] spawn {" \n "    params [""_unit""];" \n "    sleep 10;" \n "    [_unit, ""rhs_msv_officer""] call LCX_fnc_setUnitLoadout;" \n "};";
+						init="[this] spawn {" \n "    params [""_unit""];" \n "    sleep 10;" \n "    [_unit, ""rhs_vmf_recon_officer_armored""] call LCX_fnc_setUnitLoadout;" \n "};";
 					};
-					id=3999;
-					type="Zombie_G_Shooter_CSAT";
+					id=4078;
+					type="Zombie_G_Shooter_FIA";
+					atlOffset=0.82400012;
 					class CustomAttributes
 					{
 						class Attribute0
@@ -2885,68 +3090,7 @@ class Mission
 								class data
 								{
 									singleType="STRING";
-									value="Male08ENG";
-								};
-							};
-						};
-						class Attribute1
-						{
-							property="pitch";
-							expression="_this setpitch _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="SCALAR";
-									value=1.05;
-								};
-							};
-						};
-						nAttributes=2;
-					};
-				};
-			};
-			class Attributes
-			{
-			};
-			id=3989;
-		};
-		class Item67
-		{
-			dataType="Group";
-			side="East";
-			class Entities
-			{
-				items=1;
-				class Item0
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={1815.96,1.4007816,674.16766};
-						angles[]={0,4.7470732,-0};
-					};
-					side="East";
-					flags=7;
-					class Attributes
-					{
-						health=0;
-						stance="Down";
-					};
-					id=4005;
-					type="rhs_msv_sergeant";
-					class CustomAttributes
-					{
-						class Attribute0
-						{
-							property="speaker";
-							expression="_this setspeaker _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="STRING";
-									value="Male01RUS";
+									value="Male02ENG";
 								};
 							};
 						};
@@ -2970,7 +3114,8 @@ class Mission
 			class Attributes
 			{
 			};
-			id=4004;
+			id=4077;
+			atlOffset=0.82400012;
 		};
 		class Item68
 		{
@@ -2984,17 +3129,18 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={1815.5927,1.4007816,678.56091};
-						angles[]={-0,5.1241064,0};
+						position[]={1816.589,1.4011583,672.289};
+						angles[]={0,3.0365412,0};
 					};
 					side="Independent";
-					flags=6;
+					flags=7;
 					class Attributes
 					{
-						init="[this] spawn {" \n "    params [""_unit""];" \n "    sleep 10;" \n "    [_unit, ""rhs_msv_officer""] call LCX_fnc_setUnitLoadout;" \n "};";
+						init="[this] spawn {" \n "    params [""_unit""];" \n "    sleep 10;" \n "    [_unit, ""rhs_vmf_recon_rifleman_scout_akm""] call LCX_fnc_setUnitLoadout;" \n "};";
 					};
-					id=4007;
-					type="Zombie_G_Shooter_CSAT";
+					id=4082;
+					type="Zombie_G_Shooter_FIA";
+					atlOffset=0.00037670135;
 					class CustomAttributes
 					{
 						class Attribute0
@@ -3006,7 +3152,7 @@ class Mission
 								class data
 								{
 									singleType="STRING";
-									value="Male08ENG";
+									value="Male02ENG";
 								};
 							};
 						};
@@ -3019,7 +3165,7 @@ class Mission
 								class data
 								{
 									singleType="SCALAR";
-									value=1.05;
+									value=1;
 								};
 							};
 						};
@@ -3030,7 +3176,8 @@ class Mission
 			class Attributes
 			{
 			};
-			id=4006;
+			id=4081;
+			atlOffset=0.00037670135;
 		};
 		class Item69
 		{
@@ -3044,17 +3191,18 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={1816.715,1.4007816,672.27234};
-						angles[]={-0,1.4372379,0};
+						position[]={1815.33,1.4003577,677.09601};
+						angles[]={0,5.2507877,0};
 					};
 					side="Independent";
-					flags=6;
+					flags=3;
 					class Attributes
 					{
-						init="[this] spawn {" \n "    params [""_unit""];" \n "    sleep 10;" \n "    [_unit, ""rhs_msv_driver""] call LCX_fnc_setUnitLoadout;" \n "};";
+						init="[this] spawn {" \n "    params [""_unit""];" \n "    sleep 10;" \n "    [_unit, ""rhs_vmf_recon_rifleman_l""] call LCX_fnc_setUnitLoadout;" \n "};";
 					};
-					id=4009;
-					type="Zombie_G_Shooter_CSAT";
+					id=4090;
+					type="Zombie_G_Shooter_FIA";
+					atlOffset=0.83699995;
 					class CustomAttributes
 					{
 						class Attribute0
@@ -3066,7 +3214,7 @@ class Mission
 								class data
 								{
 									singleType="STRING";
-									value="Male08ENG";
+									value="Male02ENG";
 								};
 							};
 						};
@@ -3079,7 +3227,7 @@ class Mission
 								class data
 								{
 									singleType="SCALAR";
-									value=1.05;
+									value=1;
 								};
 							};
 						};
@@ -3090,34 +3238,184 @@ class Mission
 			class Attributes
 			{
 			};
-			id=4008;
+			id=4089;
+			atlOffset=0.83699995;
 		};
 		class Item70
 		{
-			dataType="Object";
-			class PositionInfo
+			dataType="Group";
+			side="East";
+			class Entities
 			{
-				position[]={1823.533,2.5348895,675.505};
+				items=2;
+				class Item0
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={1597.026,5.6001635,868.4613};
+						angles[]={0,3.1229699,0};
+					};
+					side="East";
+					flags=7;
+					class Attributes
+					{
+						placementRadius=300;
+						class Inventory
+						{
+							class handgun
+							{
+								name="rhs_weap_makarov_pm";
+								class primaryMuzzleMag
+								{
+									name="rhs_mag_9x18_8_57N181S";
+									ammoLeft=8;
+								};
+							};
+							class binocular
+							{
+								name="Binocular";
+							};
+							class uniform
+							{
+								typeName="rhs_uniform_6sh122_v2";
+								isBackpack=0;
+								class MagazineCargo
+								{
+									items=2;
+									class Item0
+									{
+										name="rhs_mag_9x18_8_57N181S";
+										count=2;
+										ammoLeft=8;
+									};
+									class Item1
+									{
+										name="PHEN_FSPLUS_ChemGrenade_NovaGasGrenade";
+										count=4;
+										ammoLeft=1;
+									};
+								};
+								class ItemCargo
+								{
+									items=1;
+									class Item0
+									{
+										name="FirstAidKit";
+										count=1;
+									};
+								};
+							};
+							class vest
+							{
+								typeName="rhs_vest_pistol_holster";
+								isBackpack=0;
+								class MagazineCargo
+								{
+									items=2;
+									class Item0
+									{
+										name="rhs_mag_9x18_8_57N181S";
+										count=1;
+										ammoLeft=8;
+									};
+									class Item1
+									{
+										name="rhs_mag_rdg2_white";
+										count=1;
+										ammoLeft=1;
+									};
+								};
+							};
+							map="ItemMap";
+							compass="ItemCompass";
+							watch="ItemWatch";
+							radio="ItemRadio";
+							hmd="rhs_1PN138";
+							headgear="rhs_beret_mp1";
+						};
+					};
+					id=4095;
+					type="rhs_vmf_recon_officer";
+					atlOffset=0.00023841858;
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="speaker";
+							expression="_this setspeaker _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="Male03RUS";
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="pitch";
+							expression="_this setpitch _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="SCALAR";
+									value=0.98000002;
+								};
+							};
+						};
+						class Attribute2
+						{
+							property="face";
+							expression="_this setface _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="";
+								};
+							};
+						};
+						nAttributes=3;
+					};
+				};
+				class Item1
+				{
+					dataType="Waypoint";
+					loiterAltitude=-3.4028235e+38;
+					position[]={1597.0839,5.589859,867.89722};
+					completitionRadius=300;
+					combatMode="RED";
+					speed="LIMITED";
+					combat="STEALTH";
+					class Effects
+					{
+					};
+					showWP="NEVER";
+					id=4096;
+					type="SeekAndDestroy";
+					atlOffset=0.0002374649;
+				};
 			};
-			side="Empty";
-			flags=4;
 			class Attributes
 			{
 			};
-			id=4015;
-			type="Land_Camping_Light_off_F";
-			atlOffset=0.00025057793;
+			id=4094;
+			atlOffset=0.00023841858;
 		};
 	};
 	class Connections
 	{
 		class LinkIDProvider
 		{
-			nextID=5;
+			nextID=3;
 		};
 		class Links
 		{
-			items=5;
+			items=3;
 			class Item0
 			{
 				linkID=0;
@@ -3143,26 +3441,6 @@ class Mission
 				linkID=2;
 				item0=3920;
 				item1=3919;
-				class CustomData
-				{
-					type="Sync";
-				};
-			};
-			class Item3
-			{
-				linkID=3;
-				item0=3932;
-				item1=3931;
-				class CustomData
-				{
-					type="Sync";
-				};
-			};
-			class Item4
-			{
-				linkID=4;
-				item0=3933;
-				item1=3932;
 				class CustomData
 				{
 					type="Sync";
