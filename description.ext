@@ -96,6 +96,7 @@ class CfgFunctions
             class enableMagazineRepack {};
             class setUnitLoadout {};
             class throwCbrnGrenade {};
+            class artillery {};
 
             // Markers.
             class visualizePoint {};

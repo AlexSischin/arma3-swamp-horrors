@@ -5,14 +5,14 @@ class EditorData
 	angleGridStep=0.017453292;
 	scaleGridStep=1;
 	autoGroupingDist=10;
-	toggles=513;
+	toggles=1;
 	mods[]=
 	{
 		"WBK_Zombies_AdvancedEditorSettings"
 	};
 	class ItemIDProvider
 	{
-		nextID=4148;
+		nextID=4204;
 	};
 	class MarkerIDProvider
 	{
@@ -20,10 +20,10 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={287.98184,9.2534924,1526.4727};
-		dir[]={0.89338487,-0.39669725,0.21152678};
-		up[]={0.38611448,0.91787821,0.09142369};
-		aside[]={0.23042578,1.7894854e-07,-0.97320199};
+		pos[]={1259.0868,38.435532,554.45581};
+		dir[]={-0.12109351,-0.45379084,0.88284302};
+		up[]={-0.061666016,0.89110821,0.44958162};
+		aside[]={0.99072516,6.1118044e-10,0.13589089};
 	};
 };
 binarizationWanted=0;
@@ -54,7 +54,6 @@ addons[]=
 	"A3_Props_F_Enoch_Military_Decontamination",
 	"A3_Props_F_Enoch_Military_Camps",
 	"A3_Structures_F_Civ_Camping",
-	"rhs_c_a2port_car",
 	"A3_Structures_F_Research",
 	"WBK_ZombieCreatures_Units",
 	"rhs_c_troops",
@@ -65,7 +64,8 @@ addons[]=
 	"A3_Structures_F_Items_Documents",
 	"A3_Structures_F_EPC_Items_Documents",
 	"A3_Data_F_Curator_Intel",
-	"cba_xeh"
+	"cba_xeh",
+	"rhs_c_a2port_car"
 };
 class AddonsMetaData
 {
@@ -200,61 +200,61 @@ class AddonsMetaData
 		};
 		class Item19
 		{
-			className="rhs_c_a2port_car";
-			name="A2 ported cars";
-			author="Red Hammer Studios";
-			url="http://www.rhsmods.org/";
-		};
-		class Item20
-		{
 			className="WBK_ZombieCreatures_Units";
 			name="WBK_ZombieCreatures";
 			author="WebKnight";
 		};
-		class Item21
+		class Item20
 		{
 			className="rhs_c_troops";
 			name="AFRF Infantry & Equipment";
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
 		};
-		class Item22
+		class Item21
 		{
 			className="rhs_c_weapons";
 			name="AFRF Weapons Pack";
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
 		};
-		class Item23
+		class Item22
 		{
 			className="CBRN_Weapons";
 			name="CBRN_Weapons";
 		};
-		class Item24
+		class Item23
 		{
 			className="A3_Structures_F_Heli";
 			name="Arma 3 Helicopters - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item25
+		class Item24
 		{
 			className="CBRN_Assets";
 			name="CBRN_Assets";
 		};
-		class Item26
+		class Item25
 		{
 			className="A3_Data_F_Curator";
 			name="Arma 3 Zeus Update - Main Configuration";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item27
+		class Item26
 		{
 			className="A3_Characters_F";
 			name="Arma 3 Alpha - Characters and Clothing";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
+		};
+		class Item27
+		{
+			className="rhs_c_a2port_car";
+			name="A2 ported cars";
+			author="Red Hammer Studios";
+			url="http://www.rhsmods.org/";
 		};
 	};
 };
@@ -2286,7 +2286,7 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1858.4869,10.183193,73.87677};
+				position[]={1858.4869,10.183218,73.877052};
 				angles[]={6.1934276,3.5620816,0.049958061};
 			};
 			side="Empty";
@@ -2752,8 +2752,947 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1806.3188,1.6580818,684.41907};
-				angles[]={6.2631841,3.1746142,6.2631841};
+				position[]={1816.009,4.6670017,679.11401};
+				angles[]={0,1.2677897,0};
+			};
+			side="Empty";
+			flags=1;
+			class Attributes
+			{
+			};
+			id=3882;
+			type="Land_Research_HQ_F";
+			atlOffset=0.30099973;
+			class CustomAttributes
+			{
+				class Attribute0
+				{
+					property="DoorStates";
+					expression="['init',_this,_value] call bis_fnc_3DENAttributeDoorStates;";
+					class Value
+					{
+						class data
+						{
+							singleType="ARRAY";
+							class value
+							{
+								items=3;
+								class Item0
+								{
+									class data
+									{
+										singleType="SCALAR";
+										value=8;
+									};
+								};
+								class Item1
+								{
+									class data
+									{
+										singleType="SCALAR";
+										value=0;
+									};
+								};
+								class Item2
+								{
+									class data
+									{
+										singleType="SCALAR";
+										value=0;
+									};
+								};
+							};
+						};
+					};
+				};
+				class Attribute1
+				{
+					property="allowDamage";
+					expression="_this allowdamage _value;";
+					class Value
+					{
+						class data
+						{
+							singleType="BOOL";
+							value=1;
+						};
+					};
+				};
+				nAttributes=2;
+			};
+		};
+		class Item62
+		{
+			dataType="Group";
+			side="Independent";
+			class Entities
+			{
+				items=1;
+				class Item0
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={1822.28,1.5097389,675};
+						angles[]={0,1.8291749,0};
+					};
+					side="Independent";
+					flags=3;
+					class Attributes
+					{
+						init="[this] spawn {" \n "    params [""_unit""];" \n "    sleep 10;" \n "    [_unit, ""rhs_vmf_recon_officer_armored""] call LCX_fnc_setUnitLoadout;" \n "};";
+					};
+					id=4078;
+					type="Zombie_G_Shooter_FIA";
+					atlOffset=0.82400012;
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="speaker";
+							expression="_this setspeaker _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="Male02ENG";
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="pitch";
+							expression="_this setpitch _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="SCALAR";
+									value=1;
+								};
+							};
+						};
+						nAttributes=2;
+					};
+				};
+			};
+			class Attributes
+			{
+			};
+			id=4077;
+			atlOffset=0.82400012;
+		};
+		class Item63
+		{
+			dataType="Group";
+			side="Independent";
+			class Entities
+			{
+				items=1;
+				class Item0
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={1816.589,1.4011583,672.289};
+						angles[]={0,3.0365412,0};
+					};
+					side="Independent";
+					flags=7;
+					class Attributes
+					{
+						init="[this] spawn {" \n "    params [""_unit""];" \n "    sleep 10;" \n "    [_unit, ""rhs_vmf_recon_rifleman_scout_akm""] call LCX_fnc_setUnitLoadout;" \n "};";
+					};
+					id=4082;
+					type="Zombie_G_Shooter_FIA";
+					atlOffset=0.00037670135;
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="speaker";
+							expression="_this setspeaker _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="Male02ENG";
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="pitch";
+							expression="_this setpitch _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="SCALAR";
+									value=1;
+								};
+							};
+						};
+						nAttributes=2;
+					};
+				};
+			};
+			class Attributes
+			{
+			};
+			id=4081;
+			atlOffset=0.00037670135;
+		};
+		class Item64
+		{
+			dataType="Group";
+			side="Independent";
+			class Entities
+			{
+				items=1;
+				class Item0
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={1815.33,1.4003577,677.09601};
+						angles[]={0,5.2507877,0};
+					};
+					side="Independent";
+					flags=3;
+					class Attributes
+					{
+						init="[this] spawn {" \n "    params [""_unit""];" \n "    sleep 10;" \n "    [_unit, ""rhs_vmf_recon_rifleman_l""] call LCX_fnc_setUnitLoadout;" \n "};";
+					};
+					id=4090;
+					type="Zombie_G_Shooter_FIA";
+					atlOffset=0.83699995;
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="speaker";
+							expression="_this setspeaker _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="Male02ENG";
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="pitch";
+							expression="_this setpitch _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="SCALAR";
+									value=1;
+								};
+							};
+						};
+						nAttributes=2;
+					};
+				};
+			};
+			class Attributes
+			{
+			};
+			id=4089;
+			atlOffset=0.83699995;
+		};
+		class Item65
+		{
+			dataType="Group";
+			side="East";
+			class Entities
+			{
+				items=1;
+				class Item0
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={302.43481,2.3412056,1532.796};
+						angles[]={0,2.1280684,-0};
+					};
+					side="East";
+					flags=7;
+					class Attributes
+					{
+						init="this disableAI ""PATH"";";
+						name="coward";
+						class Inventory
+						{
+							class handgun
+							{
+								name="rhs_weap_pb_6p9";
+								muzzle="rhs_acc_6p9_suppressor";
+								class primaryMuzzleMag
+								{
+									name="rhs_mag_9x18_8_57N181S";
+									ammoLeft=8;
+								};
+							};
+							class binocular
+							{
+								name="Binocular";
+							};
+							class uniform
+							{
+								typeName="U_CBRN_B_black";
+								isBackpack=0;
+								class MagazineCargo
+								{
+									items=2;
+									class Item0
+									{
+										name="PHEN_FSPLUS_ChemGrenade_NovaGasGrenade";
+										count=9;
+										ammoLeft=1;
+									};
+									class Item1
+									{
+										name="rhs_mag_9x18_8_57N181S";
+										count=5;
+										ammoLeft=8;
+									};
+								};
+								class ItemCargo
+								{
+									items=2;
+									class Item0
+									{
+										name="FirstAidKit";
+										count=2;
+									};
+									class Item1
+									{
+										name="CBRN_gasmaskFilter";
+										count=4;
+									};
+								};
+							};
+							class vest
+							{
+								typeName="rhs_vest_pistol_holster";
+								isBackpack=0;
+								class MagazineCargo
+								{
+									items=1;
+									class Item0
+									{
+										name="rhs_mag_rdg2_white";
+										count=1;
+										ammoLeft=1;
+									};
+								};
+							};
+							map="ItemMap";
+							compass="ItemCompass";
+							watch="ItemWatch";
+							radio="ItemRadio";
+							gps="ItemGPS";
+							goggles="G_CBRN_B_black";
+							hmd="rhs_1PN138";
+							headgear="rhs_altyn_novisor";
+						};
+					};
+					id=4095;
+					type="rhs_vmf_recon_officer";
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="speaker";
+							expression="_this setspeaker _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="Male03RUS";
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="pitch";
+							expression="_this setpitch _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="SCALAR";
+									value=0.98000002;
+								};
+							};
+						};
+						class Attribute2
+						{
+							property="face";
+							expression="_this setface _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="";
+								};
+							};
+						};
+						nAttributes=3;
+					};
+				};
+			};
+			class Attributes
+			{
+				behaviour="STEALTH";
+				speedMode="LIMITED";
+			};
+			id=4094;
+		};
+		class Item66
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1812.809,2.62536,681.71198};
+				angles[]={0,5.9600372,0};
+			};
+			side="Empty";
+			class Attributes
+			{
+				init="[this] call LCX_fnc_deconShower;";
+				createAsSimpleObject=1;
+			};
+			id=4098;
+			type="DeconShower_01_F";
+			atlOffset=1.0150001;
+			class CustomAttributes
+			{
+				class Attribute0
+				{
+					property="Decon_Shower_DisableUserActions";
+					expression="if(_value isEqualTo true)then{_this setVariable ['bin_deconshower_disableAction',true]}else{_this setVariable ['bin_deconshower_disableAction',false]};";
+					class Value
+					{
+						class data
+						{
+							singleType="BOOL";
+							value=0;
+						};
+					};
+				};
+				class Attribute1
+				{
+					property="allowDamage";
+					expression="_this allowdamage _value;";
+					class Value
+					{
+						class data
+						{
+							singleType="BOOL";
+							value=1;
+						};
+					};
+				};
+				class Attribute2
+				{
+					property="Decon_Shower";
+					expression="if(_value isEqualTo true)then{[_this,1.5,9] spawn bin_fnc_deconShowerAnim}else{[_this] spawn bin_fnc_deconShowerAnimStop};";
+					class Value
+					{
+						class data
+						{
+							singleType="BOOL";
+							value=0;
+						};
+					};
+				};
+				nAttributes=3;
+			};
+		};
+		class Item67
+		{
+			dataType="Trigger";
+			position[]={1812.6918,2.4130914,681.82025};
+			angle=5.9603224;
+			class Attributes
+			{
+				onActivation="{" \n "    if (_x isKindOf 'DeconShower_01_F') then { " \n "        [_x] call BIN_fnc_deconShowerAnim; " \n "    }; " \n "} forEach (synchronizedObjects thisTrigger);";
+				onDeactivation="{" \n "    if (_x isKindOf 'DeconShower_01_F') then { " \n "        [_x] call BIN_fnc_deconShowerAnimStop; " \n "    }; " \n "} forEach (synchronizedObjects thisTrigger);";
+				sizeA=1.2;
+				sizeB=1.2;
+				sizeC=2;
+				repeatable=1;
+				activationBy="ANYPLAYER";
+				isRectangle=1;
+				triggerInterval=0.25;
+			};
+			id=4099;
+			type="EmptyDetectorAreaR50";
+			atlOffset=1.0137486;
+		};
+		class Item68
+		{
+			dataType="Logic";
+			class PositionInfo
+			{
+				position[]={1812.7867,2.2385502,681.85236};
+				angles[]={0,5.9603248,0};
+			};
+			id=4100;
+			type="PHEN_CWPLUS_ModuleRemoveExposure";
+			atlOffset=0.83920741;
+		};
+		class Item69
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1822.9739,2.5039139,677.81287};
+				angles[]={0,1.3284459,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=4108;
+			type="Land_Microwave_01_F";
+		};
+		class Item70
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1823.7252,2.6567767,674.69788};
+				angles[]={0,1.5991729,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=4112;
+			type="CBRN_MultiScreenComputer_V2";
+		};
+		class Item71
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1820.2664,2.441987,673.17981};
+				angles[]={0,0.25911728,0};
+			};
+			side="Empty";
+			class Attributes
+			{
+			};
+			id=4118;
+			type="CBRN_Tripodscreen_Large_v2";
+			atlOffset=0.67155242;
+		};
+		class Item72
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={303.34,2.4469547,1530.819};
+				angles[]={0,0.67966616,0};
+			};
+			side="Empty";
+			flags=1;
+			class Attributes
+			{
+			};
+			id=4123;
+			type="Land_Research_house_V1_F";
+			atlOffset=0.64999998;
+			class CustomAttributes
+			{
+				class Attribute0
+				{
+					property="DoorStates";
+					expression="['init',_this,_value] call bis_fnc_3DENAttributeDoorStates;";
+					class Value
+					{
+						class data
+						{
+							singleType="ARRAY";
+							class value
+							{
+								items=3;
+								class Item0
+								{
+									class data
+									{
+										singleType="SCALAR";
+										value=0;
+									};
+								};
+								class Item1
+								{
+									class data
+									{
+										singleType="SCALAR";
+										value=0;
+									};
+								};
+								class Item2
+								{
+									class data
+									{
+										singleType="SCALAR";
+										value=0;
+									};
+								};
+							};
+						};
+					};
+				};
+				nAttributes=1;
+			};
+		};
+		class Item73
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={298.76764,2.715122,1524.9048};
+				angles[]={0,3.8185127,0};
+			};
+			side="Empty";
+			flags=1;
+			class Attributes
+			{
+			};
+			id=4124;
+			type="Land_Research_house_V1_ruins_F";
+			atlOffset=0.34916556;
+		};
+		class Item74
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1823.5562,2.4233108,675.23383};
+				angles[]={0,1.2340924,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=4125;
+			type="Land_File2_F";
+		};
+		class Item75
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={304.39499,3.5381389,1530.8988};
+				angles[]={0,3.811878,0};
+			};
+			side="Empty";
+			class Attributes
+			{
+				init="[this] call LCX_fnc_deconShower;";
+				createAsSimpleObject=1;
+			};
+			id=4127;
+			type="DeconShower_01_F";
+			atlOffset=1.2772326;
+			class CustomAttributes
+			{
+				class Attribute0
+				{
+					property="Decon_Shower_DisableUserActions";
+					expression="if(_value isEqualTo true)then{_this setVariable ['bin_deconshower_disableAction',true]}else{_this setVariable ['bin_deconshower_disableAction',false]};";
+					class Value
+					{
+						class data
+						{
+							singleType="BOOL";
+							value=0;
+						};
+					};
+				};
+				class Attribute1
+				{
+					property="allowDamage";
+					expression="_this allowdamage _value;";
+					class Value
+					{
+						class data
+						{
+							singleType="BOOL";
+							value=1;
+						};
+					};
+				};
+				class Attribute2
+				{
+					property="Decon_Shower";
+					expression="if(_value isEqualTo true)then{[_this,1.5,9] spawn bin_fnc_deconShowerAnim}else{[_this] spawn bin_fnc_deconShowerAnimStop};";
+					class Value
+					{
+						class data
+						{
+							singleType="BOOL";
+							value=0;
+						};
+					};
+				};
+				nAttributes=3;
+			};
+		};
+		class Item76
+		{
+			dataType="Trigger";
+			position[]={304.02515,3.3976989,1530.3733};
+			angle=3.8121722;
+			class Attributes
+			{
+				onActivation="{" \n "    if (_x isKindOf 'DeconShower_01_F') then { " \n "        [_x] call BIN_fnc_deconShowerAnim; " \n "    }; " \n "} forEach (synchronizedObjects thisTrigger);";
+				onDeactivation="{" \n "    if (_x isKindOf 'DeconShower_01_F') then { " \n "        [_x] call BIN_fnc_deconShowerAnimStop; " \n "    }; " \n "} forEach (synchronizedObjects thisTrigger);";
+				sizeA=1.2;
+				sizeB=1.2;
+				sizeC=2;
+				repeatable=1;
+				activationBy="ANYPLAYER";
+				isRectangle=1;
+				triggerInterval=0.25;
+			};
+			id=4128;
+			type="EmptyDetectorAreaR50";
+			atlOffset=1.0579321;
+		};
+		class Item77
+		{
+			dataType="Logic";
+			class PositionInfo
+			{
+				position[]={303.94641,3.220335,1530.4353};
+				angles[]={0,3.8121724,0};
+			};
+			id=4129;
+			type="PHEN_CWPLUS_ModuleRemoveExposure";
+			atlOffset=0.88056827;
+		};
+		class Item78
+		{
+			dataType="Marker";
+			position[]={327.07532,-1.1719445,1558.599};
+			name="marker_24";
+			text="Research lab";
+			type="mil_unknown";
+			colorName="ColorEAST";
+			id=4130;
+		};
+		class Item79
+		{
+			dataType="Marker";
+			position[]={327.07532,-1.1719445,1558.599};
+			name="marker_25";
+			markerType="ELLIPSE";
+			type="";
+			colorName="ColorEAST";
+			fillName="Border";
+			a=100;
+			b=100;
+			drawBorder=1;
+			id=4131;
+		};
+		class Item80
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={306.73944,2.9047449,1532.9631};
+				angles[]={0,3.8241971,0};
+			};
+			side="Empty";
+			class Attributes
+			{
+			};
+			id=4135;
+			type="Land_PortableDesk_01_olive_F";
+			atlOffset=1.1080509;
+		};
+		class Item81
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={305.40848,2.634335,1534.1135};
+				angles[]={0,3.818949,0};
+			};
+			side="Empty";
+			class Attributes
+			{
+			};
+			id=4136;
+			type="Land_PortableCabinet_01_closed_olive_F";
+			atlOffset=1.14495;
+		};
+		class Item82
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={305.42618,2.9583652,1534.1311};
+				angles[]={0,3.818949,0};
+			};
+			side="Empty";
+			class Attributes
+			{
+			};
+			id=4137;
+			type="Land_PortableCabinet_01_closed_olive_F";
+			atlOffset=0.31897426;
+		};
+		class Item83
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={305.42654,3.2871506,1534.1312};
+				angles[]={0,3.818949,0};
+			};
+			side="Empty";
+			class Attributes
+			{
+			};
+			id=4138;
+			type="Land_PortableCabinet_01_closed_olive_F";
+			atlOffset=0.64775968;
+		};
+		class Item84
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={305.44424,3.6118431,1534.1488};
+				angles[]={0,3.818949,0};
+			};
+			side="Empty";
+			class Attributes
+			{
+			};
+			id=4139;
+			type="Land_PortableCabinet_01_closed_olive_F";
+			atlOffset=0.97245216;
+		};
+		class Item85
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={304.5705,2.883038,1534.8622};
+				angles[]={0,0.67488617,0};
+			};
+			side="Empty";
+			class Attributes
+			{
+			};
+			id=4141;
+			type="Land_PortableCabinet_01_7drawers_olive_F";
+			atlOffset=1.2966329;
+		};
+		class Item86
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={304.13297,2.89375,1535.2054};
+				angles[]={0,0.67488617,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=4142;
+			type="Land_PortableCabinet_01_7drawers_olive_F";
+		};
+		class Item87
+		{
+			dataType="Trigger";
+			position[]={305.05701,1.0399866,1530.311};
+			class Attributes
+			{
+				onActivation="[coward] call LCX_fnc_throwCbrnGrenade;";
+				sizeA=10;
+				sizeB=10;
+				activationType="EAST D";
+				activationBy="ANYPLAYER";
+			};
+			id=4143;
+			type="EmptyDetectorAreaR50";
+		};
+		class Item88
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={305.93591,3.3531265,1533.4994};
+				angles[]={0,0.62131172,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=4144;
+			type="Land_Document_01_F";
+		};
+		class Item89
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={306.18259,3.4115822,1533.5503};
+				angles[]={0,0.7512601,0};
+			};
+			side="Empty";
+			class Attributes
+			{
+			};
+			id=4145;
+			type="Intel_File1_F";
+			atlOffset=0.055167198;
+		};
+		class Item90
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={306.34119,3.3682985,1533.3309};
+			};
+			side="Empty";
+			class Attributes
+			{
+			};
+			id=4146;
+			type="Intel_File2_F";
+			atlOffset=0.01312542;
+		};
+		class Item91
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1804.3608,1.6780806,682.9469};
+				angles[]={6.2731848,3.1746142,6.2631893};
 			};
 			side="Empty";
 			flags=4;
@@ -2764,7 +3703,7 @@ class Mission
 			};
 			id=4016;
 			type="rhs_uaz_open_MSV_01";
-			atlOffset=-2.9802322e-08;
+			atlOffset=-6.2048435e-05;
 			class CustomAttributes
 			{
 				class Attribute0
@@ -2933,945 +3872,6 @@ class Mission
 				};
 				nAttributes=7;
 			};
-		};
-		class Item62
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1816.009,4.6670017,679.11401};
-				angles[]={0,1.2677897,0};
-			};
-			side="Empty";
-			flags=1;
-			class Attributes
-			{
-			};
-			id=3882;
-			type="Land_Research_HQ_F";
-			atlOffset=0.30099973;
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="DoorStates";
-					expression="['init',_this,_value] call bis_fnc_3DENAttributeDoorStates;";
-					class Value
-					{
-						class data
-						{
-							singleType="ARRAY";
-							class value
-							{
-								items=3;
-								class Item0
-								{
-									class data
-									{
-										singleType="SCALAR";
-										value=8;
-									};
-								};
-								class Item1
-								{
-									class data
-									{
-										singleType="SCALAR";
-										value=0;
-									};
-								};
-								class Item2
-								{
-									class data
-									{
-										singleType="SCALAR";
-										value=0;
-									};
-								};
-							};
-						};
-					};
-				};
-				class Attribute1
-				{
-					property="allowDamage";
-					expression="_this allowdamage _value;";
-					class Value
-					{
-						class data
-						{
-							singleType="BOOL";
-							value=1;
-						};
-					};
-				};
-				nAttributes=2;
-			};
-		};
-		class Item63
-		{
-			dataType="Group";
-			side="Independent";
-			class Entities
-			{
-				items=1;
-				class Item0
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={1822.28,1.5097389,675};
-						angles[]={0,1.8291749,0};
-					};
-					side="Independent";
-					flags=3;
-					class Attributes
-					{
-						init="[this] spawn {" \n "    params [""_unit""];" \n "    sleep 10;" \n "    [_unit, ""rhs_vmf_recon_officer_armored""] call LCX_fnc_setUnitLoadout;" \n "};";
-					};
-					id=4078;
-					type="Zombie_G_Shooter_FIA";
-					atlOffset=0.82400012;
-					class CustomAttributes
-					{
-						class Attribute0
-						{
-							property="speaker";
-							expression="_this setspeaker _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="STRING";
-									value="Male02ENG";
-								};
-							};
-						};
-						class Attribute1
-						{
-							property="pitch";
-							expression="_this setpitch _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="SCALAR";
-									value=1;
-								};
-							};
-						};
-						nAttributes=2;
-					};
-				};
-			};
-			class Attributes
-			{
-			};
-			id=4077;
-			atlOffset=0.82400012;
-		};
-		class Item64
-		{
-			dataType="Group";
-			side="Independent";
-			class Entities
-			{
-				items=1;
-				class Item0
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={1816.589,1.4011583,672.289};
-						angles[]={0,3.0365412,0};
-					};
-					side="Independent";
-					flags=7;
-					class Attributes
-					{
-						init="[this] spawn {" \n "    params [""_unit""];" \n "    sleep 10;" \n "    [_unit, ""rhs_vmf_recon_rifleman_scout_akm""] call LCX_fnc_setUnitLoadout;" \n "};";
-					};
-					id=4082;
-					type="Zombie_G_Shooter_FIA";
-					atlOffset=0.00037670135;
-					class CustomAttributes
-					{
-						class Attribute0
-						{
-							property="speaker";
-							expression="_this setspeaker _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="STRING";
-									value="Male02ENG";
-								};
-							};
-						};
-						class Attribute1
-						{
-							property="pitch";
-							expression="_this setpitch _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="SCALAR";
-									value=1;
-								};
-							};
-						};
-						nAttributes=2;
-					};
-				};
-			};
-			class Attributes
-			{
-			};
-			id=4081;
-			atlOffset=0.00037670135;
-		};
-		class Item65
-		{
-			dataType="Group";
-			side="Independent";
-			class Entities
-			{
-				items=1;
-				class Item0
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={1815.33,1.4003577,677.09601};
-						angles[]={0,5.2507877,0};
-					};
-					side="Independent";
-					flags=3;
-					class Attributes
-					{
-						init="[this] spawn {" \n "    params [""_unit""];" \n "    sleep 10;" \n "    [_unit, ""rhs_vmf_recon_rifleman_l""] call LCX_fnc_setUnitLoadout;" \n "};";
-					};
-					id=4090;
-					type="Zombie_G_Shooter_FIA";
-					atlOffset=0.83699995;
-					class CustomAttributes
-					{
-						class Attribute0
-						{
-							property="speaker";
-							expression="_this setspeaker _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="STRING";
-									value="Male02ENG";
-								};
-							};
-						};
-						class Attribute1
-						{
-							property="pitch";
-							expression="_this setpitch _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="SCALAR";
-									value=1;
-								};
-							};
-						};
-						nAttributes=2;
-					};
-				};
-			};
-			class Attributes
-			{
-			};
-			id=4089;
-			atlOffset=0.83699995;
-		};
-		class Item66
-		{
-			dataType="Group";
-			side="East";
-			class Entities
-			{
-				items=1;
-				class Item0
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={302.43481,2.3412056,1532.796};
-						angles[]={0,2.1280684,-0};
-					};
-					side="East";
-					flags=7;
-					class Attributes
-					{
-						init="this disableAI ""PATH"";";
-						name="coward";
-						class Inventory
-						{
-							class handgun
-							{
-								name="rhs_weap_pb_6p9";
-								muzzle="rhs_acc_6p9_suppressor";
-								class primaryMuzzleMag
-								{
-									name="rhs_mag_9x18_8_57N181S";
-									ammoLeft=8;
-								};
-							};
-							class binocular
-							{
-								name="Binocular";
-							};
-							class uniform
-							{
-								typeName="U_CBRN_B_black";
-								isBackpack=0;
-								class MagazineCargo
-								{
-									items=2;
-									class Item0
-									{
-										name="PHEN_FSPLUS_ChemGrenade_NovaGasGrenade";
-										count=9;
-										ammoLeft=1;
-									};
-									class Item1
-									{
-										name="rhs_mag_9x18_8_57N181S";
-										count=5;
-										ammoLeft=8;
-									};
-								};
-								class ItemCargo
-								{
-									items=2;
-									class Item0
-									{
-										name="FirstAidKit";
-										count=2;
-									};
-									class Item1
-									{
-										name="CBRN_gasmaskFilter";
-										count=4;
-									};
-								};
-							};
-							class vest
-							{
-								typeName="rhs_vest_pistol_holster";
-								isBackpack=0;
-								class MagazineCargo
-								{
-									items=1;
-									class Item0
-									{
-										name="rhs_mag_rdg2_white";
-										count=1;
-										ammoLeft=1;
-									};
-								};
-							};
-							map="ItemMap";
-							compass="ItemCompass";
-							watch="ItemWatch";
-							radio="ItemRadio";
-							gps="ItemGPS";
-							goggles="G_CBRN_B_black";
-							hmd="rhs_1PN138";
-							headgear="rhs_altyn_novisor";
-						};
-					};
-					id=4095;
-					type="rhs_vmf_recon_officer";
-					class CustomAttributes
-					{
-						class Attribute0
-						{
-							property="speaker";
-							expression="_this setspeaker _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="STRING";
-									value="Male03RUS";
-								};
-							};
-						};
-						class Attribute1
-						{
-							property="pitch";
-							expression="_this setpitch _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="SCALAR";
-									value=0.98000002;
-								};
-							};
-						};
-						class Attribute2
-						{
-							property="face";
-							expression="_this setface _value;";
-							class Value
-							{
-								class data
-								{
-									singleType="STRING";
-									value="";
-								};
-							};
-						};
-						nAttributes=3;
-					};
-				};
-			};
-			class Attributes
-			{
-				behaviour="STEALTH";
-				speedMode="LIMITED";
-			};
-			id=4094;
-		};
-		class Item67
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1812.809,2.62536,681.71198};
-				angles[]={0,5.9600372,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-				init="[this] call LCX_fnc_deconShower;";
-				createAsSimpleObject=1;
-			};
-			id=4098;
-			type="DeconShower_01_F";
-			atlOffset=1.0150001;
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="Decon_Shower_DisableUserActions";
-					expression="if(_value isEqualTo true)then{_this setVariable ['bin_deconshower_disableAction',true]}else{_this setVariable ['bin_deconshower_disableAction',false]};";
-					class Value
-					{
-						class data
-						{
-							singleType="BOOL";
-							value=0;
-						};
-					};
-				};
-				class Attribute1
-				{
-					property="allowDamage";
-					expression="_this allowdamage _value;";
-					class Value
-					{
-						class data
-						{
-							singleType="BOOL";
-							value=1;
-						};
-					};
-				};
-				class Attribute2
-				{
-					property="Decon_Shower";
-					expression="if(_value isEqualTo true)then{[_this,1.5,9] spawn bin_fnc_deconShowerAnim}else{[_this] spawn bin_fnc_deconShowerAnimStop};";
-					class Value
-					{
-						class data
-						{
-							singleType="BOOL";
-							value=0;
-						};
-					};
-				};
-				nAttributes=3;
-			};
-		};
-		class Item68
-		{
-			dataType="Trigger";
-			position[]={1812.6918,2.4130914,681.82025};
-			angle=5.9603224;
-			class Attributes
-			{
-				onActivation="{" \n "    if (_x isKindOf 'DeconShower_01_F') then { " \n "        [_x] call BIN_fnc_deconShowerAnim; " \n "    }; " \n "} forEach (synchronizedObjects thisTrigger);";
-				onDeactivation="{" \n "    if (_x isKindOf 'DeconShower_01_F') then { " \n "        [_x] call BIN_fnc_deconShowerAnimStop; " \n "    }; " \n "} forEach (synchronizedObjects thisTrigger);";
-				sizeA=1.2;
-				sizeB=1.2;
-				sizeC=2;
-				repeatable=1;
-				activationBy="ANYPLAYER";
-				isRectangle=1;
-				triggerInterval=0.25;
-			};
-			id=4099;
-			type="EmptyDetectorAreaR50";
-			atlOffset=1.0137486;
-		};
-		class Item69
-		{
-			dataType="Logic";
-			class PositionInfo
-			{
-				position[]={1812.7867,2.2385502,681.85236};
-				angles[]={0,5.9603248,0};
-			};
-			id=4100;
-			type="PHEN_CWPLUS_ModuleRemoveExposure";
-			atlOffset=0.83920741;
-		};
-		class Item70
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1822.9739,2.5039139,677.81287};
-				angles[]={0,1.3284459,0};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-			};
-			id=4108;
-			type="Land_Microwave_01_F";
-		};
-		class Item71
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1823.7252,2.6567767,674.69788};
-				angles[]={0,1.5991729,0};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-			};
-			id=4112;
-			type="CBRN_MultiScreenComputer_V2";
-		};
-		class Item72
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1820.2664,2.441987,673.17981};
-				angles[]={0,0.25911728,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=4118;
-			type="CBRN_Tripodscreen_Large_v2";
-			atlOffset=0.67155242;
-		};
-		class Item73
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={303.34,2.4469547,1530.819};
-				angles[]={0,0.67966616,0};
-			};
-			side="Empty";
-			flags=1;
-			class Attributes
-			{
-			};
-			id=4123;
-			type="Land_Research_house_V1_F";
-			atlOffset=0.64999998;
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="DoorStates";
-					expression="['init',_this,_value] call bis_fnc_3DENAttributeDoorStates;";
-					class Value
-					{
-						class data
-						{
-							singleType="ARRAY";
-							class value
-							{
-								items=3;
-								class Item0
-								{
-									class data
-									{
-										singleType="SCALAR";
-										value=0;
-									};
-								};
-								class Item1
-								{
-									class data
-									{
-										singleType="SCALAR";
-										value=0;
-									};
-								};
-								class Item2
-								{
-									class data
-									{
-										singleType="SCALAR";
-										value=0;
-									};
-								};
-							};
-						};
-					};
-				};
-				nAttributes=1;
-			};
-		};
-		class Item74
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={298.76764,2.715122,1524.9048};
-				angles[]={0,3.8185127,0};
-			};
-			side="Empty";
-			flags=1;
-			class Attributes
-			{
-			};
-			id=4124;
-			type="Land_Research_house_V1_ruins_F";
-			atlOffset=0.34916556;
-		};
-		class Item75
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1823.5562,2.4233108,675.23383};
-				angles[]={0,1.2340924,0};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-			};
-			id=4125;
-			type="Land_File2_F";
-		};
-		class Item76
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={304.39499,3.5381389,1530.8988};
-				angles[]={0,3.811878,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-				init="[this] call LCX_fnc_deconShower;";
-				createAsSimpleObject=1;
-			};
-			id=4127;
-			type="DeconShower_01_F";
-			atlOffset=1.2772326;
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="Decon_Shower_DisableUserActions";
-					expression="if(_value isEqualTo true)then{_this setVariable ['bin_deconshower_disableAction',true]}else{_this setVariable ['bin_deconshower_disableAction',false]};";
-					class Value
-					{
-						class data
-						{
-							singleType="BOOL";
-							value=0;
-						};
-					};
-				};
-				class Attribute1
-				{
-					property="allowDamage";
-					expression="_this allowdamage _value;";
-					class Value
-					{
-						class data
-						{
-							singleType="BOOL";
-							value=1;
-						};
-					};
-				};
-				class Attribute2
-				{
-					property="Decon_Shower";
-					expression="if(_value isEqualTo true)then{[_this,1.5,9] spawn bin_fnc_deconShowerAnim}else{[_this] spawn bin_fnc_deconShowerAnimStop};";
-					class Value
-					{
-						class data
-						{
-							singleType="BOOL";
-							value=0;
-						};
-					};
-				};
-				nAttributes=3;
-			};
-		};
-		class Item77
-		{
-			dataType="Trigger";
-			position[]={304.02515,3.3976989,1530.3733};
-			angle=3.8121722;
-			class Attributes
-			{
-				onActivation="{" \n "    if (_x isKindOf 'DeconShower_01_F') then { " \n "        [_x] call BIN_fnc_deconShowerAnim; " \n "    }; " \n "} forEach (synchronizedObjects thisTrigger);";
-				onDeactivation="{" \n "    if (_x isKindOf 'DeconShower_01_F') then { " \n "        [_x] call BIN_fnc_deconShowerAnimStop; " \n "    }; " \n "} forEach (synchronizedObjects thisTrigger);";
-				sizeA=1.2;
-				sizeB=1.2;
-				sizeC=2;
-				repeatable=1;
-				activationBy="ANYPLAYER";
-				isRectangle=1;
-				triggerInterval=0.25;
-			};
-			id=4128;
-			type="EmptyDetectorAreaR50";
-			atlOffset=1.0579321;
-		};
-		class Item78
-		{
-			dataType="Logic";
-			class PositionInfo
-			{
-				position[]={303.94641,3.220335,1530.4353};
-				angles[]={0,3.8121724,0};
-			};
-			id=4129;
-			type="PHEN_CWPLUS_ModuleRemoveExposure";
-			atlOffset=0.88056827;
-		};
-		class Item79
-		{
-			dataType="Marker";
-			position[]={327.07532,-1.1719445,1558.599};
-			name="marker_24";
-			text="Research lab";
-			type="mil_unknown";
-			colorName="ColorEAST";
-			id=4130;
-		};
-		class Item80
-		{
-			dataType="Marker";
-			position[]={327.07532,-1.1719445,1558.599};
-			name="marker_25";
-			markerType="ELLIPSE";
-			type="";
-			colorName="ColorEAST";
-			fillName="Border";
-			a=100;
-			b=100;
-			drawBorder=1;
-			id=4131;
-		};
-		class Item81
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={306.73944,2.9047449,1532.9631};
-				angles[]={0,3.8241971,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=4135;
-			type="Land_PortableDesk_01_olive_F";
-			atlOffset=1.1080509;
-		};
-		class Item82
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={305.40848,2.634335,1534.1135};
-				angles[]={0,3.818949,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=4136;
-			type="Land_PortableCabinet_01_closed_olive_F";
-			atlOffset=1.14495;
-		};
-		class Item83
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={305.42618,2.9583652,1534.1311};
-				angles[]={0,3.818949,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=4137;
-			type="Land_PortableCabinet_01_closed_olive_F";
-			atlOffset=0.31897426;
-		};
-		class Item84
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={305.42654,3.2871506,1534.1312};
-				angles[]={0,3.818949,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=4138;
-			type="Land_PortableCabinet_01_closed_olive_F";
-			atlOffset=0.64775968;
-		};
-		class Item85
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={305.44424,3.6118431,1534.1488};
-				angles[]={0,3.818949,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=4139;
-			type="Land_PortableCabinet_01_closed_olive_F";
-			atlOffset=0.97245216;
-		};
-		class Item86
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={304.5705,2.883038,1534.8622};
-				angles[]={0,0.67488617,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=4141;
-			type="Land_PortableCabinet_01_7drawers_olive_F";
-			atlOffset=1.2966329;
-		};
-		class Item87
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={304.13297,2.89375,1535.2054};
-				angles[]={0,0.67488617,0};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-			};
-			id=4142;
-			type="Land_PortableCabinet_01_7drawers_olive_F";
-		};
-		class Item88
-		{
-			dataType="Trigger";
-			position[]={305.05701,1.0399866,1530.311};
-			class Attributes
-			{
-				onActivation="[coward] call LCX_fnc_throwCbrnGrenade;";
-				sizeA=10;
-				sizeB=10;
-				activationType="EAST D";
-				activationBy="ANYPLAYER";
-			};
-			id=4143;
-			type="EmptyDetectorAreaR50";
-		};
-		class Item89
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={305.93591,3.3531265,1533.4994};
-				angles[]={0,0.62131172,0};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-			};
-			id=4144;
-			type="Land_Document_01_F";
-		};
-		class Item90
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={306.18259,3.4115822,1533.5503};
-				angles[]={0,0.7512601,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=4145;
-			type="Intel_File1_F";
-			atlOffset=0.055167198;
-		};
-		class Item91
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={306.34119,3.3682985,1533.3309};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=4146;
-			type="Intel_File2_F";
-			atlOffset=0.01312542;
 		};
 	};
 	class Connections
