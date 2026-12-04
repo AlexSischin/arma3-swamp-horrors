@@ -1,5 +1,7 @@
 params ["_unit"];
 
+if (!alive _unit) exitWith {};
+
 _unit addEventHandler ["Fired", {
     params ["_unit", "_weapon", "_muzzle", "_mode", "_ammo", "_magazine", "_projectile"];
 

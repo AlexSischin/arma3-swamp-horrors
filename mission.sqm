@@ -12,7 +12,7 @@ class EditorData
 	};
 	class ItemIDProvider
 	{
-		nextID=4147;
+		nextID=4148;
 	};
 	class MarkerIDProvider
 	{
@@ -20,10 +20,10 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={1858.3958,44.169945,45.20752};
-		dir[]={0.28801504,-0.65913498,0.69469029};
-		up[]={0.25243944,0.75202173,0.60888165};
-		aside[]={0.92375797,-2.2310633e-07,-0.3829847};
+		pos[]={287.98184,9.2534924,1526.4727};
+		dir[]={0.89338487,-0.39669725,0.21152678};
+		up[]={0.38611448,0.91787821,0.09142369};
+		aside[]={0.23042578,1.7894854e-07,-0.97320199};
 	};
 };
 binarizationWanted=0;
@@ -2457,7 +2457,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={1821.9792,1.9375212,672.75043};
-				angles[]={-0,2.2354002,0};
+				angles[]={0,2.2354002,0};
 			};
 			side="Empty";
 			flags=4;
@@ -2606,7 +2606,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={1819.3416,1.5628496,676.66956};
-				angles[]={-0,2.5151682,0};
+				angles[]={0,2.5151682,0};
 			};
 			side="Empty";
 			flags=4;
@@ -2623,7 +2623,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={1819.4656,1.5628496,673.6402};
-				angles[]={-0,0.050187379,0};
+				angles[]={0,0.050187379,0};
 			};
 			side="Empty";
 			flags=4;
@@ -2689,7 +2689,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={1818.6553,1.5627925,677.05164};
-				angles[]={-0,5.196322,0};
+				angles[]={0,5.196322,0};
 			};
 			side="Empty";
 			flags=4;
@@ -2705,7 +2705,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={1821.2048,1.9376047,672.37958};
-				angles[]={-0,3.0596492,0};
+				angles[]={0,3.0596492,0};
 			};
 			side="Empty";
 			flags=4;
@@ -3206,8 +3206,8 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={303.97198,2.4772847,1534.2831};
-						angles[]={0,3.0799301,0};
+						position[]={302.43481,2.3412056,1532.796};
+						angles[]={0,2.1280684,-0};
 					};
 					side="East";
 					flags=7;
@@ -3293,7 +3293,6 @@ class Mission
 					};
 					id=4095;
 					type="rhs_vmf_recon_officer";
-					atlOffset=4.3392181e-05;
 					class CustomAttributes
 					{
 						class Attribute0
@@ -3345,7 +3344,6 @@ class Mission
 				speedMode="LIMITED";
 			};
 			id=4094;
-			atlOffset=4.3392181e-05;
 		};
 		class Item67
 		{
@@ -3447,7 +3445,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={1822.9739,2.5039139,677.81287};
-				angles[]={-0,1.3284459,0};
+				angles[]={0,1.3284459,0};
 			};
 			side="Empty";
 			flags=4;
@@ -3463,7 +3461,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={1823.7252,2.6567767,674.69788};
-				angles[]={-0,1.5991729,0};
+				angles[]={0,1.5991729,0};
 			};
 			side="Empty";
 			flags=4;
@@ -3479,7 +3477,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={1820.2664,2.441987,673.17981};
-				angles[]={-0,0.25911728,0};
+				angles[]={0,0.25911728,0};
 			};
 			side="Empty";
 			class Attributes
@@ -3556,7 +3554,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={298.76764,2.715122,1524.9048};
-				angles[]={0,3.8185127,-0};
+				angles[]={0,3.8185127,0};
 			};
 			side="Empty";
 			flags=1;
@@ -3573,7 +3571,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={1823.5562,2.4233108,675.23383};
-				angles[]={-0,1.2340924,0};
+				angles[]={0,1.2340924,0};
 			};
 			side="Empty";
 			flags=4;
@@ -3589,7 +3587,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={304.39499,3.5381389,1530.8988};
-				angles[]={-0,3.811878,0};
+				angles[]={0,3.811878,0};
 			};
 			side="Empty";
 			class Attributes
@@ -3707,7 +3705,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={306.73944,2.9047449,1532.9631};
-				angles[]={-0,3.8241971,0};
+				angles[]={0,3.8241971,0};
 			};
 			side="Empty";
 			class Attributes
@@ -3723,7 +3721,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={305.40848,2.634335,1534.1135};
-				angles[]={-0,3.818949,0};
+				angles[]={0,3.818949,0};
 			};
 			side="Empty";
 			class Attributes
@@ -3787,7 +3785,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={304.5705,2.883038,1534.8622};
-				angles[]={-0,0.67488617,0};
+				angles[]={0,0.67488617,0};
 			};
 			side="Empty";
 			class Attributes
@@ -3803,7 +3801,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={304.13297,2.89375,1535.2054};
-				angles[]={-0,0.67488617,0};
+				angles[]={0,0.67488617,0};
 			};
 			side="Empty";
 			flags=4;
@@ -3834,7 +3832,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={305.93591,3.3531265,1533.4994};
-				angles[]={-0,0.62131172,0};
+				angles[]={0,0.62131172,0};
 			};
 			side="Empty";
 			flags=4;
