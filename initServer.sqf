@@ -4,7 +4,7 @@ islandArray = ["island_1", "island_2"];
 
 // Spawn objects.
 call compile preprocessFileLineNumbers "scripts\lure.sqf";
-call compile preprocessFileLineNumbers "scripts\bigTruck.sqf";
+call compile preprocessFileLineNumbers "scripts\bomb.sqf";
 call compile preprocessFileLineNumbers "scripts\minefield.sqf";
 
 // Communication.

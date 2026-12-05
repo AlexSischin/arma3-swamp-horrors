@@ -25,10 +25,19 @@ private _chunkSize = _chunkMap # 2;
 private _spawnIndexPos = ([_chunkGrid, {_this # 1}] call LCX_fnc_selectRandomWeightedFromHashMap) # 0;
 private _spawnIndexPosCenter = [_spawnIndexPos, _chunkSize] call LCX_fnc_getPosForIndex;
 private _spawnWorldPos = [_spawnIndexPosCenter, 0, _placementRadius, _objectDistance, 1, 0, 0, [], [_spawnIndexPosCenter, _spawnIndexPosCenter]] call BIS_fnc_findSafePos;
-[bigTruck] call LCX_fnc_protectFromCollisions;
-bigTruck setPos _spawnWorldPos;
-bigTruck setDir random 360;
+[bomb] call LCX_fnc_protectFromCollisions;
+bomb setPos _spawnWorldPos;
+bomb setDir random 360;
+bomb enableVehicleCargo false;
 
 if (_markersEnabled) then {
-    [bigTruck, _color, "loc_Truck"] call LCX_fnc_visualizeObject;
+    [bomb, _color, "loc_Truck"] call LCX_fnc_visualizeObject;
+};
+
+spawn {
+    waitUntil {!alive bomb};
+
+    private _bombPos = getPos bomb;
+    private _bombPower = 1000;
+    [_bombPos, _bombPower] call RHS_fnc_ss21_nuke;
 };
