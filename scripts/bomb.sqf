@@ -38,6 +38,8 @@ spawn {
     waitUntil {!alive bomb};
 
     private _bombPos = getPos bomb;
-    private _bombPower = 1000;
+    private _bombPower = 10000;
     [_bombPos, _bombPower] call RHS_fnc_ss21_nuke;
+    {deleteVehicle _x} forEach (getVehicleCargo bomb);
+    deleteVehicle bomb;
 };

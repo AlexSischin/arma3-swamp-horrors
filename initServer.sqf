@@ -10,6 +10,9 @@ call compile preprocessFileLineNumbers "scripts\minefield.sqf";
 // Communication.
 execVM "scripts\airdropSupply.sqf";
 
+// Mission tasks
+call compile preprocessFileLineNumbers "scripts\mission.sqf";
+
 // Spawn monsters.
 // execVM "scripts\runMonsterBoomers.sqf";
 // execVM "scripts\runMonsterLeapers.sqf";

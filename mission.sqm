@@ -12,18 +12,18 @@ class EditorData
 	};
 	class ItemIDProvider
 	{
-		nextID=4334;
+		nextID=4336;
 	};
 	class MarkerIDProvider
 	{
-		nextID=24;
+		nextID=27;
 	};
 	class Camera
 	{
-		pos[]={1858.3597,10.367132,73.664818};
-		dir[]={-0.58818895,-0.49727401,-0.63777137};
-		up[]={-0.33712918,0.86759359,-0.36554807};
-		aside[]={-0.73510391,1.4901161e-08,0.67795455};
+		pos[]={1855.2567,11.940854,80.793571};
+		dir[]={0.27116185,-0.40251708,-0.87434834};
+		up[]={0.11923379,0.91540617,-0.38446447};
+		aside[]={-0.95513856,1.8667197e-07,-0.29621756};
 	};
 };
 binarizationWanted=0;
@@ -2277,7 +2277,7 @@ class Mission
 			position[]={1800,0.64399999,700};
 			name="marker_22";
 			text="Research lab";
-			type="mil_unknown";
+			type="mil_circle";
 			colorName="ColorEAST";
 			id=3886;
 			atlOffset=0.05400002;
@@ -2286,7 +2286,7 @@ class Mission
 		{
 			dataType="Marker";
 			position[]={1800,0.89200002,700};
-			name="marker_23";
+			name="lab_1_area";
 			markerType="ELLIPSE";
 			type="";
 			colorName="ColorEAST";
@@ -2730,6 +2730,7 @@ class Mission
 			flags=1;
 			class Attributes
 			{
+				name="lab1";
 			};
 			id=3882;
 			type="Land_Research_HQ_F";
@@ -3244,16 +3245,16 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1823.7252,2.6567767,674.69788};
-				angles[]={0,1.5991729,0};
+				position[]={1823.725,2.6563954,674.698};
+				angles[]={0,1.5991753,0};
 			};
 			side="Empty";
-			flags=4;
 			class Attributes
 			{
 			};
 			id=4112;
 			type="CBRN_MultiScreenComputer_V2";
+			atlOffset=0.44421554;
 		};
 		class Item70
 		{
@@ -3283,6 +3284,7 @@ class Mission
 			flags=1;
 			class Attributes
 			{
+				name="lab2";
 			};
 			id=4123;
 			type="Land_Research_house_V1_F";
@@ -3337,16 +3339,17 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1823.5562,2.4233108,675.23383};
-				angles[]={0,1.2340924,0};
+				position[]={1823.556,2.4229219,675.23401};
+				angles[]={0,1.2340873,0};
 			};
 			side="Empty";
-			flags=4;
 			class Attributes
 			{
+				name="lab1Intel";
 			};
 			id=4125;
 			type="Land_File2_F";
+			atlOffset=0.89578319;
 		};
 		class Item73
 		{
@@ -3445,26 +3448,30 @@ class Mission
 		class Item76
 		{
 			dataType="Marker";
-			position[]={327.07532,-1.1719445,1558.599};
-			name="marker_24";
+			position[]={327.07501,-1.1720001,1558.599};
+			name="lab_2_icon";
 			text="Research lab";
-			type="mil_unknown";
+			type="mil_circle";
 			colorName="ColorEAST";
+			alpha=0;
 			id=4130;
+			atlOffset=-3.1113625e-05;
 		};
 		class Item77
 		{
 			dataType="Marker";
-			position[]={327.07532,-1.1719445,1558.599};
-			name="marker_25";
+			position[]={327.07501,-1.1720001,1558.599};
+			name="lab_2_area";
 			markerType="ELLIPSE";
 			type="";
 			colorName="ColorEAST";
+			alpha=0;
 			fillName="Border";
 			a=100;
 			b=100;
 			drawBorder=1;
 			id=4131;
+			atlOffset=-3.1113625e-05;
 		};
 		class Item78
 		{
@@ -3582,47 +3589,49 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={305.8952,3.3531265,1533.49};
-				angles[]={0,0.62131172,0};
+				position[]={305.76901,3.3635054,1533.493};
+				angles[]={0,0.62131971,0};
 			};
 			side="Empty";
-			flags=4;
 			class Attributes
 			{
+				name="lab2Intel";
 			};
 			id=4144;
 			type="Land_Document_01_F";
+			atlOffset=0.010378838;
 		};
 		class Item86
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={306.21472,3.356415,1533.5637};
+				position[]={305.92972,3.3711772,1533.3364};
 				angles[]={0,0.7512601,0};
 			};
 			side="Empty";
-			flags=4;
 			class Attributes
 			{
 			};
 			id=4145;
 			type="Intel_File1_F";
+			atlOffset=0.014762163;
 		};
 		class Item87
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={306.35266,3.3551731,1533.2863};
+				position[]={306.11163,3.368093,1533.2389};
+				angles[]={0,0.71594906,0};
 			};
 			side="Empty";
-			flags=4;
 			class Attributes
 			{
 			};
 			id=4146;
 			type="Intel_File2_F";
+			atlOffset=0.012919903;
 		};
 		class Item88
 		{
