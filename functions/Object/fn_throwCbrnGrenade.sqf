@@ -12,16 +12,11 @@ _unit addEventHandler ["Fired", {
             sleep 3;
 
             if (isNull _grenade) exitWith {};
-
-            private _pos = getPosASL _grenade;
-
-            private _chemicalProjectile =
-                "Sh_82mm_AMOS_Chem_Type4" createVehicle [0,0,0];
-
-            _chemicalProjectile setPosASL _pos;
-            _chemicalProjectile setVelocity [0,0,0];
-
-            _chemicalProjectile call CBRN_fnc_handleProjectile;
+            private _pos = getPosATL _grenade, 
+            [_pos, 25, 60, 4] call CBRN_fnc_spawnMist;
+            private _soundCfg = configFile >> "CfgSounds" >> "phen_gas_grenade_4"; 
+            private _soundFile = getArray (_soundCfg >> "sound") select 0;
+            playSound3D [_soundFile, objNull, true, _pos];
         };
     };
 }];
