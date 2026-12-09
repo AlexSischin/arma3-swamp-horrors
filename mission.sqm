@@ -12,7 +12,7 @@ class EditorData
 	};
 	class ItemIDProvider
 	{
-		nextID=4336;
+		nextID=4346;
 	};
 	class MarkerIDProvider
 	{
@@ -20,10 +20,10 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={1855.2567,11.940854,80.793571};
-		dir[]={0.27116185,-0.40251708,-0.87434834};
-		up[]={0.11923379,0.91540617,-0.38446447};
-		aside[]={-0.95513856,1.8667197e-07,-0.29621756};
+		pos[]={1810.1914,14.275075,301.33542};
+		dir[]={-0.42074978,-0.39499342,0.81667012};
+		up[]={-0.18090378,0.91868395,0.35113198};
+		aside[]={0.88895655,0,0.45799187};
 	};
 };
 binarizationWanted=0;
@@ -733,7 +733,7 @@ class Mission
 		{
 			dataType="Marker";
 			position[]={1870,7.6329999,150};
-			name="marker_8";
+			name="infiltration_point";
 			type="mil_start";
 			colorName="ColorWEST";
 			id=637;
