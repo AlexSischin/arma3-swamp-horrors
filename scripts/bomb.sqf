@@ -35,11 +35,21 @@ if (_markersEnabled) then {
 };
 
 spawn {
-    waitUntil {!alive bomb};
+    waitUntil {
+        sleep 2;
+        !alive bomb
+    };
 
     private _bombPos = getPos bomb;
-    private _bombPower = 10000;
-    [_bombPos, _bombPower] call RHS_fnc_ss21_nuke;
     {deleteVehicle _x} forEach (getVehicleCargo bomb);
     deleteVehicle bomb;
+
+    private _virusAnnihilationRadius = 50;
+    private _lurePos = getPos lure;
+    if ((_bombPos distance2D _lurePos) <= _virusAnnihilationRadius) then {
+        deleteVehicle lure;
+    };
+
+    private _bombPower = 10000;
+    [_bombPos, _bombPower] call RHS_fnc_ss21_nuke;
 };

@@ -49,3 +49,18 @@ lure setDir random 360;
 if (_markersEnabled) then {
     [lure, _searchAreaColor, "KIA"] call LCX_fnc_visualizeObject;
 };
+
+spawn {
+    waitUntil {
+        sleep 1;
+        (isNull lure) || {!alive lure}
+    };
+
+    if !(isNull lure) then {
+        private _epicenter = getPosATL lure;
+        private _radius = 5000;
+        private _oneYear = 31536000;
+        private _type = 4;
+        [_epicenter, _radius, _oneYear, _type] call CBRN_fnc_spawnMist;
+    };
+};
