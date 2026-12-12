@@ -5,7 +5,7 @@ publicVariable "LCX_airdropUsed";
 
 private _subject = objNull;
 private _itemId = -1;
-while {!LCX_airdropUsed} do {
+while {!LCX_airdropUsed && ((isNil "LCX_russiansAttack") || {!LCX_russiansAttack})} do {
     sleep _delay;
 
     private _newSubject = leader playerGroup;

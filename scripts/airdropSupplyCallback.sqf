@@ -4,7 +4,7 @@ if !(_pos inArea "airdrop_zone") exitWith {
     "Target point is out of boundary. Choose a target closer to the map center." remoteExec ["hint", _caller];
 };
 
-if (LCX_airdropUsed) exitWith {};
+if (LCX_airdropUsed || LCX_russiansAttack) exitWith {};
 LCX_airdropUsed = true;
 publicVariable "LCX_airdropUsed";
 

@@ -128,12 +128,17 @@ private _daylyConfigArray = [
     params ["_chunkMap", "_fnSpawnGroup"];
     _chunkMap params ["_chunkMapId", "_chunkGrid", "_chunkSize"];
 
+    LCX_russiansAttack = false;
+    publicVariable "LCX_russiansAttack";
+
     waitUntil {
         sleep 1;
-        (!alive lure) || LCX_airdropUsed
+        (!alive bomb) || (!alive lure) || ((!isNil "LCX_airdropUsed") && {LCX_airdropUsed})
     };
-    sleep 5;
+    LCX_russiansAttack = true;
+    publicVariable "LCX_russiansAttack";
 
+    sleep 5;
     private _color = "ColorOPFOR";
     private _markersEnabled = false;
     private _biasedChunkMap = [
