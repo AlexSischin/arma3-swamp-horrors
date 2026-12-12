@@ -40,13 +40,7 @@ for [{private _g = 0}, {_g < _groupNumber}, {_g = _g + 1}] do {
     _params set ["_chunkSize", _chunkMap # 2];
     // Identity parameters.
     _params set ["_side", independent];
-    _params set ["_unitArray", [
-        "WBK_SpecialZombie_Corrupted_1",
-        "WBK_SpecialZombie_Corrupted_1",
-        "WBK_SpecialZombie_Corrupted_1",
-        "WBK_SpecialZombie_Corrupted_1",
-        "WBK_SpecialZombie_Corrupted_1"
-    ]];
+    _params set ["_unitArray", _unitArray];
     // Placement parameters.
     _params set ["_housePosWeight", 4];
     _params set ["_roadPosWeight", 1];
