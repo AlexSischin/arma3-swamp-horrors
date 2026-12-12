@@ -1,11 +1,11 @@
 private _delay = 1;
 
-LCX_airdropUavUsed = false;
-publicVariable "LCX_airdropUavUsed";
+LCX_airdropUsed = false;
+publicVariable "LCX_airdropUsed";
 
 private _subject = objNull;
 private _itemId = -1;
-while {!LCX_airdropUavUsed} do {
+while {!LCX_airdropUsed} do {
     sleep _delay;
 
     private _newSubject = leader playerGroup;

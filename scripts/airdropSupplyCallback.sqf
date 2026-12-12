@@ -4,9 +4,9 @@ if !(_pos inArea "airdrop_zone") exitWith {
     "Target point is out of boundary. Choose a target closer to the map center." remoteExec ["hint", _caller];
 };
 
-if (LCX_airdropUavUsed) exitWith {};
-LCX_airdropUavUsed = true;
-publicVariable "LCX_airdropUavUsed";
+if (LCX_airdropUsed) exitWith {};
+LCX_airdropUsed = true;
+publicVariable "LCX_airdropUsed";
 
 private _flyHeight = 300;
 private _startPos = [1024, -1000, _flyHeight];
