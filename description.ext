@@ -85,6 +85,8 @@ class CfgFunctions
         class Object
         {
             // Game objects.
+            class getControlledUavs {};
+            class getSubjects {};
             class protectFromCollisions {};
             class createGroup {};
             class getGroupUnits {};
@@ -97,6 +99,10 @@ class CfgFunctions
             class setUnitLoadout {};
             class throwCbrnGrenade {};
             class artillery {};
+
+            // Awaiting.
+            class awaitTrue {};
+            class awaitTrueForEachSubject {};
 
             // Markers.
             class visualizePoint {};
@@ -140,8 +146,6 @@ class CfgFunctions
             class isEliminated {};
 
             // Visibility.
-            class getControlledUavs {};
-            class getRenderSubjects {};
             class shouldShow {};
             class shouldHide {};
             class showGroup {};

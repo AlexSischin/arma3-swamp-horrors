@@ -23,37 +23,16 @@ spawn {
             ["lab1", "SUCCEEDED", true] call BIS_fnc_taskSetState;
         }
     ];
-    waitUntil {
-        sleep 5;
-        {
-            if (_x inArea "lab_1_area") exitWith {true};
-            false
-        } forEach call LCX_fnc_getRenderSubjects;
-    };
-    waitUntil {
-        sleep 1;
-        {
-            if (_x distance lab1 < 20) exitWith {true};
-            false
-        } forEach call LCX_fnc_getRenderSubjects;
-    };
+    [{_this inArea "lab_1_area"}, 5] call LCX_fnc_awaitTrueForEachSubject;
+    [{_this distance lab1 < 20}, 1] call LCX_fnc_awaitTrueForEachSubject;
     ["lab1", lab1] call BIS_fnc_taskSetDestination;
     ["lab1", "search"] call BIS_fnc_taskSetType;
 
-    waitUntil {
-        sleep 0.5;
-        {
-            if (_x distance lab1Intel < 3) exitWith {true};
-            false
-        } forEach call LCX_fnc_getRenderSubjects;
-    };
+    [{_this distance lab1Intel < 3}, 0.5] call LCX_fnc_awaitTrueForEachSubject;
     ["lab1", lab1Intel] call BIS_fnc_taskSetDestination;
     ["lab1", "documents"] call BIS_fnc_taskSetType;
 
-    waitUntil {
-        sleep 1;
-        "lab1" call BIS_fnc_taskCompleted;
-    };
+    [{"lab1" call BIS_fnc_taskCompleted}, 1] call LCX_fnc_awaitTrue;
 
     // Gather intel at lab 2.
     "lab_2_area" setMarkerAlpha 1;
@@ -82,37 +61,16 @@ spawn {
                 ["lab2", "SUCCEEDED", true] call BIS_fnc_taskSetState;
             }
         ];
-        waitUntil {
-            sleep 5;
-            {
-                if (_x inArea "lab_2_area") exitWith {true};
-                false
-            } forEach call LCX_fnc_getRenderSubjects;
-        };
-        waitUntil {
-            sleep 1;
-            {
-                if (_x distance lab2 < 15) exitWith {true};
-                false
-            } forEach call LCX_fnc_getRenderSubjects;
-        };
+        [{_this inArea "lab_2_area"}, 5] call LCX_fnc_awaitTrueForEachSubject;
+        [{_this distance lab2 < 15}, 1] call LCX_fnc_awaitTrueForEachSubject;
         ["lab2", lab2] call BIS_fnc_taskSetDestination;
         ["lab2", "search"] call BIS_fnc_taskSetType;
 
-        waitUntil {
-            sleep 0.5;
-            {
-                if (_x distance lab2Intel < 3) exitWith {true};
-                false
-            } forEach call LCX_fnc_getRenderSubjects;
-        };
+        [{_this distance lab2Intel < 3}, 0.5] call LCX_fnc_awaitTrueForEachSubject;
         ["lab2", lab2Intel] call BIS_fnc_taskSetDestination;
         ["lab2", "documents"] call BIS_fnc_taskSetType;
 
-        waitUntil {
-            sleep 1;
-            "lab2" call BIS_fnc_taskCompleted;
-        };
+        [{"lab2" call BIS_fnc_taskCompleted}, 1] call LCX_fnc_awaitTrue;
 
         // Show device.
         private _deviceSearchMakrers = [];
@@ -151,30 +109,12 @@ spawn {
         [_deviceSearchMakrers] spawn {
             params ["_deviceSearchMakrers"];
 
-            waitUntil {
-                sleep 5;
-                {
-                    if (_x distance bomb < 100) exitWith {true};
-                    false
-                } forEach call LCX_fnc_getRenderSubjects;
-            };
-            waitUntil {
-                sleep 1;
-                {
-                    if (_x distance bomb < 20) exitWith {true};
-                    false
-                } forEach call LCX_fnc_getRenderSubjects;
-            };
+            [{_this distance bomb < 100}, 5] call LCX_fnc_awaitTrueForEachSubject;
+            [{_this distance bomb < 20}, 1] call LCX_fnc_awaitTrueForEachSubject;
             ["findBomb", bomb] call BIS_fnc_taskSetDestination;
             ["findBomb", "getin"] call BIS_fnc_taskSetType;
 
-            waitUntil {
-                sleep 0.5;
-                {
-                    if (_x in bomb) exitWith {true};
-                    false
-                } forEach call LCX_fnc_getRenderSubjects;
-            };
+            [{_this in bomb}, 0.5] call LCX_fnc_awaitTrueForEachSubject;
             ["findBomb", "SUCCEEDED", true] call BIS_fnc_taskSetState;
 
             [
@@ -191,28 +131,13 @@ spawn {
                 "scout"
             ] call BIS_fnc_taskCreate;
             spawn {
-                waitUntil {
-                    sleep 5;
-                    {
-                        if (_x distance lure < 100) exitWith {true};
-                        false
-                    } forEach call LCX_fnc_getRenderSubjects;
-                };
-                waitUntil {
-                    sleep 1;
-                    {
-                        if (_x distance lure < 20) exitWith {true};
-                        false
-                    } forEach call LCX_fnc_getRenderSubjects;
-                };
+                [{_this distance lure < 100}, 5] call LCX_fnc_awaitTrueForEachSubject;
+                [{_this distance lure < 20}, 1] call LCX_fnc_awaitTrueForEachSubject;
                 ["prepareBomb", lure] call BIS_fnc_taskSetDestination;
                 ["prepareBomb", "getout"] call BIS_fnc_taskSetType;
                 ["prepareBomb", ["", "Park Doomsday Truck near Chemical Device", ""]] call BIS_fnc_taskSetDescription;
 
-                waitUntil {
-                    sleep 1;
-                    (bomb distance lure < 10) && ({alive _x} count crew bomb isEqualTo 0)
-                };
+                [{(bomb distance lure < 10) && (({alive _x} count crew bomb) isEqualTo 0)}, 1] call LCX_fnc_awaitTrue;
                 ["prepareBomb", "SUCCEEDED", true] call BIS_fnc_taskSetState;
 
                 [
@@ -229,10 +154,7 @@ spawn {
                     "destroy"
                 ] call BIS_fnc_taskCreate;
                 spawn {
-                    waitUntil {
-                        sleep 1;
-                        !(alive bomb);
-                    };
+                    [{!alive bomb}, 1] call LCX_fnc_awaitTrue;
                     ["detonateBomb", "SUCCEEDED", true] call BIS_fnc_taskSetState;
                     sleep 10;
                 };
