@@ -20,10 +20,10 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={1861.653,12.457826,86.465248};
-		dir[]={-0.18620196,-0.46857509,-0.86358875};
-		up[]={-0.098764829,0.88341552,-0.45806172};
-		aside[]={-0.97754318,1.5937258e-07,0.21077216};
+		pos[]={1865.4636,16.001692,90.89975};
+		dir[]={-0.32897252,-0.49149844,-0.80636334};
+		up[]={-0.18566447,0.87087464,-0.45509079};
+		aside[]={-0.92591763,-1.5520345e-07,0.37774727};
 	};
 };
 binarizationWanted=0;
@@ -596,7 +596,7 @@ class Mission
 	};
 	class Entities
 	{
-		items=114;
+		items=112;
 		class Item0
 		{
 			dataType="Marker";
@@ -742,8 +742,8 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={624.34363,4.7346396,139.92007};
-				angles[]={0.10955941,0.79941928,0.019996032};
+				position[]={682.24292,3.6903777,153.19502};
+				angles[]={0.079830915,0.87341082,0.06988623};
 			};
 			side="Empty";
 			flags=4;
@@ -758,8 +758,8 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={633.2019,3.2219238,145.29372};
-				angles[]={0,0,6.2432079};
+				position[]={699.35974,2.1953416,163.17439};
+				angles[]={6.2731905,0,0.0099949092};
 			};
 			side="Empty";
 			flags=4;
@@ -774,8 +774,8 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={598.51166,3.837533,151.36752};
-				angles[]={0.019996032,0,6.2731848};
+				position[]={664.67297,2.7438924,151.75494};
+				angles[]={0.02999169,0,6.2631865};
 			};
 			side="Empty";
 			flags=4;
@@ -784,14 +784,15 @@ class Mission
 			};
 			id=670;
 			type="Crater";
+			atlOffset=2.3841858e-07;
 		};
 		class Item13
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={405.55692,6.3010798,141.2594};
-				angles[]={0.02999169,0,6.2631865};
+				position[]={343.03391,8.2536516,162.14381};
+				angles[]={0.029993678,0,6.223258};
 			};
 			side="Empty";
 			flags=4;
@@ -822,8 +823,8 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={420.23627,6.2941227,135.10986};
-				angles[]={0.079830162,0,6.2531939};
+				position[]={374.63016,7.0941195,148.11861};
+				angles[]={0.089758366,0,6.2432065};
 			};
 			side="Empty";
 			flags=4;
@@ -838,8 +839,8 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={474.72348,4.4851999,130.39651};
-				angles[]={0.039979152,0,6.2432065};
+				position[]={498.43829,4.2112341,130.48917};
+				angles[]={-0,0,6.2631865};
 			};
 			side="Empty";
 			flags=4;
@@ -854,8 +855,8 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={503.18796,4.1339941,132.65442};
-				angles[]={6.2531939,0,6.2531958};
+				position[]={488.42902,0.85765779,161.17807};
+				angles[]={0.40609798,0,6.1539106};
 			};
 			side="Empty";
 			flags=4;
@@ -870,8 +871,8 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={511.62393,3.8054302,143.60455};
-				angles[]={0.019999012,0,6.2631865};
+				position[]={526.9024,2.6961205,160.4509};
+				angles[]={0.42285395,0,0.010000871};
 			};
 			side="Empty";
 			flags=4;
@@ -886,40 +887,8 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={555.72266,3.8878126,137.29199};
-				angles[]={6.1637564,0,6.2731848};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-			};
-			id=683;
-			type="Crater";
-		};
-		class Item20
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={537.07587,4.1392994,141.2594};
-				angles[]={6.2531939,0,0.019999012};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-			};
-			id=685;
-			type="Crater";
-		};
-		class Item21
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={575.36121,3.6807129,137.49036};
-				angles[]={6.2133002,0,6.2731848};
+				position[]={632.01715,3.2801714,143.06163};
+				angles[]={-0,0,0.0099949092};
 			};
 			side="Empty";
 			flags=4;
@@ -929,7 +898,7 @@ class Mission
 			id=686;
 			type="Crater";
 		};
-		class Item22
+		class Item20
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -970,7 +939,7 @@ class Mission
 				nAttributes=2;
 			};
 		};
-		class Item23
+		class Item21
 		{
 			dataType="Object";
 			class PositionInfo
@@ -986,7 +955,7 @@ class Mission
 			id=695;
 			type="Crater";
 		};
-		class Item24
+		class Item22
 		{
 			dataType="Object";
 			class PositionInfo
@@ -1019,7 +988,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item25
+		class Item23
 		{
 			dataType="Object";
 			class PositionInfo
@@ -1052,7 +1021,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item26
+		class Item24
 		{
 			dataType="Object";
 			class PositionInfo
@@ -1085,7 +1054,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item27
+		class Item25
 		{
 			dataType="Object";
 			class PositionInfo
@@ -1118,7 +1087,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item28
+		class Item26
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -1161,7 +1130,7 @@ class Mission
 				nAttributes=2;
 			};
 		};
-		class Item29
+		class Item27
 		{
 			dataType="Object";
 			class PositionInfo
@@ -1177,7 +1146,7 @@ class Mission
 			type="Tanoa_Bridge_Concrete";
 			atlOffset=0.36666614;
 		};
-		class Item30
+		class Item28
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -1220,7 +1189,7 @@ class Mission
 				nAttributes=2;
 			};
 		};
-		class Item31
+		class Item29
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -1287,7 +1256,7 @@ class Mission
 				nAttributes=4;
 			};
 		};
-		class Item32
+		class Item30
 		{
 			dataType="Group";
 			side="West";
@@ -1918,7 +1887,7 @@ class Mission
 			};
 			id=1952;
 		};
-		class Item33
+		class Item31
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2158,7 +2127,7 @@ class Mission
 				nAttributes=4;
 			};
 		};
-		class Item34
+		class Item32
 		{
 			dataType="Marker";
 			position[]={1024,0,1024};
@@ -2173,7 +2142,7 @@ class Mission
 			id=2114;
 			atlOffset=1.11;
 		};
-		class Item35
+		class Item33
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2190,7 +2159,7 @@ class Mission
 			id=2250;
 			type="Land_Device_assembled_F";
 		};
-		class Item36
+		class Item34
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2239,7 +2208,7 @@ class Mission
 				nAttributes=2;
 			};
 		};
-		class Item37
+		class Item35
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2255,7 +2224,7 @@ class Mission
 			id=3865;
 			type="CamoNet_BLUFOR_big_F";
 		};
-		class Item38
+		class Item36
 		{
 			dataType="Marker";
 			position[]={1777.6752,0,678.09058};
@@ -2266,7 +2235,7 @@ class Mission
 			id=3886;
 			atlOffset=0.12986451;
 		};
-		class Item39
+		class Item37
 		{
 			dataType="Marker";
 			position[]={1777.6752,0.1048706,678.09058};
@@ -2281,7 +2250,7 @@ class Mission
 			id=3887;
 			atlOffset=0.23473512;
 		};
-		class Item40
+		class Item38
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2343,7 +2312,7 @@ class Mission
 				nAttributes=3;
 			};
 		};
-		class Item41
+		class Item39
 		{
 			dataType="Trigger";
 			position[]={1813.1715,4.9794579,675.60089};
@@ -2364,7 +2333,7 @@ class Mission
 			type="EmptyDetectorAreaR50";
 			atlOffset=0.98011351;
 		};
-		class Item42
+		class Item40
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -2376,7 +2345,7 @@ class Mission
 			type="PHEN_CWPLUS_ModuleRemoveExposure";
 			atlOffset=0.80717421;
 		};
-		class Item43
+		class Item41
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2392,7 +2361,7 @@ class Mission
 			id=3945;
 			type="Land_PortableDesk_01_olive_F";
 		};
-		class Item44
+		class Item42
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2409,7 +2378,7 @@ class Mission
 			type="Land_PortableDesk_01_olive_F";
 			atlOffset=0.00022184849;
 		};
-		class Item45
+		class Item43
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2442,7 +2411,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item46
+		class Item44
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2459,7 +2428,7 @@ class Mission
 			type="Land_PortableCabinet_01_7drawers_olive_F";
 			atlOffset=2.0861626e-05;
 		};
-		class Item47
+		class Item45
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2475,7 +2444,7 @@ class Mission
 			id=3953;
 			type="Land_PortableCabinet_01_bookcase_olive_F";
 		};
-		class Item48
+		class Item46
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2491,7 +2460,7 @@ class Mission
 			id=3955;
 			type="Land_DeskChair_01_olive_F";
 		};
-		class Item49
+		class Item47
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2507,7 +2476,7 @@ class Mission
 			id=3956;
 			type="Land_DeskChair_01_olive_F";
 		};
-		class Item50
+		class Item48
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2523,7 +2492,7 @@ class Mission
 			id=3957;
 			type="Land_DeskChair_01_olive_F";
 		};
-		class Item51
+		class Item49
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2540,7 +2509,7 @@ class Mission
 			type="Land_DeskChair_01_olive_F";
 			atlOffset=0.0001103878;
 		};
-		class Item52
+		class Item50
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2556,7 +2525,7 @@ class Mission
 			type="Land_PortableCabinet_01_closed_olive_F";
 			atlOffset=0.81991959;
 		};
-		class Item53
+		class Item51
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2573,7 +2542,7 @@ class Mission
 			type="Land_PortableCabinet_01_closed_olive_F";
 			atlOffset=4.8995018e-05;
 		};
-		class Item54
+		class Item52
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2606,7 +2575,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item55
+		class Item53
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2622,7 +2591,7 @@ class Mission
 			id=3964;
 			type="Land_Device_disassembled_F";
 		};
-		class Item56
+		class Item54
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2638,7 +2607,7 @@ class Mission
 			type="Land_PortableCabinet_01_closed_olive_F";
 			atlOffset=0.32421386;
 		};
-		class Item57
+		class Item55
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2654,7 +2623,7 @@ class Mission
 			id=3973;
 			type="Land_PortableCabinet_01_closed_olive_F";
 		};
-		class Item58
+		class Item56
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2687,7 +2656,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item59
+		class Item57
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2702,7 +2671,7 @@ class Mission
 			id=4015;
 			type="Land_Camping_Light_off_F";
 		};
-		class Item60
+		class Item58
 		{
 			dataType="Object";
 			class PositionInfo
@@ -2777,7 +2746,7 @@ class Mission
 				nAttributes=2;
 			};
 		};
-		class Item61
+		class Item59
 		{
 			dataType="Group";
 			side="Independent";
@@ -2839,7 +2808,7 @@ class Mission
 			id=4077;
 			atlOffset=0.82400012;
 		};
-		class Item62
+		class Item60
 		{
 			dataType="Group";
 			side="Independent";
@@ -2901,7 +2870,7 @@ class Mission
 			id=4081;
 			atlOffset=0.00037670135;
 		};
-		class Item63
+		class Item61
 		{
 			dataType="Group";
 			side="Independent";
@@ -2963,7 +2932,7 @@ class Mission
 			id=4089;
 			atlOffset=0.83699995;
 		};
-		class Item64
+		class Item62
 		{
 			dataType="Group";
 			side="East";
@@ -3114,7 +3083,7 @@ class Mission
 			};
 			id=4094;
 		};
-		class Item65
+		class Item63
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3175,7 +3144,7 @@ class Mission
 				nAttributes=3;
 			};
 		};
-		class Item66
+		class Item64
 		{
 			dataType="Trigger";
 			position[]={1812.6918,2.4130914,681.82025};
@@ -3196,7 +3165,7 @@ class Mission
 			type="EmptyDetectorAreaR50";
 			atlOffset=1.0137486;
 		};
-		class Item67
+		class Item65
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -3208,7 +3177,7 @@ class Mission
 			type="PHEN_CWPLUS_ModuleRemoveExposure";
 			atlOffset=0.83920741;
 		};
-		class Item68
+		class Item66
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3224,7 +3193,7 @@ class Mission
 			id=4108;
 			type="Land_Microwave_01_F";
 		};
-		class Item69
+		class Item67
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3240,7 +3209,7 @@ class Mission
 			type="CBRN_MultiScreenComputer_V2";
 			atlOffset=0.44421554;
 		};
-		class Item70
+		class Item68
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3256,7 +3225,7 @@ class Mission
 			type="CBRN_Tripodscreen_Large_v2";
 			atlOffset=0.67155242;
 		};
-		class Item71
+		class Item69
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3318,7 +3287,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item72
+		class Item70
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3335,7 +3304,7 @@ class Mission
 			type="Land_File2_F";
 			atlOffset=0.89578319;
 		};
-		class Item73
+		class Item71
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3396,7 +3365,7 @@ class Mission
 				nAttributes=3;
 			};
 		};
-		class Item74
+		class Item72
 		{
 			dataType="Trigger";
 			position[]={304.02515,3.3976989,1530.3733};
@@ -3417,7 +3386,7 @@ class Mission
 			type="EmptyDetectorAreaR50";
 			atlOffset=1.0579321;
 		};
-		class Item75
+		class Item73
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -3429,7 +3398,7 @@ class Mission
 			type="PHEN_CWPLUS_ModuleRemoveExposure";
 			atlOffset=0.88056827;
 		};
-		class Item76
+		class Item74
 		{
 			dataType="Marker";
 			position[]={327.07501,-1.1720001,1558.599};
@@ -3441,7 +3410,7 @@ class Mission
 			id=4130;
 			atlOffset=-3.1113625e-05;
 		};
-		class Item77
+		class Item75
 		{
 			dataType="Marker";
 			position[]={327.07501,-1.1720001,1558.599};
@@ -3457,7 +3426,7 @@ class Mission
 			id=4131;
 			atlOffset=-3.1113625e-05;
 		};
-		class Item78
+		class Item76
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3473,7 +3442,7 @@ class Mission
 			type="Land_PortableDesk_01_olive_F";
 			atlOffset=1.1080509;
 		};
-		class Item79
+		class Item77
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3489,7 +3458,7 @@ class Mission
 			type="Land_PortableCabinet_01_closed_olive_F";
 			atlOffset=1.14495;
 		};
-		class Item80
+		class Item78
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3505,7 +3474,7 @@ class Mission
 			type="Land_PortableCabinet_01_closed_olive_F";
 			atlOffset=0.31897426;
 		};
-		class Item81
+		class Item79
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3521,7 +3490,7 @@ class Mission
 			type="Land_PortableCabinet_01_closed_olive_F";
 			atlOffset=0.64775968;
 		};
-		class Item82
+		class Item80
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3537,7 +3506,7 @@ class Mission
 			type="Land_PortableCabinet_01_closed_olive_F";
 			atlOffset=0.97245216;
 		};
-		class Item83
+		class Item81
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3553,7 +3522,7 @@ class Mission
 			id=4142;
 			type="Land_PortableCabinet_01_7drawers_olive_F";
 		};
-		class Item84
+		class Item82
 		{
 			dataType="Trigger";
 			position[]={305.05701,1.0399866,1530.311};
@@ -3568,7 +3537,7 @@ class Mission
 			id=4143;
 			type="EmptyDetectorAreaR50";
 		};
-		class Item85
+		class Item83
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3585,7 +3554,7 @@ class Mission
 			type="Land_Document_01_F";
 			atlOffset=0.010378838;
 		};
-		class Item86
+		class Item84
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3772,7 +3741,7 @@ class Mission
 				nAttributes=7;
 			};
 		};
-		class Item87
+		class Item85
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3788,7 +3757,7 @@ class Mission
 			type="Land_Bomb_Trolley_01_F";
 			atlOffset=1.6136084;
 		};
-		class Item88
+		class Item86
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3804,7 +3773,7 @@ class Mission
 			type="Land_Bomb_Trolley_01_F";
 			atlOffset=1.6250086;
 		};
-		class Item89
+		class Item87
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3892,7 +3861,7 @@ class Mission
 				nAttributes=5;
 			};
 		};
-		class Item90
+		class Item88
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3908,7 +3877,7 @@ class Mission
 			type="Land_Bomb_Trolley_01_F";
 			atlOffset=1.6469183;
 		};
-		class Item91
+		class Item89
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3942,7 +3911,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item92
+		class Item90
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3958,7 +3927,7 @@ class Mission
 			type="Land_SolarPanel_04_olive_F";
 			atlOffset=2.5538416;
 		};
-		class Item93
+		class Item91
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3974,7 +3943,7 @@ class Mission
 			type="Land_SolarPanel_04_olive_F";
 			atlOffset=5.1538429;
 		};
-		class Item94
+		class Item92
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3990,7 +3959,7 @@ class Mission
 			id=4297;
 			type="Land_Router_01_olive_F";
 		};
-		class Item95
+		class Item93
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4006,7 +3975,7 @@ class Mission
 			id=4298;
 			type="Land_PortableServer_01_olive_F";
 		};
-		class Item96
+		class Item94
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4022,7 +3991,7 @@ class Mission
 			type="Land_PortableServer_01_cover_olive_F";
 			atlOffset=0.86904967;
 		};
-		class Item97
+		class Item95
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4038,7 +4007,7 @@ class Mission
 			id=4302;
 			type="Land_TransferSwitch_01_F";
 		};
-		class Item98
+		class Item96
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4054,7 +4023,7 @@ class Mission
 			type="Land_WaterCooler_01_old_F";
 			atlOffset=0.87003779;
 		};
-		class Item99
+		class Item97
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4070,7 +4039,7 @@ class Mission
 			id=4305;
 			type="Land_IPPhone_01_olive_F";
 		};
-		class Item100
+		class Item98
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4086,7 +4055,7 @@ class Mission
 			id=4307;
 			type="Land_Computer_01_olive_F";
 		};
-		class Item101
+		class Item99
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4102,7 +4071,7 @@ class Mission
 			id=4309;
 			type="Land_laptop_03_closed_olive_F";
 		};
-		class Item102
+		class Item100
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4118,7 +4087,7 @@ class Mission
 			id=4313;
 			type="RuggedTerminal_01_communications_hub_F";
 		};
-		class Item103
+		class Item101
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4135,7 +4104,7 @@ class Mission
 			type="RuggedTerminal_01_communications_F";
 			atlOffset=1.1920929e-07;
 		};
-		class Item104
+		class Item102
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4151,7 +4120,7 @@ class Mission
 			type="Land_BatteryPack_01_open_olive_F";
 			atlOffset=0.67352116;
 		};
-		class Item105
+		class Item103
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4167,7 +4136,7 @@ class Mission
 			id=4317;
 			type="Land_BatteryPack_01_open_olive_F";
 		};
-		class Item106
+		class Item104
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4183,7 +4152,7 @@ class Mission
 			id=4318;
 			type="Land_BatteryPack_01_open_olive_F";
 		};
-		class Item107
+		class Item105
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4199,7 +4168,7 @@ class Mission
 			type="Fridge_01_closed_F";
 			atlOffset=0.90913796;
 		};
-		class Item108
+		class Item106
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4216,7 +4185,7 @@ class Mission
 			type="Land_PortableWeatherStation_01_olive_F";
 			atlOffset=-0.0021561384;
 		};
-		class Item109
+		class Item107
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4232,7 +4201,7 @@ class Mission
 			id=4327;
 			type="Land_AirConditioner_03_F";
 		};
-		class Item110
+		class Item108
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4247,7 +4216,7 @@ class Mission
 			id=4330;
 			type="Land_ExtensionCord_F";
 		};
-		class Item111
+		class Item109
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4262,7 +4231,7 @@ class Mission
 			type="Land_PortableLongRangeRadio_F";
 			atlOffset=0.015835047;
 		};
-		class Item112
+		class Item110
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4278,7 +4247,7 @@ class Mission
 			type="Land_BatteryPack_01_closed_olive_F";
 			atlOffset=1.1270589;
 		};
-		class Item113
+		class Item111
 		{
 			dataType="Object";
 			class PositionInfo
