@@ -50,6 +50,6 @@ spawn {
         deleteVehicle lure;
     };
 
-    private _bombPower = 5000;
+    private _bombPower = 1000;
     [_bombPos, _bombPower] call RHS_fnc_ss21_nuke;
 };
