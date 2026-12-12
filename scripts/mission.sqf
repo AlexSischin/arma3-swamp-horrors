@@ -1,4 +1,4 @@
-// Gather intel at lab 1.
+// Quest: gather intel at lab 1.
 [
     playerGroup,
     "lab1",
@@ -34,7 +34,7 @@ spawn {
 
     [{"lab1" call BIS_fnc_taskCompleted}, 1] call LCX_fnc_awaitTrue;
 
-    // Gather intel at lab 2.
+    // Quest: gather intel at lab 2.
     "lab_2_area" setMarkerAlpha 1;
     "lab_2_icon" setMarkerAlpha 1;
     [
@@ -93,6 +93,8 @@ spawn {
             private _searchAreaText = "Doomsday Truck";
             _bombSearchMarkers = [getPos bomb, _searchAreaRadius, _searchAreaBrush, _searchAreaColor, _searchAreaIcon, _searchAreaText] call LCX_fnc_createSearchAreaMarker;
         };
+
+        // Quest: find bomb.
         [
             playerGroup,
             "findBomb",
@@ -117,6 +119,7 @@ spawn {
             [{_this in bomb}, 0.5] call LCX_fnc_awaitTrueForEachSubject;
             ["findBomb", "SUCCEEDED", true] call BIS_fnc_taskSetState;
 
+            // Quest: find lure and move bomb near the lure.
             [
                 playerGroup,
                 "prepareBomb",
@@ -140,6 +143,7 @@ spawn {
                 [{(bomb distance lure < 10) && (({alive _x} count crew bomb) isEqualTo 0)}, 1] call LCX_fnc_awaitTrue;
                 ["prepareBomb", "SUCCEEDED", true] call BIS_fnc_taskSetState;
 
+                // Quest: detonate bomb.
                 [
                     playerGroup,
                     "detonateBomb",
@@ -159,6 +163,26 @@ spawn {
                     sleep 10;
                 };
             };
+        };
+
+        // Quest: request airdrop.
+        execVM "scripts\airdropSupply.sqf";
+        [
+            playerGroup,
+            "airdrop",
+            [
+                "",
+                "Request explosives air delivery"
+            ],
+            objNull,
+            "CREATED",
+            -1,
+            true,
+            "airdrop"
+        ] call BIS_fnc_taskCreate;
+        spawn {
+            [{(!isNil "LCX_airdropUsed") && {LCX_airdropUsed}}, 5] call LCX_fnc_awaitTrue;
+            ["airdrop", "SUCCEEDED", true] call BIS_fnc_taskSetState;
         };
     };
 };
