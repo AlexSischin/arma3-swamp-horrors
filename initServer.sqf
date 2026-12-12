@@ -8,7 +8,7 @@ call compile preprocessFileLineNumbers "scripts\bomb.sqf";
 call compile preprocessFileLineNumbers "scripts\minefield.sqf";
 
 // Communication.
-// execVM "scripts\airdropSupply.sqf";
+execVM "scripts\airdropSupply.sqf";
 
 // Mission tasks
 call compile preprocessFileLineNumbers "scripts\mission.sqf";
