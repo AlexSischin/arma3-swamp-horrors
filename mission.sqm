@@ -20,10 +20,10 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={1867.0945,11.354259,93.605728};
-		dir[]={0.77766025,-0.48308662,-0.40233788};
-		up[]={0.4290646,0.87557191,-0.22198513};
-		aside[]={-0.45951387,-2.5873305e-08,-0.88817185};
+		pos[]={1809.8031,13.673906,616.74872};
+		dir[]={-0.16601749,-0.34827882,0.92258036};
+		up[]={-0.061682556,0.93738884,0.34277776};
+		aside[]={0.98420012,8.7702574e-08,0.17710656};
 	};
 };
 binarizationWanted=0;
@@ -617,62 +617,62 @@ class Mission
 		class Item0
 		{
 			dataType="Marker";
-			position[]={1973,13.124,1099};
+			position[]={1963,13.124,1109};
 			name="side_right";
 			markerType="RECTANGLE";
 			type="";
 			colorName="ColorRed";
 			alpha=0.49718651;
 			fillName="DiagGrid";
-			a=75;
-			b=949;
+			a=85;
+			b=939;
 			id=48;
-			atlOffset=4.8039999;
+			atlOffset=4.2739992;
 		};
 		class Item1
 		{
 			dataType="Marker";
-			position[]={75,12.429,949};
+			position[]={85,12.429,939};
 			name="side_left";
 			markerType="RECTANGLE";
 			type="";
 			colorName="ColorRed";
 			alpha=0.50000018;
 			fillName="DiagGrid";
-			a=75;
-			b=949;
+			a=85;
+			b=939;
 			id=49;
-			atlOffset=-0.59100056;
+			atlOffset=0.28899956;
 		};
 		class Item2
 		{
 			dataType="Marker";
-			position[]={1099,9.0839996,75};
+			position[]={1109,9.0839996,85};
 			name="side_bottom";
 			markerType="RECTANGLE";
 			type="";
 			colorName="ColorRed";
 			alpha=0.50281334;
 			fillName="DiagGrid";
-			a=949;
-			b=75;
+			a=939;
+			b=85;
 			id=50;
-			atlOffset=4.2839994;
+			atlOffset=4.0439997;
 		};
 		class Item3
 		{
 			dataType="Marker";
-			position[]={949,1.744,1973};
+			position[]={939,1.744,1963};
 			name="side_top";
 			markerType="RECTANGLE";
 			type="";
 			colorName="ColorRed";
 			alpha=0.49718651;
 			fillName="DiagGrid";
-			a=949;
-			b=75;
+			a=939;
+			b=85;
 			id=51;
-			atlOffset=-6.796;
+			atlOffset=-6.7059999;
 		};
 		class Item4
 		{
@@ -743,16 +743,16 @@ class Mission
 		class Item9
 		{
 			dataType="Marker";
-			position[]={1870,8.6689997,75};
+			position[]={1870,8.6689997,85};
 			name="mine_free_zone";
 			markerType="RECTANGLE";
 			type="";
 			colorName="ColorWEST";
 			fillName="DiagGrid";
 			a=40;
-			b=75;
+			b=85;
 			id=658;
-			atlOffset=0.088999748;
+			atlOffset=1.4489999;
 		};
 		class Item10
 		{
@@ -2275,18 +2275,18 @@ class Mission
 		class Item38
 		{
 			dataType="Marker";
-			position[]={1800,0.64399999,700};
+			position[]={1777.6752,0,678.09058};
 			name="marker_22";
 			text="Research lab";
 			type="mil_circle";
 			colorName="ColorEAST";
 			id=3886;
-			atlOffset=0.05400002;
+			atlOffset=0.12986451;
 		};
 		class Item39
 		{
 			dataType="Marker";
-			position[]={1800,0.89200002,700};
+			position[]={1777.6752,0.1048706,678.09058};
 			name="lab_1_area";
 			markerType="ELLIPSE";
 			type="";
@@ -2296,7 +2296,7 @@ class Mission
 			b=100;
 			drawBorder=1;
 			id=3887;
-			atlOffset=0.30200005;
+			atlOffset=0.23473512;
 		};
 		class Item40
 		{
