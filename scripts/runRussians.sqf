@@ -38,16 +38,17 @@ if (_markersEnabled) then {
 };
 
 private _fnSpawnGroup = {
-    params ["_chunkMap", "_markerProps", "_config"];
+    params ["_spawnChunkMap", "_walkChunkMap", "_markerProps", "_config"];
 
-    _chunkMap params ["_chunkMapId", "_chunkGrid", "_chunkSize"];
+    _spawnChunkMap params ["_spawnChunkMapId", "_spawnChunkGrid", "_spawnChunkSize"];
+    _walkChunkMap params ["_walkChunkMapId", "_walkChunkGrid", "_walkChunkSize"];
     _markerProps params ["_markersEnabled", "_color"];
     _config params ["_configArray", "_number"];
 
     for [{private _i = 0}, {_i < _number}, {_i = _i + 1}] do {
         private _groupConfig = selectRandom _configArray;
-        private _groupIndexPos = ([_chunkGrid, {_this # 1}] call LCX_fnc_selectRandomWeightedFromHashMap) # 0;
-        private _groupChunkCenterPos = [_groupIndexPos, _chunkSize] call LCX_fnc_getPosForIndex;
+        private _groupIndexPos = ([_spawnChunkGrid, {_this # 1}] call LCX_fnc_selectRandomWeightedFromHashMap) # 0;
+        private _groupChunkCenterPos = [_groupIndexPos, _spawnChunkSize] call LCX_fnc_getPosForIndex;
         private _groupWorldPos = [_groupChunkCenterPos, 0, 3] call LCX_fnc_findSafePos;
 
         private _group = [
@@ -66,12 +67,11 @@ private _fnSpawnGroup = {
 
         private _params = createHashMap;
         // Map parameters.
-        _params set ["_chunkMap", _chunkMap];
-        _params set ["_chunkMapId", _chunkMapId];
-        _params set ["_chunkGrid", _chunkGrid];
-        _params set ["_chunkSize", _chunkSize];
+        _params set ["_chunkMap", _walkChunkMap];
+        _params set ["_chunkMapId", _walkChunkMapId];
+        _params set ["_chunkGrid", _walkChunkGrid];
+        _params set ["_chunkSize", _walkChunkSize];
         // Identity parameters.
-        _params set ["_side", east];
         _params set ["_group", _group];
         // Placement parameters.
         _params set ["_housePosWeight", 4];
@@ -171,7 +171,7 @@ private _daylyConfigArray = [
         configfile >> "CfgGroups" >> "East" >> "rhs_faction_tv" >> "rhs_group_rus_tv_90" >> "RHS_T90SASection"
     ], 5];
 
-    [_biasedChunkMap, [_markersEnabled, _color], _waveConfig] call _fnSpawnGroup;
+    [_biasedChunkMap, _chunkMap, [_markersEnabled, _color], _waveConfig] call _fnSpawnGroup;
 };
 
 for [{private _n = 0}, {_n < count _daylyConfigArray}, {_n = _n + 1}] do {
@@ -182,7 +182,7 @@ for [{private _n = 0}, {_n < count _daylyConfigArray}, {_n = _n + 1}] do {
 
     private _daylyConfig = _daylyConfigArray # _n;
 
-    [_chunkMap, [_markersEnabled, _color], _daylyConfig] call _fnSpawnGroup;
+    [_chunkMap, _chunkMap, [_markersEnabled, _color], _daylyConfig] call _fnSpawnGroup;
 
     waitUntil {
         sleep _delay;
