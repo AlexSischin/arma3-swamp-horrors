@@ -130,8 +130,9 @@ private _daylyConfigArray = [
 
     waitUntil {
         sleep 1;
-        !alive lure
+        (!alive lure) || LCX_airdropUsed
     };
+    sleep 5;
 
     private _color = "ColorOPFOR";
     private _markersEnabled = false;
