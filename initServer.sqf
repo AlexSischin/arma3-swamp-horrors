@@ -17,6 +17,7 @@ call compile preprocessFileLineNumbers "scripts\mission.sqf";
 execVM "scripts\runMonsterBoomers.sqf";
 // execVM "scripts\runMonsterLeapers.sqf";
 execVM "scripts\runMonsterCorrupted.sqf";
+execVM "scripts\runMonsterRussians.sqf";
 execVM "scripts\runMonsterBosses.sqf";
 
 // Spawn Russians.
