@@ -11,11 +11,10 @@ params [
 ];
 
 private _flightHeight = _startPos # 2;
-private _startVector = (_targetPos vectorDiff _startPos) select [0, 2];
+private _startVector = vectorNormalized ((_targetPos vectorDiff _startPos) select [0, 2]);
 private _startDir = (_startVector # 0) atan2 (_startVector # 1);
 
 private _aircraft = createVehicle [_vehicleClass, _startPos, [], 0, "FLY"];
-_aircraft setDir _startDir;
 {_aircraft setVehicleCargo _x} forEach _cargoArray;
 
 createVehicleCrew _aircraft;

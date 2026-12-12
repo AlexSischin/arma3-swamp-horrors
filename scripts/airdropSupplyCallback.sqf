@@ -13,7 +13,7 @@ private _startPos = [1024, -1000, _flyHeight];
 private _targetPos = _pos;
 _targetPos set [2, _flyHeight];
 private _finishPos = [1024, 3000, _flyHeight];
-private _vehicleClass = "rhsusf_CH53e_USMC_cargo";
+private _vehicleClass = "RHS_C130J";
 
 supplyBox enableSimulationGlobal true;
 supplyBox hideObject false;
