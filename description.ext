@@ -146,7 +146,7 @@ class CfgFunctions
             class shouldHide {};
             class showGroup {};
             class hideGroup {};
-            class createGroup {};
+            class createLightGroup {};
             class deleteGroup {};
 
             // Markers.

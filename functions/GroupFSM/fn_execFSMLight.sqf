@@ -29,7 +29,7 @@ private _fsm = [
             [
                 "NORMAL",
                 {[_params, _posState] call LCX_fnc_shouldShow},
-                {[_params, _posState, _gameObjectLightState] call LCX_fnc_createGroup}
+                {[_params, _posState, _gameObjectLightState] call LCX_fnc_createLightGroup}
             ],
             [
                 "HIDDEN",
