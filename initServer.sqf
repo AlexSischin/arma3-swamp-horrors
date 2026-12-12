@@ -8,16 +8,16 @@ call compile preprocessFileLineNumbers "scripts\bomb.sqf";
 call compile preprocessFileLineNumbers "scripts\minefield.sqf";
 
 // Communication.
-execVM "scripts\airdropSupply.sqf";
+// execVM "scripts\airdropSupply.sqf";
 
 // Mission tasks
 call compile preprocessFileLineNumbers "scripts\mission.sqf";
 
 // Spawn monsters.
-// execVM "scripts\runMonsterBoomers.sqf";
+execVM "scripts\runMonsterBoomers.sqf";
 // execVM "scripts\runMonsterLeapers.sqf";
-// execVM "scripts\runMonsterCorrupted.sqf";
-// execVM "scripts\runMonsterBosses.sqf";
+execVM "scripts\runMonsterCorrupted.sqf";
+execVM "scripts\runMonsterBosses.sqf";
 
 // Spawn Russians.
 execVM "scripts\runRussians.sqf";
