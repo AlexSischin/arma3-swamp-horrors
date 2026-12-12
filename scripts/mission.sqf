@@ -119,6 +119,26 @@ spawn {
             [{_this in bomb}, 0.5] call LCX_fnc_awaitTrueForEachSubject;
             ["findBomb", "SUCCEEDED", true] call BIS_fnc_taskSetState;
 
+            // Quest: request airdrop.
+            execVM "scripts\airdropSupply.sqf";
+            [
+                playerGroup,
+                "airdrop",
+                [
+                    "",
+                    "Request explosives air delivery"
+                ],
+                objNull,
+                "CREATED",
+                -1,
+                true,
+                "airdrop"
+            ] call BIS_fnc_taskCreate;
+            spawn {
+                [{(!isNil "LCX_airdropUsed") && {LCX_airdropUsed}}, 5] call LCX_fnc_awaitTrue;
+                ["airdrop", "SUCCEEDED", true] call BIS_fnc_taskSetState;
+            };
+
             // Quest: find lure and move bomb near the lure.
             [
                 playerGroup,
@@ -163,26 +183,6 @@ spawn {
                     sleep 10;
                 };
             };
-        };
-
-        // Quest: request airdrop.
-        execVM "scripts\airdropSupply.sqf";
-        [
-            playerGroup,
-            "airdrop",
-            [
-                "",
-                "Request explosives air delivery"
-            ],
-            objNull,
-            "CREATED",
-            -1,
-            true,
-            "airdrop"
-        ] call BIS_fnc_taskCreate;
-        spawn {
-            [{(!isNil "LCX_airdropUsed") && {LCX_airdropUsed}}, 5] call LCX_fnc_awaitTrue;
-            ["airdrop", "SUCCEEDED", true] call BIS_fnc_taskSetState;
         };
     };
 };
