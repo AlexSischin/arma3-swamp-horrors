@@ -20,10 +20,10 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={1853.1279,13.082581,86.806396};
-		dir[]={0.22619332,-0.3376368,-0.91369468};
-		up[]={0.081135772,0.94127649,-0.32774317};
-		aside[]={-0.97069746,7.4505806e-09,-0.24030489};
+		pos[]={1861.653,12.457826,86.465248};
+		dir[]={-0.18620196,-0.46857509,-0.86358875};
+		up[]={-0.098764829,0.88341552,-0.45806172};
+		aside[]={-0.97754318,1.5937258e-07,0.21077216};
 	};
 };
 binarizationWanted=0;
@@ -61,8 +61,6 @@ addons[]=
 	"CBRN_Assets",
 	"A3_Structures_F_Items_Documents",
 	"A3_Structures_F_EPC_Items_Documents",
-	"A3_Data_F_Curator_Intel",
-	"cba_xeh",
 	"rhs_c_a2port_car",
 	"A3_Props_F_Jets_Military_Trolley",
 	"rhs_c_kamaz",
@@ -79,7 +77,7 @@ class AddonsMetaData
 {
 	class List
 	{
-		items=33;
+		items=31;
 		class Item0
 		{
 			className="A3_Ui_F";
@@ -231,66 +229,52 @@ class AddonsMetaData
 		};
 		class Item23
 		{
-			className="A3_Data_F_Curator";
-			name="Arma 3 Zeus Update - Main Configuration";
-			author="Bohemia Interactive";
-			url="https://www.arma3.com";
-		};
-		class Item24
-		{
-			className="A3_Characters_F";
-			name="Arma 3 Alpha - Characters and Clothing";
-			author="Bohemia Interactive";
-			url="https://www.arma3.com";
-		};
-		class Item25
-		{
 			className="rhs_c_a2port_car";
 			name="A2 ported cars";
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
 		};
-		class Item26
+		class Item24
 		{
 			className="A3_Props_F_Jets";
 			name="Arma 3 Jets - Decorative and Mission Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item27
+		class Item25
 		{
 			className="rhs_c_kamaz";
 			name="KamAZ 5350";
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
 		};
-		class Item28
+		class Item26
 		{
 			className="A3_Structures_F_Enoch_Military";
 			name="Arma 3 Contact Platform - Military Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item29
+		class Item27
 		{
 			className="A3_Structures_F_Bootcamp";
 			name="Arma 3 Bootcamp Update - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item30
+		class Item28
 		{
 			className="A3_Props_F_Decade_Objectives";
 			name="A3_Props_F_Decade_Objectives";
 		};
-		class Item31
+		class Item29
 		{
 			className="A3_Props_F_Orange";
 			name="Arma 3 Orange - Decorative and Mission Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item32
+		class Item30
 		{
 			className="A3_Props_F_Exp";
 			name="Arma 3 Apex - Decorative and Mission Objects";
@@ -306,7 +290,6 @@ dlcs[]=
 	"Contact",
 	"RHS_AFRF",
 	"Heli",
-	"Curator",
 	"Jets",
 	"Argo",
 	"Orange",
@@ -613,7 +596,7 @@ class Mission
 	};
 	class Entities
 	{
-		items=116;
+		items=114;
 		class Item0
 		{
 			dataType="Marker";
@@ -3607,38 +3590,6 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={305.92972,3.3711772,1533.3364};
-				angles[]={0,0.7512601,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=4145;
-			type="Intel_File1_F";
-			atlOffset=0.014762163;
-		};
-		class Item87
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={306.11163,3.368093,1533.2389};
-				angles[]={0,0.71594906,0};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=4146;
-			type="Intel_File2_F";
-			atlOffset=0.012919903;
-		};
-		class Item88
-		{
-			dataType="Object";
-			class PositionInfo
-			{
 				position[]={1804.3608,1.6780806,682.9469};
 				angles[]={6.2731848,3.1746142,6.2631893};
 			};
@@ -3821,7 +3772,7 @@ class Mission
 				nAttributes=7;
 			};
 		};
-		class Item89
+		class Item87
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3837,7 +3788,7 @@ class Mission
 			type="Land_Bomb_Trolley_01_F";
 			atlOffset=1.6136084;
 		};
-		class Item90
+		class Item88
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3853,7 +3804,7 @@ class Mission
 			type="Land_Bomb_Trolley_01_F";
 			atlOffset=1.6250086;
 		};
-		class Item91
+		class Item89
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3941,7 +3892,7 @@ class Mission
 				nAttributes=5;
 			};
 		};
-		class Item92
+		class Item90
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3957,7 +3908,7 @@ class Mission
 			type="Land_Bomb_Trolley_01_F";
 			atlOffset=1.6469183;
 		};
-		class Item93
+		class Item91
 		{
 			dataType="Object";
 			class PositionInfo
@@ -3991,7 +3942,7 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item94
+		class Item92
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4007,7 +3958,7 @@ class Mission
 			type="Land_SolarPanel_04_olive_F";
 			atlOffset=2.5538416;
 		};
-		class Item95
+		class Item93
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4023,7 +3974,7 @@ class Mission
 			type="Land_SolarPanel_04_olive_F";
 			atlOffset=5.1538429;
 		};
-		class Item96
+		class Item94
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4039,7 +3990,7 @@ class Mission
 			id=4297;
 			type="Land_Router_01_olive_F";
 		};
-		class Item97
+		class Item95
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4055,7 +4006,7 @@ class Mission
 			id=4298;
 			type="Land_PortableServer_01_olive_F";
 		};
-		class Item98
+		class Item96
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4071,7 +4022,7 @@ class Mission
 			type="Land_PortableServer_01_cover_olive_F";
 			atlOffset=0.86904967;
 		};
-		class Item99
+		class Item97
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4087,7 +4038,7 @@ class Mission
 			id=4302;
 			type="Land_TransferSwitch_01_F";
 		};
-		class Item100
+		class Item98
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4103,7 +4054,7 @@ class Mission
 			type="Land_WaterCooler_01_old_F";
 			atlOffset=0.87003779;
 		};
-		class Item101
+		class Item99
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4119,7 +4070,7 @@ class Mission
 			id=4305;
 			type="Land_IPPhone_01_olive_F";
 		};
-		class Item102
+		class Item100
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4135,7 +4086,7 @@ class Mission
 			id=4307;
 			type="Land_Computer_01_olive_F";
 		};
-		class Item103
+		class Item101
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4151,7 +4102,7 @@ class Mission
 			id=4309;
 			type="Land_laptop_03_closed_olive_F";
 		};
-		class Item104
+		class Item102
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4167,7 +4118,7 @@ class Mission
 			id=4313;
 			type="RuggedTerminal_01_communications_hub_F";
 		};
-		class Item105
+		class Item103
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4184,7 +4135,7 @@ class Mission
 			type="RuggedTerminal_01_communications_F";
 			atlOffset=1.1920929e-07;
 		};
-		class Item106
+		class Item104
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4200,7 +4151,7 @@ class Mission
 			type="Land_BatteryPack_01_open_olive_F";
 			atlOffset=0.67352116;
 		};
-		class Item107
+		class Item105
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4216,7 +4167,7 @@ class Mission
 			id=4317;
 			type="Land_BatteryPack_01_open_olive_F";
 		};
-		class Item108
+		class Item106
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4232,7 +4183,7 @@ class Mission
 			id=4318;
 			type="Land_BatteryPack_01_open_olive_F";
 		};
-		class Item109
+		class Item107
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4248,7 +4199,7 @@ class Mission
 			type="Fridge_01_closed_F";
 			atlOffset=0.90913796;
 		};
-		class Item110
+		class Item108
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4265,7 +4216,7 @@ class Mission
 			type="Land_PortableWeatherStation_01_olive_F";
 			atlOffset=-0.0021561384;
 		};
-		class Item111
+		class Item109
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4281,7 +4232,7 @@ class Mission
 			id=4327;
 			type="Land_AirConditioner_03_F";
 		};
-		class Item112
+		class Item110
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4296,7 +4247,7 @@ class Mission
 			id=4330;
 			type="Land_ExtensionCord_F";
 		};
-		class Item113
+		class Item111
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4311,7 +4262,7 @@ class Mission
 			type="Land_PortableLongRangeRadio_F";
 			atlOffset=0.015835047;
 		};
-		class Item114
+		class Item112
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4327,7 +4278,7 @@ class Mission
 			type="Land_BatteryPack_01_closed_olive_F";
 			atlOffset=1.1270589;
 		};
-		class Item115
+		class Item113
 		{
 			dataType="Object";
 			class PositionInfo
