@@ -107,7 +107,7 @@ private _daylyConfigArray = [
             configfile >> "CfgGroups" >> "East" >> "rhs_faction_vdv" >> "rhs_group_rus_vdv_infantry_recon" >> "rhs_group_rus_vdv_infantry_recon_squad_mg_sniper",
             configfile >> "CfgGroups" >> "East" >> "rhs_faction_vdv" >> "rhs_group_rus_vdv_infantry_recon" >> "rhs_group_rus_vdv_infantry_recon_squad_sniper"
         ],
-        2
+        3
     ],
     [
         [
