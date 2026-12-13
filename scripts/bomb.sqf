@@ -31,7 +31,7 @@ bomb setDir random 360;
 bomb enableVehicleCargo false;
 
 if (_markersEnabled) then {
-    [bomb, _color, "loc_Truck"] call LCX_fnc_visualizeObject;
+    [bomb, _color, "loc_destroy"] call LCX_fnc_visualizeObject;
 };
 
 spawn {

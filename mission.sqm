@@ -12,7 +12,7 @@ class EditorData
 	};
 	class ItemIDProvider
 	{
-		nextID=4385;
+		nextID=4388;
 	};
 	class MarkerIDProvider
 	{
@@ -20,10 +20,10 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={1865.4636,16.001692,90.89975};
-		dir[]={-0.32897252,-0.49149844,-0.80636334};
-		up[]={-0.18566447,0.87087464,-0.45509079};
-		aside[]={-0.92591763,-1.5520345e-07,0.37774727};
+		pos[]={1657.6851,16.538378,1094.9866};
+		dir[]={-0.14875352,-0.34559011,-0.92652482};
+		up[]={-0.054783288,0.93838441,-0.3412219};
+		aside[]={-0.98735976,6.0197635e-08,0.15852162};
 	};
 };
 binarizationWanted=0;
@@ -71,13 +71,14 @@ addons[]=
 	"A3_Props_F_Decade_Objectives",
 	"A3_Props_F_Orange_Humanitarian_Camps",
 	"A3_Structures_F_Items_Electronics",
-	"A3_Props_F_Exp_Military_Camps"
+	"A3_Props_F_Exp_Military_Camps",
+	"A3_Soft_F_Enoch_Truck_01"
 };
 class AddonsMetaData
 {
 	class List
 	{
-		items=31;
+		items=32;
 		class Item0
 		{
 			className="A3_Ui_F";
@@ -278,6 +279,13 @@ class AddonsMetaData
 		{
 			className="A3_Props_F_Exp";
 			name="Arma 3 Apex - Decorative and Mission Objects";
+			author="Bohemia Interactive";
+			url="https://www.arma3.com";
+		};
+		class Item31
+		{
+			className="A3_Soft_F_Enoch";
+			name="Arma 3 Contact Platform - Unarmored Land Vehicles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
@@ -596,7 +604,7 @@ class Mission
 	};
 	class Entities
 	{
-		items=112;
+		items=113;
 		class Item0
 		{
 			dataType="Marker";
@@ -4263,6 +4271,24 @@ class Mission
 			id=4333;
 			type="Land_PortableGenerator_01_F";
 			atlOffset=-0.00059890747;
+		};
+		class Item112
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1652.689,14.305015,1081.975};
+				angles[]={0.059934605,6.0077901,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+				name="bigTruck";
+			};
+			id=4387;
+			type="B_Truck_01_flatbed_F";
+			atlOffset=-0.0033769608;
 		};
 	};
 	class Connections
