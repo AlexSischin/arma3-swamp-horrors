@@ -1,3 +1,11 @@
+class CfgDebriefing {
+    class success {
+        title = "Mission completed";
+        subtitle = "You destroyed Chemical Device";
+        description = "";
+    };
+};
+
 class CfgFunctions
 {
     class LCX
@@ -104,6 +112,7 @@ class CfgFunctions
             class awaitTrue {};
             class awaitTrueForAny {};
             class awaitTrueForEachSubject {};
+            class awaitTrueForAllSubjects {};
 
             // Markers.
             class visualizePoint {};

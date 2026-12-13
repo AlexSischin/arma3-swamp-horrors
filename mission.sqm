@@ -12,18 +12,18 @@ class EditorData
 	};
 	class ItemIDProvider
 	{
-		nextID=4405;
+		nextID=4408;
 	};
 	class MarkerIDProvider
 	{
-		nextID=27;
+		nextID=29;
 	};
 	class Camera
 	{
-		pos[]={1858.1344,11.81936,78.419678};
-		dir[]={0.31131813,-0.33788988,-0.8882069};
-		up[]={0.11176461,0.94118559,-0.31887028};
-		aside[]={-0.94371057,0,-0.33077228};
+		pos[]={1858.2307,28.257881,63.997475};
+		dir[]={0.30691069,-0.46613854,0.82977146};
+		up[]={0.16170566,0.88471168,0.43719149};
+		aside[]={0.9379003,0,-0.3469047};
 	};
 };
 binarizationWanted=0;
@@ -604,7 +604,7 @@ class Mission
 	};
 	class Entities
 	{
-		items=113;
+		items=116;
 		class Item0
 		{
 			dataType="Marker";
@@ -4291,6 +4291,47 @@ class Mission
 			id=4387;
 			type="B_Truck_01_flatbed_F";
 			atlOffset=-0.0030002594;
+		};
+		class Item113
+		{
+			dataType="Marker";
+			position[]={1870,10.326,60};
+			name="exfiltration_zone";
+			markerType="RECTANGLE";
+			type="";
+			colorName="ColorWEST";
+			fillName="Border";
+			a=40;
+			b=60;
+			drawBorder=1;
+			id=4405;
+			atlOffset=0.75600052;
+		};
+		class Item114
+		{
+			dataType="Marker";
+			position[]={1858.0776,8.0399513,75.08252};
+			name="marker_28";
+			type="mil_flag";
+			colorName="ColorWEST";
+			id=4406;
+		};
+		class Item115
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1864.934,9.1712637,97.482758};
+				angles[]={6.2033563,0,6.2432065};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=4407;
+			type="Crater";
+			atlOffset=9.5367432e-07;
 		};
 	};
 	class Connections

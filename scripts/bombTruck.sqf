@@ -44,9 +44,9 @@ spawn {
     {deleteVehicle _x} forEach (getVehicleCargo bomb);
     deleteVehicle bomb;
 
-    private _virusAnnihilationRadius = 50;
+    private _chemicalAnnihilationRadius = 50;
     private _lurePos = getPos lure;
-    if ((_bombPos distance2D _lurePos) <= _virusAnnihilationRadius) then {
+    if ((_bombPos distance2D _lurePos) <= _chemicalAnnihilationRadius) then {
         deleteVehicle lure;
     };
 
