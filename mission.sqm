@@ -12,7 +12,7 @@ class EditorData
 	};
 	class ItemIDProvider
 	{
-		nextID=4393;
+		nextID=4405;
 	};
 	class MarkerIDProvider
 	{
@@ -20,10 +20,10 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={1657.6545,16.337549,1093.6519};
-		dir[]={-0.23332562,-0.27094162,-0.93389386};
-		up[]={-0.06567432,0.96259427,-0.26286268};
-		aside[]={-0.97018212,9.3787094e-09,0.24239199};
+		pos[]={1858.1344,11.81936,78.419678};
+		dir[]={0.31131813,-0.33788988,-0.8882069};
+		up[]={0.11176461,0.94118559,-0.31887028};
+		aside[]={-0.94371057,0,-0.33077228};
 	};
 };
 binarizationWanted=0;
@@ -848,7 +848,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={498.43829,4.2112341,130.48917};
-				angles[]={-0,0,6.2631865};
+				angles[]={0,0,6.2631865};
 			};
 			side="Empty";
 			flags=4;
@@ -896,7 +896,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={632.01715,3.2801714,143.06163};
-				angles[]={-0,0,0.0099949092};
+				angles[]={0,0,0.0099949092};
 			};
 			side="Empty";
 			flags=4;
@@ -3754,7 +3754,7 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1658.5984,13.827688,1064.5708};
+				position[]={1658.5984,13.827687,1064.5708};
 				angles[]={6.2532005,6.0185585,6.2332339};
 			};
 			side="Empty";
@@ -3763,14 +3763,14 @@ class Mission
 			};
 			id=4230;
 			type="Land_Bomb_Trolley_01_F";
-			atlOffset=1.6138496;
+			atlOffset=1.6138487;
 		};
 		class Item86
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1657.9181,13.856147,1064.3853};
+				position[]={1657.9181,13.856146,1064.3853};
 				angles[]={6.2532005,6.0185585,6.2332339};
 			};
 			side="Empty";
@@ -3779,7 +3779,7 @@ class Mission
 			};
 			id=4247;
 			type="Land_Bomb_Trolley_01_F";
-			atlOffset=1.6252403;
+			atlOffset=1.6252394;
 		};
 		class Item87
 		{
@@ -3799,7 +3799,7 @@ class Mission
 			};
 			id=4253;
 			type="rhs_kamaz5350_flatbed_cover_vdv";
-			atlOffset=-0.0029993057;
+			atlOffset=-0.0030002594;
 			class CustomAttributes
 			{
 				class Attribute0
@@ -3875,7 +3875,7 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1657.2379,13.884605,1064.1998};
+				position[]={1657.2379,13.884604,1064.1998};
 				angles[]={6.2532005,6.0185585,6.2332339};
 			};
 			side="Empty";
@@ -3884,7 +3884,7 @@ class Mission
 			};
 			id=4266;
 			type="Land_Bomb_Trolley_01_F";
-			atlOffset=1.6471548;
+			atlOffset=1.6471539;
 		};
 		class Item89
 		{
