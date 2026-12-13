@@ -12,7 +12,7 @@ class EditorData
 	};
 	class ItemIDProvider
 	{
-		nextID=4392;
+		nextID=4393;
 	};
 	class MarkerIDProvider
 	{
@@ -20,10 +20,10 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={1660.6127,19.706638,1106.584};
-		dir[]={-0.24762876,-0.21595365,-0.94454855};
-		up[]={-0.054773644,0.97638857,-0.20892882};
-		aside[]={-0.96737111,-1.7323327e-07,0.25361323};
+		pos[]={1657.6545,16.337549,1093.6519};
+		dir[]={-0.23332562,-0.27094162,-0.93389386};
+		up[]={-0.06567432,0.96259427,-0.26286268};
+		aside[]={-0.97018212,9.3787094e-09,0.24239199};
 	};
 };
 binarizationWanted=0;
@@ -3758,13 +3758,12 @@ class Mission
 				angles[]={6.2532005,6.0185585,6.2332339};
 			};
 			side="Empty";
-			flags=4;
 			class Attributes
 			{
 			};
 			id=4230;
 			type="Land_Bomb_Trolley_01_F";
-			atlOffset=-0.0029993057;
+			atlOffset=1.6138496;
 		};
 		class Item86
 		{
@@ -3775,13 +3774,12 @@ class Mission
 				angles[]={6.2532005,6.0185585,6.2332339};
 			};
 			side="Empty";
-			flags=4;
 			class Attributes
 			{
 			};
 			id=4247;
 			type="Land_Bomb_Trolley_01_F";
-			atlOffset=-0.0029993057;
+			atlOffset=1.6252403;
 		};
 		class Item87
 		{
@@ -3881,13 +3879,12 @@ class Mission
 				angles[]={6.2532005,6.0185585,6.2332339};
 			};
 			side="Empty";
-			flags=4;
 			class Attributes
 			{
 			};
 			id=4266;
 			type="Land_Bomb_Trolley_01_F";
-			atlOffset=-0.0029993057;
+			atlOffset=1.6471548;
 		};
 		class Item89
 		{
