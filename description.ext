@@ -111,7 +111,7 @@ class CfgFunctions
             // Awaiting.
             class awaitTrue {};
             class awaitTrueForAny {};
-            class awaitTrueForEachSubject {};
+            class awaitTrueForAnySubject {};
             class awaitTrueForAllSubjects {};
 
             // Markers.

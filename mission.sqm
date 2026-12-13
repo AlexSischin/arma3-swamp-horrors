@@ -21,9 +21,9 @@ class EditorData
 	class Camera
 	{
 		pos[]={1858.2307,28.257881,63.997475};
-		dir[]={0.30691069,-0.46613854,0.82977146};
-		up[]={0.16170566,0.88471168,0.43719149};
-		aside[]={0.9379003,0,-0.3469047};
+		dir[]={0.30691072,-0.46613857,0.82977158};
+		up[]={0.16170567,0.88471168,0.43719158};
+		aside[]={0.93790048,1.4901161e-08,-0.34690475};
 	};
 };
 binarizationWanted=0;
@@ -604,7 +604,7 @@ class Mission
 	};
 	class Entities
 	{
-		items=116;
+		items=115;
 		class Item0
 		{
 			dataType="Marker";
@@ -4300,6 +4300,7 @@ class Mission
 			markerType="RECTANGLE";
 			type="";
 			colorName="ColorWEST";
+			alpha=0;
 			fillName="Border";
 			a=40;
 			b=60;
@@ -4308,15 +4309,6 @@ class Mission
 			atlOffset=0.75600052;
 		};
 		class Item114
-		{
-			dataType="Marker";
-			position[]={1858.0776,8.0399513,75.08252};
-			name="marker_28";
-			type="mil_flag";
-			colorName="ColorWEST";
-			id=4406;
-		};
-		class Item115
 		{
 			dataType="Object";
 			class PositionInfo

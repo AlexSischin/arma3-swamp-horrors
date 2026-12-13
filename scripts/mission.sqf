@@ -23,12 +23,12 @@ spawn {
             ["lab1", "SUCCEEDED", true] call BIS_fnc_taskSetState;
         }
     ];
-    [{_this inArea "lab_1_area"}, 5] call LCX_fnc_awaitTrueForEachSubject;
-    [{_this distance lab1 < 20}, 1] call LCX_fnc_awaitTrueForEachSubject;
+    [{_this inArea "lab_1_area"}, 5] call LCX_fnc_awaitTrueForAnySubject;
+    [{_this distance lab1 < 20}, 1] call LCX_fnc_awaitTrueForAnySubject;
     ["lab1", lab1] call BIS_fnc_taskSetDestination;
     ["lab1", "search"] call BIS_fnc_taskSetType;
 
-    [{_this distance lab1Intel < 3}, 0.5] call LCX_fnc_awaitTrueForEachSubject;
+    [{_this distance lab1Intel < 3}, 0.5] call LCX_fnc_awaitTrueForAnySubject;
     ["lab1", lab1Intel] call BIS_fnc_taskSetDestination;
     ["lab1", "documents"] call BIS_fnc_taskSetType;
 
@@ -61,12 +61,12 @@ spawn {
                 ["lab2", "SUCCEEDED", true] call BIS_fnc_taskSetState;
             }
         ];
-        [{_this inArea "lab_2_area"}, 5] call LCX_fnc_awaitTrueForEachSubject;
-        [{_this distance lab2 < 15}, 1] call LCX_fnc_awaitTrueForEachSubject;
+        [{_this inArea "lab_2_area"}, 5] call LCX_fnc_awaitTrueForAnySubject;
+        [{_this distance lab2 < 15}, 1] call LCX_fnc_awaitTrueForAnySubject;
         ["lab2", lab2] call BIS_fnc_taskSetDestination;
         ["lab2", "search"] call BIS_fnc_taskSetType;
 
-        [{_this distance lab2Intel < 3}, 0.5] call LCX_fnc_awaitTrueForEachSubject;
+        [{_this distance lab2Intel < 3}, 0.5] call LCX_fnc_awaitTrueForAnySubject;
         ["lab2", lab2Intel] call BIS_fnc_taskSetDestination;
         ["lab2", "documents"] call BIS_fnc_taskSetType;
 
@@ -110,8 +110,8 @@ spawn {
         ] call BIS_fnc_taskCreate;
         spawn {
 
-            [{_this distance bomb < 100}, 5] call LCX_fnc_awaitTrueForEachSubject;
-            [{_this distance bomb < 20}, 1] call LCX_fnc_awaitTrueForEachSubject;
+            [{_this distance bomb < 100}, 5] call LCX_fnc_awaitTrueForAnySubject;
+            [{_this distance bomb < 20}, 1] call LCX_fnc_awaitTrueForAnySubject;
             ["findBomb", "SUCCEEDED", true] call BIS_fnc_taskSetState;
         };
 
@@ -130,8 +130,8 @@ spawn {
             "scout"
         ] call BIS_fnc_taskCreate;
         spawn {
-            [{_this distance lure < 100}, 5] call LCX_fnc_awaitTrueForEachSubject;
-            [{_this distance lure < 20}, 1] call LCX_fnc_awaitTrueForEachSubject;
+            [{_this distance lure < 100}, 5] call LCX_fnc_awaitTrueForAnySubject;
+            [{_this distance lure < 20}, 1] call LCX_fnc_awaitTrueForAnySubject;
             ["findLure", "SUCCEEDED", true] call BIS_fnc_taskSetState;
         };
 
