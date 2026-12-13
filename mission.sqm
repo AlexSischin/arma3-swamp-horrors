@@ -12,7 +12,7 @@ class EditorData
 	};
 	class ItemIDProvider
 	{
-		nextID=4388;
+		nextID=4392;
 	};
 	class MarkerIDProvider
 	{
@@ -20,10 +20,10 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={1657.6851,16.538378,1094.9866};
-		dir[]={-0.14875352,-0.34559011,-0.92652482};
-		up[]={-0.054783288,0.93838441,-0.3412219};
-		aside[]={-0.98735976,6.0197635e-08,0.15852162};
+		pos[]={1660.6127,19.706638,1106.584};
+		dir[]={-0.24762876,-0.21595365,-0.94454855};
+		up[]={-0.054773644,0.97638857,-0.20892882};
+		aside[]={-0.96737111,-1.7323327e-07,0.25361323};
 	};
 };
 binarizationWanted=0;
@@ -3754,51 +3754,54 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1658.5989,13.827421,1064.5704};
-				angles[]={6.2532005,6.0185585,6.2332339};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=4230;
-			type="Land_Bomb_Trolley_01_F";
-			atlOffset=1.6136084;
-		};
-		class Item86
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1657.9186,13.85588,1064.3849};
-				angles[]={6.2532005,6.0185585,6.2332339};
-			};
-			side="Empty";
-			class Attributes
-			{
-			};
-			id=4247;
-			type="Land_Bomb_Trolley_01_F";
-			atlOffset=1.6250086;
-		};
-		class Item87
-		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1657.788,14.102798,1064.5319};
+				position[]={1658.5984,13.827688,1064.5708};
 				angles[]={6.2532005,6.0185585,6.2332339};
 			};
 			side="Empty";
 			flags=4;
 			class Attributes
 			{
+			};
+			id=4230;
+			type="Land_Bomb_Trolley_01_F";
+			atlOffset=-0.0029993057;
+		};
+		class Item86
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1657.9181,13.856147,1064.3853};
+				angles[]={6.2532005,6.0185585,6.2332339};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+			};
+			id=4247;
+			type="Land_Bomb_Trolley_01_F";
+			atlOffset=-0.0029993057;
+		};
+		class Item87
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1657.7875,14.103065,1064.5322};
+				angles[]={6.2532005,6.0185585,6.2332339};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+				health=0.30306122;
 				init="this enableVehicleCargo false;";
 				name="bomb";
 			};
 			id=4253;
 			type="rhs_kamaz5350_flatbed_cover_vdv";
-			atlOffset=-0.0032300949;
+			atlOffset=-0.0029993057;
 			class CustomAttributes
 			{
 				class Attribute0
@@ -3874,16 +3877,17 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1657.2384,13.884338,1064.1995};
+				position[]={1657.2379,13.884605,1064.1998};
 				angles[]={6.2532005,6.0185585,6.2332339};
 			};
 			side="Empty";
+			flags=4;
 			class Attributes
 			{
 			};
 			id=4266;
 			type="Land_Bomb_Trolley_01_F";
-			atlOffset=1.6469183;
+			atlOffset=-0.0029993057;
 		};
 		class Item89
 		{
@@ -4277,18 +4281,19 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1652.689,14.305015,1081.975};
+				position[]={1652.689,14.305399,1081.9749};
 				angles[]={0.059934605,6.0077901,0};
 			};
 			side="Empty";
 			flags=4;
 			class Attributes
 			{
+				fuel=0.44935858;
 				name="bigTruck";
 			};
 			id=4387;
 			type="B_Truck_01_flatbed_F";
-			atlOffset=-0.0033769608;
+			atlOffset=-0.0030002594;
 		};
 	};
 	class Connections
