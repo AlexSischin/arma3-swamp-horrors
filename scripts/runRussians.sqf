@@ -138,7 +138,12 @@ private _daylyConfigArray = [
     LCX_russiansAttack = true;
     publicVariable "LCX_russiansAttack";
 
-    sleep 5;
+    sleep 30;
+    private _shells = 200;
+    private _delay = 0.3;
+    [getMarkerPos "infiltration_point", 200, _shells, _delay] call LCX_fnc_artillery;
+    sleep _shells * _delay;
+
     private _color = "ColorOPFOR";
     private _markersEnabled = false;
     private _biasedChunkMap = [
