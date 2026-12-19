@@ -1,7 +1,7 @@
 private _lureOutcome = [[{!alive lure}, {isNull lure}], 5] call LCX_fnc_awaitTrueForAny;
-private _chemicalsReleased = _lureOutcome # 0;
+private _chemicalsDestroyed = _lureOutcome # 1;
 
-if !(_chemicalsReleased) exitWith {};
+if (_chemicalsDestroyed) exitWith {};
 
 [playerGroup] call LCX_fnc_setStateForGroupTasks;
 
