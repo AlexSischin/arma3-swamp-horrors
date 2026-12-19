@@ -4,9 +4,14 @@ class CfgDebriefing {
         subtitle = "You prevented chemical disaster";
         description = "";
     };
-    class abort {
+    class chemicalsReleased {
         title = "Mission aborted";
         subtitle = "Chemicals are released";
+        description = "";
+    };
+    class bombLost {
+        title = "Mission aborted";
+        subtitle = "Bomb was destroyed in vain";
         description = "";
     };
 };
