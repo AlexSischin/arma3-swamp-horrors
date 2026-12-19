@@ -26,7 +26,9 @@ private _spawnIndexPos = ([_chunkGrid, {_this # 1}] call LCX_fnc_selectRandomWei
 private _spawnIndexPosCenter = [_spawnIndexPos, _chunkSize] call LCX_fnc_getPosForIndex;
 private _spawnWorldPos = [_spawnIndexPosCenter, 0, _placementRadius, _objectDistance, 1, 0, 0, [], [_spawnIndexPosCenter, _spawnIndexPosCenter]] call BIS_fnc_findSafePos;
 [bomb] call LCX_fnc_protectFromCollisions;
-bomb setPos _spawnWorldPos;
+if !(bomb setVehiclePosition [_spawnWorldPos, [], 0]) then {
+    bomb setPos _spawnWorldPos;
+};
 bomb setDir random 360;
 bomb enableVehicleCargo false;
 

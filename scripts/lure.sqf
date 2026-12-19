@@ -39,9 +39,10 @@ private _chunkSize = _chunkMap # 2;
 private _spawnIndexPos = ([_chunkGrid, {_this # 1}] call LCX_fnc_selectRandomWeightedFromHashMap) # 0;
 private _spawnIndexPosCenter = [_spawnIndexPos, _chunkSize] call LCX_fnc_getPosForIndex;
 private _spawnWorldPos = [_spawnIndexPosCenter, 0, _placementRadius, _objectDistance, 2, 0, 0, [], [_spawnIndexPosCenter, _spawnIndexPosCenter]] call BIS_fnc_findSafePos;
-_spawnWorldPos set [2, getTerrainHeightASL _spawnWorldPos];
 [lure] call LCX_fnc_protectFromCollisions;
-lure setPosASL _spawnWorldPos;
+if !(lure setVehiclePosition [_spawnWorldPos, [], 0]) then {
+    lure setPos _spawnWorldPos;
+};
 lure setDir random 360;
 
 [lure] call LCX_fnc_makeLoadable;
@@ -58,6 +59,7 @@ spawn {
 
     if !(isNull lure) then {
         private _epicenter = getPosATL lure;
+        _epicenter set [2, 0];
         private _radius = 5000;
         private _oneYear = 31536000;
         private _type = 4;
