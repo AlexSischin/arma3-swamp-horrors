@@ -1,7 +1,7 @@
 params [
     ["_group", grpNull],
     ["_newStatus", "FAILED"],
-    ["_ifStatus", ["CREATED", "ASSIGNED"]]
+    ["_ifStatus", ["CREATED", "ASSIGNED", "AUTOASSIGNED"]]
 ];
 
 if (isNull _group) exitWith {};
