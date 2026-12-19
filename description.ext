@@ -120,7 +120,6 @@ class CfgFunctions
 
             // Awaiting.
             class awaitTrue {};
-            class awaitAnyTrue{};
             class awaitTrueForAnySubject {};
             class awaitTrueForAllSubjects {};
 
