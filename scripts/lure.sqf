@@ -60,9 +60,13 @@ spawn {
     if !(isNull lure) then {
         private _epicenter = getPosATL lure;
         _epicenter set [2, 0];
-        private _radius = 5000;
+        private _radius = 2000;
         private _oneYear = 31536000;
         private _type = 4;
-        [_epicenter, _radius, _oneYear, _type] call CBRN_fnc_spawnMist;
+        private _refreshInterval = 30;
+        while {true} do {
+            [_epicenter, _radius, _refreshInterval, _type] spawn CBRN_fnc_spawnMist;
+            sleep _refreshInterval;
+        };
     };
 };

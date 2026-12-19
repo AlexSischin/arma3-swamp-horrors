@@ -13,7 +13,7 @@ _unit addEventHandler ["Fired", {
 
             if (isNull _grenade) exitWith {};
             private _pos = getPosATL _grenade, 
-            [_pos, 25, 60, 4] call CBRN_fnc_spawnMist;
+            [_pos, 25, 60, 4] spawn CBRN_fnc_spawnMist;
             private _soundCfg = configFile >> "CfgSounds" >> "phen_gas_grenade_4"; 
             private _soundFile = getArray (_soundCfg >> "sound") select 0;
             playSound3D [_soundFile, objNull, true, _pos];
