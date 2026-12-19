@@ -20,10 +20,10 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={1859.0172,10.278835,73.657593};
-		dir[]={-0.51317322,-0.21694836,0.83042294};
-		up[]={-0.1140505,0.97618359,0.1845576};
-		aside[]={0.85068291,-1.9097934e-07,0.52569282};
+		pos[]={1656.5593,36.588993,1047.9354};
+		dir[]={0.093282402,-0.77729785,0.6221813};
+		up[]={0.11525078,0.6291315,0.76870739};
+		aside[]={0.98894763,1.0535587e-08,-0.14827117};
 	};
 };
 binarizationWanted=0;
@@ -3754,32 +3754,34 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1658.5984,13.827687,1064.5708};
+				position[]={1658.5984,13.827688,1064.5708};
 				angles[]={6.2532005,6.0185585,6.2332339};
 			};
 			side="Empty";
+			flags=4;
 			class Attributes
 			{
 			};
 			id=4230;
 			type="Land_Bomb_Trolley_01_F";
-			atlOffset=1.6138487;
+			atlOffset=-0.0029993057;
 		};
 		class Item86
 		{
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1657.9181,13.856146,1064.3853};
+				position[]={1657.9181,13.856147,1064.3853};
 				angles[]={6.2532005,6.0185585,6.2332339};
 			};
 			side="Empty";
+			flags=4;
 			class Attributes
 			{
 			};
 			id=4247;
 			type="Land_Bomb_Trolley_01_F";
-			atlOffset=1.6252394;
+			atlOffset=-0.0029993057;
 		};
 		class Item87
 		{
@@ -3793,13 +3795,13 @@ class Mission
 			flags=4;
 			class Attributes
 			{
-				health=0.30306122;
+				fuel=0.29743403;
 				init="this enableVehicleCargo false;";
 				name="bomb";
 			};
 			id=4253;
 			type="rhs_kamaz5350_flatbed_cover_vdv";
-			atlOffset=-0.0030002594;
+			atlOffset=-0.0029993057;
 			class CustomAttributes
 			{
 				class Attribute0
@@ -3875,16 +3877,17 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={1657.2379,13.884604,1064.1998};
+				position[]={1657.2379,13.884605,1064.1998};
 				angles[]={6.2532005,6.0185585,6.2332339};
 			};
 			side="Empty";
+			flags=4;
 			class Attributes
 			{
 			};
 			id=4266;
 			type="Land_Bomb_Trolley_01_F";
-			atlOffset=1.6471539;
+			atlOffset=-0.0029993057;
 		};
 		class Item89
 		{
