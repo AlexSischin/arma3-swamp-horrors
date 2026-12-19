@@ -13,6 +13,6 @@
     "exit"
 ] call BIS_fnc_taskCreate;
 
-[{_this inArea "exfiltration_zone"}, 3] call LCX_fnc_awaitTrueForAllSubjects;
+if ([{_this inArea "exfiltration_zone"}, 3, "exfiltrate"] call LCX_fnc_awaitTrueForAllSubjects < 1) exitWith {};
 ["exfiltrate", "SUCCEEDED", true] call BIS_fnc_taskSetState;
 ["success", true, true] remoteExec ["BIS_fnc_endMission", 0, true];

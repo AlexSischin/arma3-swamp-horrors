@@ -20,6 +20,6 @@ private _deviceSearchMakrers = [getPos lure, _searchAreaRadius, _searchAreaBrush
     "scout"
 ] call BIS_fnc_taskCreate;
 
-[{_this distance lure < 100}, 5] call LCX_fnc_awaitTrueForAnySubject;
-[{_this distance lure < 20}, 1] call LCX_fnc_awaitTrueForAnySubject;
+if ([{_this distance lure < 100}, 5, "findLure"] call LCX_fnc_awaitTrueForAnySubject < 1) exitWith {};
+if ([{_this distance lure < 20}, 1, "findLure"] call LCX_fnc_awaitTrueForAnySubject < 1) exitWith {};
 ["findLure", "SUCCEEDED", true] call BIS_fnc_taskSetState;

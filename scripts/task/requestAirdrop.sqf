@@ -14,5 +14,5 @@ execVM "scripts\airdropSupply.sqf";
     "airdrop"
 ] call BIS_fnc_taskCreate;
 
-[{(!isNil "LCX_airdropUsed") && {LCX_airdropUsed}}, 5] call LCX_fnc_awaitTrue;
+if ([{(!isNil "LCX_airdropUsed") && {LCX_airdropUsed}}, 5, "airdrop"] call LCX_fnc_awaitTrue < 1) exitWith {};
 ["airdrop", "SUCCEEDED", true] call BIS_fnc_taskSetState;

@@ -19,6 +19,6 @@ if (isNull lure) exitWith {};
     "exit"
 ] call BIS_fnc_taskCreate;
 
-[{_this inArea "exfiltration_zone"}, 5] call LCX_fnc_awaitTrueForAllSubjects;
+if ([{_this inArea "exfiltration_zone"}, 5, "escapeContamination"] call LCX_fnc_awaitTrueForAllSubjects < 1) exitWith {};
 ["escapeContamination", "SUCCEEDED", true] call BIS_fnc_taskSetState;
 ["chemicalsReleased", true, true] remoteExec ["BIS_fnc_endMission", 0, true];

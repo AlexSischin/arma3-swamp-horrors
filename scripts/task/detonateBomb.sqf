@@ -12,7 +12,8 @@
     true,
     "destroy"
 ] call BIS_fnc_taskCreate;
-[{!alive bomb}, 1] call LCX_fnc_awaitTrue;
+
+if ([{!alive bomb}, 1, "detonateBomb"] call LCX_fnc_awaitTrue < 1) exitWith {};
 ["detonateBomb", "SUCCEEDED", true] call BIS_fnc_taskSetState;
 
 execVM "scripts\task\exfiltrate.sqf";

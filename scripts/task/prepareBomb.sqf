@@ -16,7 +16,7 @@
     "scout"
 ] call BIS_fnc_taskCreate;
 
-[{bomb distance lure < 20}, 1] call LCX_fnc_awaitTrue;
+if ([{bomb distance lure < 20}, 1, "prepareBomb"] call LCX_fnc_awaitTrue < 1) exitWith {};
 ["prepareBomb", "SUCCEEDED", true] call BIS_fnc_taskSetState;
 
 execVM "scripts\task\detonateBomb.sqf";

@@ -20,6 +20,6 @@ private _bombSearchMarkers = [getPos bomb, _searchAreaRadius, _searchAreaBrush, 
     "scout"
 ] call BIS_fnc_taskCreate;
 
-[{_this distance bomb < 100}, 5] call LCX_fnc_awaitTrueForAnySubject;
-[{_this distance bomb < 20}, 1] call LCX_fnc_awaitTrueForAnySubject;
+if ([{_this distance bomb < 100}, 5, "findBomb"] call LCX_fnc_awaitTrueForAnySubject < 1) exitWith {};
+if ([{_this distance bomb < 20}, 1, "findBomb"] call LCX_fnc_awaitTrueForAnySubject < 1) exitWith {};
 ["findBomb", "SUCCEEDED", true] call BIS_fnc_taskSetState;
