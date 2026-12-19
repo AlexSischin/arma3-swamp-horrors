@@ -20,10 +20,10 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={1852.8088,14.715337,88.670387};
-		dir[]={0.3006101,-0.42998633,-0.85131979};
-		up[]={0.14316919,0.90283537,-0.40545139};
-		aside[]={-0.94294012,-1.4901161e-08,-0.33296221};
+		pos[]={1982.8827,10.733525,92.665054};
+		dir[]={0.37671518,-0.54608595,0.74825412};
+		up[]={0.24556729,0.83772534,0.48776069};
+		aside[]={0.89319116,1.1138764e-07,-0.44968492};
 	};
 };
 binarizationWanted=0;
@@ -2179,7 +2179,7 @@ class Mission
 						class data
 						{
 							singleType="STRING";
-							value="[[[[],[]],[[""SatchelCharge_Remote_Mag"",""rhs_mag_30Rnd_556x45_M855A1_Stanag_Ranger_Tracer_Red"",""rhsusf_20Rnd_762x51_SR25_m118_special_Mag""],[20,24,8]],[[""FirstAidKit"",""CBRN_gasmaskFilter""],[4,4]],[[""rhsusf_assault_eagleaiii_ocp""],[2]]],false]";
+							value="[[[[""rhs_weap_M136""],[4]],[[""SatchelCharge_Remote_Mag"",""rhs_mag_30Rnd_556x45_M855A1_Stanag_Ranger_Tracer_Red"",""rhsusf_20Rnd_762x51_SR25_m118_special_Mag""],[4,24,8]],[[""FirstAidKit"",""CBRN_gasmaskFilter""],[8,4]],[[""rhsusf_assault_eagleaiii_ocp""],[2]]],false]";
 						};
 					};
 				};
