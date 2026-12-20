@@ -1,6 +1,5 @@
 // Quest: gather intel at lab 2.
-"lab_2_area" setMarkerAlpha 1;
-"lab_2_icon" setMarkerAlpha 1;
+"lab_2" setMarkerAlpha 1;
 [
     playerGroup,
     "lab2",
@@ -8,17 +7,16 @@
         "",
         "Gather intel from the second Russian secret lab"
     ],
-    getMarkerPos "lab_2_area",
+    getMarkerPos "lab_2",
     "ASSIGNED",
     100,
     true,
-    "scout"
+    "search"
 ] call BIS_fnc_taskCreate;
 
-if ([{_this inArea "lab_2_area"}, 5, "lab2"] call LCX_fnc_awaitTrueForAnySubject < 1) exitWith {};
+if ([{_this distance lab2 < 100}, 5, "lab2"] call LCX_fnc_awaitTrueForAnySubject < 1) exitWith {};
 if ([{_this distance lab2 < 15}, 1, "lab2"] call LCX_fnc_awaitTrueForAnySubject < 1) exitWith {};
 ["lab2", lab2] call BIS_fnc_taskSetDestination;
-["lab2", "search"] call BIS_fnc_taskSetType;
 
 if ([{_this distance lab2Intel < 3}, 0.5, "lab2"] call LCX_fnc_awaitTrueForAnySubject < 1) exitWith {};
 private _action = lab2Intel addAction [

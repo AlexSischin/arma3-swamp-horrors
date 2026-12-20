@@ -6,17 +6,16 @@
         "",
         "Gather intel from the Russian secret lab"
     ],
-    getMarkerPos "lab_1_area",
+    getMarkerPos "lab_1",
     "ASSIGNED",
     100,
     true,
-    "scout"
+    "search"
 ] call BIS_fnc_taskCreate;
 
-if ([{_this inArea "lab_1_area"}, 5, "lab1"] call LCX_fnc_awaitTrueForAnySubject < 1) exitWith {};
+if ([{_this distance lab1 < 100}, 5, "lab1"] call LCX_fnc_awaitTrueForAnySubject < 1) exitWith {};
 if ([{_this distance lab1 < 20}, 1, "lab1"] call LCX_fnc_awaitTrueForAnySubject < 1) exitWith {};
 ["lab1", lab1] call BIS_fnc_taskSetDestination;
-["lab1", "search"] call BIS_fnc_taskSetType;
 
 if ([{_this distance lab1Intel < 3}, 0.5, "lab1"] call LCX_fnc_awaitTrueForAnySubject < 1) exitWith {};
 private _action = lab1Intel addAction [
