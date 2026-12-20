@@ -1,3 +1,5 @@
+if !(["lab1", 1] call LCX_fnc_awaitSucceeded) exitWith {};
+
 // Quest: gather intel at lab 2.
 "lab_2" setMarkerAlpha 1;
 [
@@ -32,11 +34,6 @@ private _action = lab2Intel addAction [
 ["lab2", lab2Intel] call BIS_fnc_taskSetDestination;
 ["lab2", "documents"] call BIS_fnc_taskSetType;
 
-if ([{false}, 1, "lab2"] call LCX_fnc_awaitTrue != -1) exitWith {
+if !(["lab2", 1] call LCX_fnc_awaitSucceeded) exitWith {
     lab2Intel removeAction _action;
 };
-
-execVM "scripts\task\findBomb.sqf";
-execVM "scripts\task\findLure.sqf";
-execVM "scripts\task\prepareBomb.sqf";
-execVM "scripts\task\requestAirdrop.sqf";

@@ -1,3 +1,5 @@
+if !(["lab2", 1] call LCX_fnc_awaitSucceeded) exitWith {};
+
 // Quest: request explosives via airdrop.
 execVM "scripts\airdropSupply.sqf";
 [

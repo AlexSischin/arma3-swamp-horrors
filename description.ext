@@ -125,6 +125,7 @@ class CfgFunctions
             class awaitTrue {};
             class awaitTrueForAnySubject {};
             class awaitTrueForAllSubjects {};
+            class awaitSucceeded {};
 
             // Tasks.
             class setStateForGroupTasks {};

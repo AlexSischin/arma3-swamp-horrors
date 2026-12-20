@@ -1,3 +1,5 @@
+if !(["lab2", 1] call LCX_fnc_awaitSucceeded) exitWith {};
+
 // Quest: find lure.
 private _searchAreaRadius = 500;
 private _searchAreaBrush = "Border";

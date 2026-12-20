@@ -1,3 +1,6 @@
+if !(["detonateBomb", 5] call LCX_fnc_awaitSucceeded) exitWith {};
+if !(["destroyHeli", 5] call LCX_fnc_awaitSucceeded) exitWith {};
+
 // Quest: exfiltrate.
 [
     playerGroup,

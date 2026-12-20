@@ -130,7 +130,8 @@ private _daylyConfigArray = [
     publicVariable "LCX_russiansAttack";
 
     sleep 30;
-    [["rhs_mi28n_vvsc", "RHS_Mi24V_vvsc", "RHS_Mi24V_vvsc"], east, [1024, 1024], 1000, [1024, -2000, 300]] call LCX_fnc_heliAttack;
+    LCX_heliGroup = [["rhs_mi28n_vvsc", "RHS_Mi24V_vvsc", "RHS_Mi24V_vvsc"], east, [1024, 1024], 1000, [1024, -2000, 300]] call LCX_fnc_heliAttack;
+    publicVariable "LCX_heliGroup";
 
     sleep 30;
     private _shells = 300;

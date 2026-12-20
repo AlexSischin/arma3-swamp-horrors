@@ -31,7 +31,7 @@ private _action = lab1Intel addAction [
 ["lab1", lab1Intel] call BIS_fnc_taskSetDestination;
 ["lab1", "documents"] call BIS_fnc_taskSetType;
 
-if ([{false}, 1, "lab1"] call LCX_fnc_awaitTrue != -1) exitWith {
+if !(["lab1", 1] call LCX_fnc_awaitSucceeded) exitWith {
     lab1Intel removeAction _action;
 };
 

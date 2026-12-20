@@ -1,7 +1,8 @@
-// Quest: move bomb and lure close to each other.
-[{"findLure" call BIS_fnc_taskCompleted}, 1] call LCX_fnc_awaitTrue;
-[{"findBomb" call BIS_fnc_taskCompleted}, 1] call LCX_fnc_awaitTrue;
+if !(["lab2", 1] call LCX_fnc_awaitSucceeded) exitWith {};
+if !(["findLure", 1] call LCX_fnc_awaitSucceeded) exitWith {};
+if !(["findBomb", 1] call LCX_fnc_awaitSucceeded) exitWith {};
 
+// Quest: move bomb and lure close to each other.
 [
     playerGroup,
     "prepareBomb",
