@@ -12,7 +12,7 @@ class EditorData
 	};
 	class ItemIDProvider
 	{
-		nextID=4413;
+		nextID=4449;
 	};
 	class MarkerIDProvider
 	{
@@ -20,10 +20,10 @@ class EditorData
 	};
 	class Camera
 	{
-		pos[]={1864.7885,13.528755,94.766594};
-		dir[]={-0.31788757,-0.39423096,-0.8622914};
-		up[]={-0.13636908,0.91900593,-0.36991048};
-		aside[]={-0.9382807,9.5638825e-08,0.34590137};
+		pos[]={1661.2356,19.678621,1090.3563};
+		dir[]={-0.14348365,-0.34071943,-0.92926723};
+		up[]={-0.052009217,0.94011486,-0.33682528};
+		aside[]={-0.98840499,-3.7230348e-07,0.15261354};
 	};
 };
 binarizationWanted=0;
@@ -72,7 +72,7 @@ addons[]=
 	"A3_Props_F_Orange_Humanitarian_Camps",
 	"A3_Structures_F_Items_Electronics",
 	"A3_Props_F_Exp_Military_Camps",
-	"A3_Soft_F_Enoch_Truck_01"
+	"rhs_c_kraz255"
 };
 class AddonsMetaData
 {
@@ -284,10 +284,10 @@ class AddonsMetaData
 		};
 		class Item31
 		{
-			className="A3_Soft_F_Enoch";
-			name="Arma 3 Contact Platform - Unarmored Land Vehicles";
-			author="Bohemia Interactive";
-			url="https://www.arma3.com";
+			className="rhs_c_kraz255";
+			name="KamAZ 5350";
+			author="Red Hammer Studios";
+			url="http://www.rhsmods.org/";
 		};
 	};
 };
@@ -4225,25 +4225,6 @@ class Mission
 		};
 		class Item109
 		{
-			dataType="Object";
-			class PositionInfo
-			{
-				position[]={1652.689,14.305399,1081.9749};
-				angles[]={0.059934605,6.0077901,0};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-				fuel=0.44935858;
-				name="bigTruck";
-			};
-			id=4387;
-			type="B_Truck_01_flatbed_F";
-			atlOffset=-0.0030002594;
-		};
-		class Item110
-		{
 			dataType="Marker";
 			position[]={1870,10.326,60};
 			name="exfiltration_zone";
@@ -4258,7 +4239,7 @@ class Mission
 			id=4405;
 			atlOffset=0.75600052;
 		};
-		class Item111
+		class Item110
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4275,7 +4256,7 @@ class Mission
 			type="Crater";
 			atlOffset=9.5367432e-07;
 		};
-		class Item112
+		class Item111
 		{
 			dataType="Object";
 			class PositionInfo
@@ -4291,6 +4272,178 @@ class Mission
 			};
 			id=4411;
 			type="Land_Device_slingloadable_F";
+		};
+		class Item112
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={1653.0242,13.811133,1081.869};
+				angles[]={0.059926469,6.0925989,0};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+				name="bigTruck";
+			};
+			id=4435;
+			type="rhs_kraz255b1_pmp_vdv";
+			class CustomAttributes
+			{
+				class Attribute0
+				{
+					property="VehicleCustomization";
+					expression="if (local _this) then {([_this] + _value + [true]) call (uinamespace getvariable 'BIS_fnc_initVehicle')};";
+					class Value
+					{
+						class data
+						{
+							singleType="ARRAY";
+							class value
+							{
+								items=2;
+								class Item0
+								{
+									class data
+									{
+										singleType="ARRAY";
+										class value
+										{
+											items=2;
+											class Item0
+											{
+												class data
+												{
+													singleType="STRING";
+													value="Standard";
+												};
+											};
+											class Item1
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=1;
+												};
+											};
+										};
+									};
+								};
+								class Item1
+								{
+									class data
+									{
+										singleType="ARRAY";
+										class value
+										{
+											items=4;
+											class Item0
+											{
+												class data
+												{
+													singleType="STRING";
+													value="Door_LF";
+												};
+											};
+											class Item1
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=0;
+												};
+											};
+											class Item2
+											{
+												class data
+												{
+													singleType="STRING";
+													value="Door_RF";
+												};
+											};
+											class Item3
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=0;
+												};
+											};
+										};
+									};
+								};
+							};
+						};
+					};
+				};
+				class Attribute1
+				{
+					property="rhs_decalArmy_type";
+					expression="_this setVariable ['rhs_decalArmy_type', _value];";
+					class Value
+					{
+						class data
+						{
+							singleType="STRING";
+							value="Army";
+						};
+					};
+				};
+				class Attribute2
+				{
+					property="rhs_decalNumber_type";
+					expression="_this setVariable ['rhs_decalNumber_type', _value];[_this,[['Number', [5,6,7,8], _value]]] call rhs_fnc_decalsInit";
+					class Value
+					{
+						class data
+						{
+							singleType="STRING";
+							value="Default";
+						};
+					};
+				};
+				class Attribute3
+				{
+					property="rhs_decalArmy";
+					expression="if(parseNumber _value >= 0)then{ [_this, [ [ 'Label', [9],  _this getVariable ['rhs_decalArmy_type','Army'],call compile _value] ] ] call rhs_fnc_decalsInit};";
+					class Value
+					{
+						class data
+						{
+							singleType="STRING";
+							value="-1";
+						};
+					};
+				};
+				class Attribute4
+				{
+					property="rhs_decalPlatoon_type";
+					expression="_this setVariable ['rhs_decalPlatoon_type', _value];";
+					class Value
+					{
+						class data
+						{
+							singleType="STRING";
+							value="Army";
+						};
+					};
+				};
+				class Attribute5
+				{
+					property="rhs_decalPlatoon";
+					expression="if(parseNumber _value >= 0)then{ [_this, [ [ 'Label', [10],  _this getVariable ['rhs_decalPlatoon_type','Army'],call compile _value] ] ] call rhs_fnc_decalsInit};";
+					class Value
+					{
+						class data
+						{
+							singleType="STRING";
+							value="-1";
+						};
+					};
+				};
+				nAttributes=6;
+			};
 		};
 	};
 	class Connections
