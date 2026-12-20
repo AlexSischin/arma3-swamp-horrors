@@ -118,7 +118,6 @@ private _daylyConfigArray = [
 
 [_chunkMap, _fnSpawnGroup] spawn {
     params ["_chunkMap", "_fnSpawnGroup"];
-    _chunkMap params ["_chunkMapId", "_chunkGrid", "_chunkSize"];
 
     LCX_russiansAttack = false;
     publicVariable "LCX_russiansAttack";
@@ -131,42 +130,14 @@ private _daylyConfigArray = [
     publicVariable "LCX_russiansAttack";
 
     sleep 30;
-
     [["rhs_mi28n_vvsc", "RHS_Mi24V_vvsc", "RHS_Mi24V_vvsc"], east, [1024, 1024], 1000, [1024, -2000, 300]] call LCX_fnc_heliAttack;
 
     sleep 30;
-    private _shells = 200;
-    private _delay = 0.3;
-    [getMarkerPos "infiltration_point", 200, _shells, _delay] call LCX_fnc_artillery;
+    private _shells = 300;
+    private _delay = 0.2;
+    [[1024, 1024], 1000, _shells, _delay] call LCX_fnc_artillery;
+
     sleep _shells * _delay;
-
-    private _color = "ColorOPFOR";
-    private _markersEnabled = false;
-    private _biasedChunkMap = [
-        _chunkSize,
-        [
-            {
-                params ["_pos", "_chunkSize", "_args"];
-                _args params ["_chunkGrid"];
-
-                private _index = [_pos, _chunkSize] call LCX_fnc_getIndexForPos;
-                private _chunk = _chunkGrid getOrDefault [_index, []];
-                if (_chunk isEqualTo []) exitWith {0};
-                private _baseScore = _chunk # 1;
-
-                private _infiltrationPoint = getMarkerPos "infiltration_point";
-                private _distance = _infiltrationPoint distance2D _pos;
-                private _scoreMultiplier = 1 - ([_distance, 0.01, 100] call LCX_fnc_positiveSigmoid);
-
-                _baseScore * _scoreMultiplier
-            }
-        ],
-        [_chunkGrid]
-    ] call LCX_fnc_buildChunkMap;
-    if (_markersEnabled) then {
-        [_biasedChunkMap, _color] call LCX_fnc_visualizeChunkMap;
-    };
-
     private _waveConfig = [[
         configfile >> "CfgGroups" >> "East" >> "rhs_faction_vdv" >> "rhs_group_rus_vdv_bmd4" >> "rhs_group_rus_vdv_bmd4_squad",
         configfile >> "CfgGroups" >> "East" >> "rhs_faction_vdv" >> "rhs_group_rus_vdv_bmd4m" >> "rhs_group_rus_vdv_bmd4m_squad_sniper",
@@ -178,7 +149,7 @@ private _daylyConfigArray = [
         configfile >> "CfgGroups" >> "East" >> "rhs_faction_tv" >> "rhs_group_rus_tv_90" >> "RHS_T90SASection"
     ], 5];
 
-    [_biasedChunkMap, _chunkMap, [_markersEnabled, _color], _waveConfig] call _fnSpawnGroup;
+    [_chunkMap, _chunkMap, [_markersEnabled, _color], _waveConfig] call _fnSpawnGroup;
 };
 
 for [{private _n = 0}, {_n < count _daylyConfigArray}, {_n = _n + 1}] do {
