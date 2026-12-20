@@ -52,18 +52,10 @@ private _fnSpawnGroup = {
         private _groupWorldPos = [_groupChunkCenterPos, 0, 3] call LCX_fnc_findSafePos;
 
         private _group = [
-            _groupWorldPos,
-            east,
             _groupConfig,
-            [],
-            [],
-            [],
-            [],
-            [-1, 1],
-            random 360,
-            false
-        ] call BIS_fnc_spawnGroup;
-        _group deleteGroupWhenEmpty true;
+            _groupWorldPos,
+            east
+        ] call LCX_fnc_createGroupFromConfig;
 
         private _params = createHashMap;
         // Map parameters.

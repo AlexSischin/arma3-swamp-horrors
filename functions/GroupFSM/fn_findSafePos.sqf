@@ -1,6 +1,6 @@
-params ["_groupWorldPos", "_nUnits", "_nVehicles"];
+params ["_groupWorldPos", "_nInfantry", "_nVehicles"];
 
-private _safePosParams = [_nUnits, _nVehicles] call LCX_fnc_calculateSafePosParams;
+private _safePosParams = [_nInfantry, _nVehicles] call LCX_fnc_calculateSafePosParams;
 private _radius = _safePosParams select 0;
 private _objDist = _safePosParams select 1;
 private _innerSquareSize = _radius / sqrt 2;

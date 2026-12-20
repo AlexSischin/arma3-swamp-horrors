@@ -107,7 +107,9 @@ class CfgFunctions
             class getSubjects {};
             class protectFromCollisions {};
             class createGroup {};
+            class createGroupFromConfig {};
             class getGroupUnits {};
+            class getGroupInfantry {};
             class getGroupVehicleArray {};
             class minefield {};
             class airdrop {};
