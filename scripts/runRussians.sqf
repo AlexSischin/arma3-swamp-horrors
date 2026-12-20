@@ -116,7 +116,7 @@ private _daylyConfigArray = [
     ]
 ];
 
-[_chunkMap, _fnSpawnGroup] spawn {
+[_chunkMap, _fnSpawnGroup, _markersEnabled, _color] spawn {
     params ["_chunkMap", "_fnSpawnGroup"];
 
     LCX_russiansAttack = false;
