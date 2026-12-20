@@ -119,6 +119,7 @@ class CfgFunctions
             class setUnitLoadout {};
             class throwCbrnGrenade {};
             class artillery {};
+            class heliAttack {};
 
             // Awaiting.
             class awaitTrue {};

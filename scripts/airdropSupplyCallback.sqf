@@ -9,7 +9,7 @@ LCX_airdropUsed = true;
 publicVariable "LCX_airdropUsed";
 
 private _flyHeight = 300;
-private _startPos = [1024, -1000, _flyHeight];
+private _startPos = [1024, -3000, _flyHeight];
 private _targetPos = _pos;
 _targetPos set [2, _flyHeight];
 private _finishPos = [1024, 3000, _flyHeight];
